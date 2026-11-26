@@ -33,8 +33,8 @@
 <p>Mentre le deviazioni standard dei singoli rendimenti sono:</p>
 <p>(σ<sub>1</sub>, σ<sub>2</sub>, σ<sub>3</sub>, σ<sub>4</sub>) = (14%, 16%, 16%, 22%).</p>
 <p>Si ipotizzi che il coefficiente di correlazione tra i rendimenti sia</p>
-<p> ( ρ<sub>12, </sub>ρ<sub>13, </sub>ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34 </sub>) = (10%, 5%, 5%, 20%, 15%, -5%)</p>
-<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1</p>
+<p>(ρ<sub>12</sub>, ρ<sub>13</sub>, ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34</sub>) = (10%, 5%, 5%, 20%, 15%, -5%)</p>
+<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1.</p>
 <p>Calcolare il <strong>rendimento atteso del portafoglio di minima varianza</strong>.</p>
 <p>Riportare il risultato in percentuale (senza inserire il simbolo) con 2 cifre decimali<br>(esempio 3,45% diventa 3,45).</p>]]></text>
     </questiontext>
@@ -52,12 +52,6 @@
         <text></text>
       </feedback>
     </answer>
-    <answer fraction="100" format="moodle_auto_format">
-      <text>6.69</text>
-      <feedback format="html">
-        <text></text>
-      </feedback>
-    </answer>
   </question>
 
 <!-- question: 487271  -->
@@ -71,8 +65,8 @@
 <p>Mentre le deviazioni standard dei singoli rendimenti sono:</p>
 <p>(σ<sub>1</sub>, σ<sub>2</sub>, σ<sub>3</sub>, σ<sub>4</sub>) = (14%, 16%, 16%, 22%).</p>
 <p>Si ipotizzi che il coefficiente di correlazione tra i rendimenti sia</p>
-<p> ( ρ<sub>12, </sub>ρ<sub>13, </sub>ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34 </sub>) = (10%, 5%, -5%, 20%, 15%, -5%)</p>
-<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1</p>
+<p>(ρ<sub>12</sub>, ρ<sub>13</sub>, ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34</sub>) = (10%, 5%, -5%, 20%, 15%, -5%)</p>
+<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1.</p>
 <p>Calcolare il <strong>rendimento atteso del portafoglio di minima varianza</strong>.</p>
 <p>Riportare il risultato in percentuale (senza inserire il simbolo) con 2 cifre decimali<br>(esempio 3,45% diventa 3,45).</p>]]></text>
     </questiontext>
@@ -90,12 +84,6 @@
         <text></text>
       </feedback>
     </answer>
-    <answer fraction="100" format="moodle_auto_format">
-      <text>6.27</text>
-      <feedback format="html">
-        <text></text>
-      </feedback>
-    </answer>
   </question>
 
 <!-- question: 487272  -->
@@ -109,8 +97,8 @@
 <p>Mentre le deviazioni standard dei singoli rendimenti sono:</p>
 <p>(σ<sub>1</sub>, σ<sub>2</sub>, σ<sub>3</sub>, σ<sub>4</sub>) = (14%, 16%, 17%, 22%).</p>
 <p>Si ipotizzi che il coefficiente di correlazione tra i rendimenti sia</p>
-<p> ( ρ<sub>12, </sub>ρ<sub>13, </sub>ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34 </sub>) = (10%, 5%, -5%, 20%, -10%, -5%)</p>
-<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1</p>
+<p>(ρ<sub>12</sub>, ρ<sub>13</sub>, ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34</sub>) = (10%, 5%, -5%, 20%, -10%, -5%)</p>
+<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1.</p>
 <p>Calcolare il <strong>rendimento atteso del portafoglio di minima varianza</strong>.</p>
 <p>Riportare il risultato in percentuale (senza inserire il simbolo) con 2 cifre decimali<br>(esempio 3,45% diventa 3,45).</p>]]></text>
     </questiontext>
@@ -128,12 +116,6 @@
         <text></text>
       </feedback>
     </answer>
-    <answer fraction="100" format="moodle_auto_format">
-      <text>7.43</text>
-      <feedback format="html">
-        <text></text>
-      </feedback>
-    </answer>
   </question>
 
 <!-- question: 487273  -->
@@ -147,8 +129,8 @@
 <p>Mentre le deviazioni standard dei singoli rendimenti sono:</p>
 <p>(σ<sub>1</sub>, σ<sub>2</sub>, σ<sub>3</sub>, σ<sub>4</sub>) = (5%, 16%, 16%, 22%).</p>
 <p>Si ipotizzi che il coefficiente di correlazione tra i rendimenti sia</p>
-<p> ( ρ<sub>12, </sub>ρ<sub>13, </sub>ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34 </sub>) = (10%, 5%, -5%, 20%, 15%, -5%)</p>
-<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1</p>
+<p>(ρ<sub>12</sub>, ρ<sub>13</sub>, ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34</sub>) = (10%, 5%, -5%, 20%, 15%, -5%)</p>
+<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1.</p>
 <p>Calcolare il <strong>rendimento atteso del portafoglio di minima varianza</strong>.</p>
 <p>Riportare il risultato in percentuale (senza inserire il simbolo) con 2 cifre decimali<br>(esempio 3,45% diventa 3,45).</p>]]></text>
     </questiontext>
@@ -166,12 +148,6 @@
         <text></text>
       </feedback>
     </answer>
-    <answer fraction="100" format="moodle_auto_format">
-      <text>2.06</text>
-      <feedback format="html">
-        <text></text>
-      </feedback>
-    </answer>
   </question>
 
 <!-- question: 487274  -->
@@ -185,8 +161,8 @@
 <p>Mentre le deviazioni standard dei singoli rendimenti sono:</p>
 <p>(σ<sub>1</sub>, σ<sub>2</sub>, σ<sub>3</sub>, σ<sub>4</sub>) = (7%, 16%, 17%, 22%).</p>
 <p>Si ipotizzi che il coefficiente di correlazione tra i rendimenti sia</p>
-<p> ( ρ<sub>12, </sub>ρ<sub>13, </sub>ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34 </sub>) = (10%, 5%, -5%, 10%, 5%, -5%)</p>
-<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1</p>
+<p>(ρ<sub>12</sub>, ρ<sub>13</sub>, ρ<sub>14</sub>, ρ<sub>23</sub>, ρ<sub>24</sub>, ρ<sub>34</sub>) = (10%, 5%, -5%, 10%, 5%, -5%)</p>
+<p>Si assuma che non vi siano vincoli di vendita allo scoperto e che la somma dei pesi del portafoglio sia pari a 1.</p>
 <p>Calcolare il <strong>rendimento atteso del portafoglio di minima varianza</strong>.</p>
 <p>Riportare il risultato in percentuale (senza inserire il simbolo) con 2 cifre decimali<br>(esempio 3,45% diventa 3,45).</p>]]></text>
     </questiontext>
@@ -200,12 +176,6 @@
     <usecase>0</usecase>
     <answer fraction="100" format="moodle_auto_format">
       <text>4,33</text>
-      <feedback format="html">
-        <text></text>
-      </feedback>
-    </answer>
-    <answer fraction="100" format="moodle_auto_format">
-      <text>4.33</text>
       <feedback format="html">
         <text></text>
       </feedback>
