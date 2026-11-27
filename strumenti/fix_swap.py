@@ -10,6 +10,8 @@ x = open(p, encoding='utf-8', newline='').read()
 
 def fix(m):
     t = m.group(1)
+    # senza questo controllo la riesecuzione raddoppierebbe la frase sul regime composto
+    assert 'capitalizzazione composta' not in t, 'correzioni già applicate'
     # regime composto
     t, n = re.subn(r'la seguente struttura spot',
                    'la seguente struttura spot (tassi annui in regime di capitalizzazione composta)', t)

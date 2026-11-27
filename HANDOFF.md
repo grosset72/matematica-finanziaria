@@ -1,4 +1,4 @@
-# Handoff — matematica-finanziaria (scritto il 26 novembre 2026)
+# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 27 novembre 2026)
 
 Cartella: `/Users/luca.grosset/Documents/matematica-finanziaria`, repository git, ramo `main`.
 Remote: `https://github.com/grosset72/matematica-finanziaria.git` (pubblico).
@@ -9,26 +9,28 @@ Push con `GIT_TERMINAL_PROMPT=0 git push`; `gh` non è installato.
 - Si scrive in italiano.
 - **Prima si mostrano i contenuti, poi si inseriscono.** Per le slide: testo proposto in chat, inserimento solo dopo il sì.
 - **Controllare le regole sulle fonti**, soprattutto quelle fiscali e del 2026. L'autore aveva ragione sul limite di 5.300 € (Legge 199/2025).
-- **Domande Moodle: correzione rigida**, cioè una sola risposta esatta, con la **virgola decimale**. Le alternative col punto sono state tolte su richiesta. Non c'è margine per gli studenti: ogni risultato va verificato in modo esatto (vedi §3).
+- **Domande Moodle: correzione rigida**, cioè una sola risposta esatta, con la **virgola decimale**. Le alternative col punto sono state tolte su richiesta. Non c'è margine per gli studenti: ogni risultato va verificato in modo esatto (vedi §3). Nelle domande con risposta in euro il testo chiede di approssimare all'euro «senza utilizzare cifre decimali e senza separatore delle migliaia».
+- **All'esame gli studenti possono usare un foglio di calcolo** (lo ha detto l'autore il 27/11/2026). Gli arrotondamenti nei calcoli intermedi non si controllano e non servono frasi come «usare almeno N cifre decimali nei calcoli intermedi».
 - **Commit e push solo su richiesta**, con messaggio in italiano e la riga
   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - I file cancellati vanno nel Cestino (`~/.Trash`), non si eliminano definitivamente.
 
 ## 1. Stato di git
 
-Ultimo commit pubblicato: `69781e6`, "55 nuove domande su Markowitz (06-60)". Prima di questo:
+Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino al 27/11/2026, dal più recente:
+- `99038c3` domande swap: revisione e 34 nuove domande (31-64);
+- `2316e73` HANDOFF e script di generazione in `strumenti/`;
+- `69781e6` 55 nuove domande su Markowitz (06-60);
 - `17be689` Markowitz: solo virgola decimale e refusi;
 - `e985c68` 50 nuove domande sui tassi forward (23-72);
 - `6daa499` tassi forward: regime composto nel testo e refusi;
 - `33c6dcc` presentazione e domande Moodle (primo commit).
 
-Ancora da committare: questo `HANDOFF.md` e la cartella `strumenti/`.
-
 `.gitignore` contiene `.DS_Store` e `*_backup_*.pptx`.
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
-**Slide aggiunte in questa sessione** (numero nella presentazione → file in `ppt/slides/`):
+**Slide aggiunte nella sessione del 26/11** (numero nella presentazione → file in `ppt/slides/`):
 - 26 → `slide30.xml`: Fiscalità / Plusvalenze e minusvalenze (24 pt). Per gli ETF c'è un'asimmetria: le plusvalenze sono *redditi di capitale*, le minusvalenze *redditi diversi*.
 - 27 → `slide31.xml`: Fiscalità / Compensazione (24 pt). Le minusvalenze si possono usare nell'anno e nei 4 successivi.
 - 28 → `slide29.xml`: Investimento a lungo termine / Fondo pensione. Contiene la foto dell'orsetto (`IMG_6114.jpeg`, salvata come `media/image26.jpeg`).
@@ -64,40 +66,56 @@ Ancora da committare: questo `HANDOFF.md` e la cartella `strumenti/`.
 |---|---|---|
 | `…N0-11 Tassi Spot Forward-…0823.xml` | 01–08, 21, 22 | rivista: regime composto nel testo, refusi, colonne vuote tolte; risposte corrette |
 | `domande-11 Tassi Spot Forward-nuove 23-72.xml` | 23_forward–72_forward | nuove, verificate |
+| `…N0-12 Interest rate swap-…0824.xml` | 03_irs–10_irs, 23_irs–30_irs (16) | rivista: regime composto nel testo, refusi, testo di 08 e 28 riscritto, colonna vuota tolta, «senza separatore delle migliaia» nelle 11 in euro; risposte corrette |
+| `domande-12 Interest rate swap-nuove 31-64.xml` | 31_irs–64_irs | nuove, verificate (50/50 insieme alle originali) |
 | `…N0-13 Markowitz-…0824.xml` | 01–05 | rivista: solo virgola, refusi; risposte corrette |
 | `domande-13 Markowitz-nuove 06-60.xml` | 06–60 Markowitz | nuove, verificate (60/60 senza errori) |
-| `…N0-12 Interest rate swap-…0824.xml` | 16 domande (03_irs, …) | **da rivedere: prossimo passo** |
+
+In tutto: 60 domande sui tassi forward, 50 sugli swap, 60 su Markowitz.
 
 I PDF `* Revisione tentativo | Esami.pdf` sono anteprime del docente con le soluzioni. Contengono solo il nome dell'autore, nessun dato di studenti.
 
 Categorie Moodle: `$course$/top/Esercizi_Esame_Luca_Grosset/<NN Nome>`. I file originali hanno fine riga CRLF: vanno modificati in Python con `open(..., newline='')`.
 
-**Criteri di precisione** (applicati a forward e Markowitz, da riusare per gli swap):
+**Criteri per le domande nuove** (forward, swap, Markowitz):
 - calcolo esatto con `Fraction`, oppure `Decimal` a 60 cifre;
-- il valore esatto deve stare ad almeno 0,0015 punti percentuali dal confine di arrotondamento x,xx5;
-- nessuna risposta che finisce con 0;
-- stessa risposta anche con i calcoli intermedi di uno studente: arrotondamenti a 4–8 decimali, procedure diverse, virgola mobile;
-- verifica finale indipendente: un secondo script rilegge l'XML, ricava i dati dal testo e ricalcola.
+- il valore esatto deve stare ad almeno 0,15 unità dell'ultima cifra dal confine di arrotondamento: 0,0015 punti percentuali per le risposte in %, 0,15 € per quelle in euro;
+- nessuna risposta in % che finisce con 0, nessuna risposta in euro uguale a 0;
+- stessa risposta con un calcolo in virgola mobile, come in un foglio di calcolo;
+- gli arrotondamenti intermedi non si controllano più (vedi §0). `genera_forward.py` e `genera_markowitz.py` contengono ancora quei controlli (arrotondamenti intermedi a 4–8 decimali), che ora non servono;
+- verifica finale indipendente: un secondo script rilegge l'XML, ricava i dati dal testo e ricalcola. Per gli swap è `strumenti/verifica_swap.py`; quelli di forward e Markowitz non sono in `strumenti/`.
 
 **Tassi forward:** (1+i_s)^s (1+f)^(t−s) = (1+i_t)^t. L'approssimazione lineare (t·i_t − s·i_s)/(t−s) sbaglia 17 delle 50 nuove domande, ed è voluto. Le curve sono crescenti, con tassi multipli di 0,05%; ogni coppia (s,t) compare 5 volte; una tabella per domanda.
+
+**Interest rate swap** (5 anni; chi sottoscrive paga il fisso e riceve il variabile; flussi annui posticipati). Con v_k = (1+i_k)^(−k) e f_k = (1+i_k)^k/(1+i_(k−1))^(k−1) − 1 il valore alla sottoscrizione è V = Σ N_k (f_k − c_k) v_k. Poiché f_k v_k = v_(k−1) − v_k, con nozionale costante la gamba variabile vale N(1 − v_5). Sette tipi di domanda, circa 7 per tipo contando le originali (tra parentesi le nuove):
+- nozionale costante: valore con tasso fisso costante (31–33) o crescente (34–38), tasso fisso di equilibrio (39–43), i(5) che annulla il valore (59–64);
+- nozionale decrescente: valore con tasso fisso costante (44–48) o crescente (54–58), tasso fisso di equilibrio (49–53).
+
+Tasso di equilibrio: c = Σ N_k f_k v_k / Σ N_k v_k. Per i(5): v_5 = (1 − c·S_4)/(1 + c), con S_4 = v_1 + … + v_4.
+
+Nelle nuove le curve sono crescenti, con tassi multipli di 0,05% tra 1% e 6%, tutte diverse tra loro e dalle originali; 7 delle 18 risposte in euro sono negative. Nelle originali alcune tabelle servono per più domande (03 e 23; 04, 05, 06, 24 e 25; 07, 08 e 09; 27 e 28): sono rimaste così.
 
 **Markowitz (portafoglio di minima varianza):** w = Σ⁻¹1/(1ᵀΣ⁻¹1). Dati:
 - μ: interi tra 1% e 15%;
 - σ: interi tra 5% e 30%;
 - ρ: multipli di 5% tra −20% e 40%.
 
-Ogni Σ è definita positiva; 22 domande su 55 hanno qualche peso negativo. Con i pesi ricopiati a soli 3 decimali l'ultima cifra può cambiare. Era stato proposto di aggiungere «utilizzare almeno 4 cifre decimali nei calcoli intermedi», ma l'autore non ha deciso.
+Ogni Σ è definita positiva; 22 domande su 55 hanno qualche peso negativo. Con i pesi ricopiati a soli 3 decimali l'ultima cifra può cambiare. Era stata proposta la frase «utilizzare almeno 4 cifre decimali nei calcoli intermedi», ma non serve: all'esame c'è il foglio di calcolo (§0).
 
 ## 4. Script in `strumenti/`
 
-Erano nello scratchpad della sessione, che è temporaneo; ora sono copiati qui. Si lanciano con `python3`.
+Si lanciano con `python3`. Vanno tenuti qui: lo scratchpad delle sessioni è temporaneo.
 
 - `genera_forward.py out.json` (seme 20261126), poi `scrivi_forward.py out.json file.xml`.
 - `genera_markowitz.py out.json` (seme 20261127), poi `scrivi_markowitz.py out.json file.xml`.
-- `fix_forward.py file.xml`: correzioni di testo già applicate alle domande forward originali; la riesecuzione fallisce per assert.
+- `genera_swap.py out.json` (seme 20261128), poi `scrivi_swap.py out.json file.xml`, che numera da 31_irs. Rilanciati il 27/11, riproducono identico il file in `domande/`.
+- `verifica_swap.py file.xml [altro.xml …]`: verifica indipendente delle domande sugli swap. Ricava i dati dal testo e ricalcola con `Decimal` a 60 cifre, con un procedimento diverso da quello di `genera_swap.py`; controlla anche gli elenchi tra parentesi, il formato delle risposte, «senza separatore delle migliaia» e le tabelle ripetute. Sui due file degli swap: 50/50 risposte corrette.
+- `fix_forward.py file.xml`, `fix_swap.py file.xml`: correzioni di testo già applicate alle domande originali. Se si rilanciano si fermano per assert, senza toccare il file.
 - `slide_fondi_pensione.py`, `slide_intro_fondo_pensione.py`, `slide_plus_minusvalenze.py`: costruiscono le slide aggiunte, partendo dal pptx scompattato. Sono già applicati e servono solo come riferimento.
 
 ## 5. Prossimi passi
 
-1. **Rivedere le 16 domande sugli interest rate swap**, come per forward e Markowitz: capirle, verificare ogni risposta in modo esatto e segnalare testo, refusi e formato decimale. Poi, se l'autore lo chiede, generarne di nuove.
-2. Eventualmente, aggiungere a Markowitz la frase sulle 4 cifre decimali (da decidere).
+Nessuna richiesta in sospeso: le domande su forward, swap e Markowitz sono riviste e complete.
+
+Da decidere, se l'autore vuole:
+- swap 08 e 26: le risposte finiscono con 0 (2,90 e 3,20). Il testo chiede due cifre decimali, ma con la correzione rigida chi scrive «2,9» viene segnato sbagliato. Si possono lasciare così oppure cambiare leggermente i dati.
