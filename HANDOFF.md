@@ -85,7 +85,7 @@ Categorie Moodle: `$course$/top/Esercizi_Esame_Luca_Grosset/<NN Nome>`. I file o
 - nessuna risposta in % che finisce con 0, nessuna risposta in euro uguale a 0;
 - stessa risposta con un calcolo in virgola mobile, come in un foglio di calcolo;
 - gli arrotondamenti intermedi non si controllano più (vedi §0). `genera_forward.py` e `genera_markowitz.py` contengono ancora quei controlli (arrotondamenti intermedi a 4–8 decimali), che ora non servono;
-- verifica finale indipendente: un secondo script rilegge l'XML, ricava i dati dal testo e ricalcola. Per gli swap è `strumenti/verifica_swap.py`; quelli di forward e Markowitz non sono in `strumenti/`.
+- verifica finale indipendente: un secondo script rilegge l'XML, ricava i dati dal testo e ricalcola. Per gli swap è `strumenti/verifica_swap.py`, per forward e Markowitz `strumenti/verifica_forward_markowitz.py` (aggiunto il 4/12/2026: 170/170 risposte corrette su tutti e sei i file).
 
 **Tassi forward:** (1+i_s)^s (1+f)^(t−s) = (1+i_t)^t. L'approssimazione lineare (t·i_t − s·i_s)/(t−s) sbaglia 17 delle 50 nuove domande, ed è voluto. Le curve sono crescenti, con tassi multipli di 0,05%; ogni coppia (s,t) compare 5 volte; una tabella per domanda.
 
