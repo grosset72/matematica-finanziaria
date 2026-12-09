@@ -1,7 +1,9 @@
 # Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 9 dicembre 2026)
 
 Repository git: `/Users/luca.grosset/Documents/matematica-finanziaria`, ramo `main`.
-Dal 9/12/2026 tutto il materiale sta nella sottocartella `statistica/` (presentazione, `domande/`, `strumenti/`, questo HANDOFF, l'anteprima). Nella radice restano solo `.git` e `.gitignore`. I percorsi relativi in questo file partono da `statistica/`.
+Dal 9/12/2026 la radice contiene due sottocartelle (più `.git` e `.gitignore`):
+- `statistica/`: tutto il materiale precedente (presentazione, `domande/`, `strumenti/`, questo HANDOFF, l'anteprima). I percorsi relativi in questo file partono da qui;
+- `economia/`: scheletro dell'insegnamento di Matematica Finanziaria per la laurea magistrale MAFiB (vedi §6).
 Remote: `https://github.com/grosset72/matematica-finanziaria.git` (pubblico).
 Push con `GIT_TERMINAL_PROMPT=0 git push`; `gh` non è installato.
 
@@ -32,7 +34,7 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
-Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`).
+Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`.
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -129,3 +131,15 @@ Le domande su forward, swap e Markowitz sono riviste e complete.
 
 Da decidere, se l'autore vuole:
 - swap 08 e 26: le risposte finiscono con 0 (2,90 e 3,20). Il testo chiede due cifre decimali, ma con la correzione rigida chi scrive «2,9» viene segnato sbagliato. Si possono lasciare così oppure cambiare leggermente i dati.
+
+## 6. Insegnamento di Matematica Finanziaria (`economia/`)
+
+Insegnamento di 42 ore per la laurea magistrale MAFiB (Dipartimento di Scienze Economiche, Padova), **erogato in inglese**: 21 lezioni da 1,5 ore effettive.
+
+Struttura (creata il 9/12/2026): `economia/lezione-01/` … `economia/lezione-21/`, ognuna con le sottocartelle `slide/`, `esercizi/`, `appunti/` ed `excel/`. Ogni sottocartella contiene un `.gitkeep` vuoto, che serve solo a farla registrare da git.
+
+Scelte dell'autore:
+- niente calendario né date: la struttura si riusa in più anni accademici;
+- nomi delle cartelle in italiano.
+
+Gli argomenti delle lezioni non sono ancora stati definiti.
