@@ -34,7 +34,7 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
-Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`, `7c9a24d` HANDOFF con `economia/`, `085e2a2` struttura di `economia/` per argomenti e primi quiz; poi verifica dei quiz 2021-2022, refusi corretti in 02–05 e script in `economia/strumenti/` (§6).
+Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`, `7c9a24d` HANDOFF con `economia/`, `085e2a2` struttura di `economia/` per argomenti e primi quiz; poi verifica dei quiz 2021-2022, refusi corretti in 02–05 e script in `economia/strumenti/`, correzioni del quiz 08 e slide di `01` in Beamer (§6).
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -140,7 +140,7 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 
 | Cartella | Contenuto (9/12/2026) |
 |---|---|
-| `01-introduzione_al_corso` | `slide/EducazioneFinanziaria.pptx` (copia della presentazione in `statistica/`) |
+| `01-introduzione_al_corso` | `slide/`: `EducazioneFinanziaria.pptx` (copia della presentazione in `statistica/`) e la versione Beamer, `EducazioneFinanziaria.tex` con il PDF e le immagini in `img/` (33 slide, vedi sotto) |
 | `02-leggi_finanziarie` | `esercizi/`: quiz 01_Leggi_capitalizzazione, 40 domande |
 | `03-rendite` | `esercizi/`: quiz 02_Rendite, 40 domande |
 | `04-ammortamenti` | `esercizi/`: quiz 03_Ammortamenti, 39 domande |
@@ -152,7 +152,29 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 | `10-fondo_pensione` | vuota |
 | `11-struttura_a_termine` | vuota |
 
-Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script di verifica e correzione (si lanciano da `economia/`, con `python3 strumenti/<script> <file.xml>`).
+Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script di verifica e correzione (si lanciano da `economia/`, con `python3 strumenti/<script> <file.xml>`) e `logo_unipd.py`, che ricolora il logo dell'Università per le slide.
+
+**Slide di `01` in Beamer (9/12/2026).** `slide/EducazioneFinanziaria.tex` è la presentazione pptx rifatta in Beamer, con il PDF accanto. Si compila da `slide/` con `latexmk -lualatex EducazioneFinanziaria`. Le immagini sono in `slide/img/` e si chiamano `sNN-…`, dove NN è il numero della slide nel pptx.
+- **Stile scelto dall'autore** fra quattro proposte, il «D minimale»:
+  - 4:3, sfondo bianco;
+  - titolo scuro a sinistra, sottotitolo rosso B3071B con un breve filo rosso;
+  - testo in Source Sans 3, formule in Latin Modern Math;
+  - piè di pagina con il sigillo, il link alla fonte e il numero.
+- **Caratteri uniformi.** L'autore non vuole caratteri e dimensioni diversi: è il motivo per cui non gli piace PowerPoint. Il testo è a 11 punti in tutte le slide. Per altre presentazioni si parte da questo preambolo. Se una slide non entra, si chiede all'autore prima di rimpicciolirla o di dividerla.
+- **Slide 29 e 30 divise.** Su richiesta dell'autore le slide 29 e 30 del pptx sono divise in due ciascuna, quindi le slide sono 33. Nei commenti del `.tex` i numeri sono quelli del pptx (29a, 29b, 30a, 30b).
+- **Altre differenze dal pptx**, tutte di impaginazione:
+  - in copertina ci sono il titolo e l'Università;
+  - «E pur si muove!» non è più in grassetto;
+  - le sottolineature sono diventate testo rosso, con il comando `\argomento`;
+  - nella slide 8 ogni pilastro sta su una riga («Primo Pilastro: LIQUIDITÀ»);
+  - la citazione di Petrolini (17) è in corsivo con il filo rosso;
+  - i loghi dei broker (18) sono in una griglia;
+  - «Accesso», «Costi fissi» e «Costi variabili» (19) sono in grassetto;
+  - le righe vuote sono diventate uno stacco uniforme.
+- **Note per chi presenta.** La nota della slide 3 c'è. Quella della slide 1, con nomi di persone, non è stata copiata.
+- **Logo e sigillo.** Il logo rosso e il sigillo vengono da `img/logo-unipd.png`, il logo bianco del pptx, con `strumenti/logo_unipd.py`.
+- **Controllo del testo.** Il testo è stato confrontato pagina per pagina con una conversione fedele al pptx, che ora è nel Cestino come `EducazioneFinanziaria-fedele-pptx.tex` e `.pdf`. Coincide, a parte le differenze elencate sopra.
+- **Come guardare le pagine:** `/usr/local/bin/gs -sDEVICE=png16m -r150 -o p%02d.png EducazioneFinanziaria.pdf`. Il testo che Ghostscript estrae da un PDF di LuaLaTeX non ha spazi, quindi i confronti si fanno sui caratteri.
 
 I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`, fine riga LF).
 

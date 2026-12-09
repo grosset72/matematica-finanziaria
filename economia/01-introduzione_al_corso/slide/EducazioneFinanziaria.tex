@@ -1,0 +1,553 @@
+% !TEX program = lualatex
+% Educazione Finanziaria: slide della lezione introduttiva, ricavate da
+% EducazioneFinanziaria.pptx (4:3). Le 31 slide del pptx qui sono 33, perché
+% la 29 e la 30 sono divise in due; i numeri nei commenti sono quelli del pptx.
+% Stile minimale: sfondo bianco, accenti nel rosso dell'Università di Padova,
+% un solo carattere per tutto il testo (Source Sans 3) e Latin Modern per le
+% formule. Si compila con LuaLaTeX: `latexmk -lualatex EducazioneFinanziaria`.
+% Il logo rosso e il sigillo (img/) sono ricavati da img/logo-unipd.png, il
+% logo bianco del pptx, con strumenti/logo_unipd.py.
+\documentclass[11pt,t]{beamer}
+
+\usefonttheme{professionalfonts}
+\usepackage[italian]{babel}
+\usepackage{unicode-math}
+\usepackage{tikz}
+
+% ---------------------------------------------------------------------------
+% Caratteri
+\setsansfont{SourceSans3}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-RegularIt,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt]
+\newfontfamily\leggero{SourceSans3}[Extension=.otf, UprightFont=*-Light, ItalicFont=*-LightIt]
+\setmathfont{Latin Modern Math}[Scale=MatchLowercase]
+\AtBeginDocument{\frenchspacing}   % spazio normale dopo i punti (art. 13, D.P.R.)
+
+\title{Educazione Finanziaria}
+\author{Prof.~Luca Grosset}
+\institute{Dipartimento di Matematica “Tullio Levi-Civita”\\Università degli Studi di Padova}
+\date{}
+
+\graphicspath{{img/}}
+\definecolor{rossopadova}{HTML}{B3071B}
+\urlstyle{same}
+
+% ---------------------------------------------------------------------------
+% Aspetto: sfondo bianco, titoli scuri, accenti rossi
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=9mm, text margin right=9mm}
+\setbeamercolor{normal text}{fg=black!85}
+\setbeamercolor{structure}{fg=rossopadova}
+\setbeamercolor{frametitle}{fg=black!85}
+\setbeamercolor{framesubtitle}{fg=rossopadova}
+
+\makeatletter
+% Titolo a sinistra, sottotitolo rosso sotto, breve filo rosso
+\setbeamertemplate{frametitle}{%
+  \vspace*{4.5mm}%
+  {\usebeamercolor[fg]{frametitle}\fontsize{18}{21}\selectfont\bfseries
+   \insertframetitle\par}%
+  \ifx\insertframesubtitle\@empty\else
+    \vspace{0.6mm}%
+    {\usebeamercolor[fg]{framesubtitle}\fontsize{10.5}{12}\selectfont
+     \insertframesubtitle\par}%
+  \fi
+  \nointerlineskip\vspace{2.4mm}%
+  \hbox{\color{rossopadova}\vrule width 14mm height 1.2pt}%
+  \vspace{-1.3mm}}
+
+% Piè di pagina: sigillo a sinistra; a destra la fonte, se c'è, e il numero
+% \fonte{indirizzo}: collegamento alla fonte della slide, nel piè di pagina
+\newcommand{\fonte}[1]{\gdef\fonteattuale{\url{#1}}}
+\let\fonteattuale\@empty
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace*{9mm}%
+    \raisebox{-0.5mm}{\includegraphics[height=5mm]{sigillo-unipd-rosso}}\hfill
+    {\color{black!55}\fontsize{7}{8}\selectfont\fonteattuale}\hspace{3mm}%
+    \makebox[3.5mm][r]{\color{black!45}\fontsize{8}{9}\selectfont\insertframenumber}%
+    \hspace*{9mm}}%
+  \vspace*{4mm}%
+  \global\let\fonteattuale\@empty}
+
+% Elenchi: quadratino rosso al primo livello, trattino grigio ai successivi,
+% stessa dimensione del testo a ogni livello
+\setbeamertemplate{itemize item}{\raisebox{0.25ex}{\color{rossopadova}\rule{0.55ex}{0.55ex}}}
+\setbeamertemplate{itemize subitem}{\color{black!45}–}
+\setbeamertemplate{itemize subsubitem}{\color{black!45}–}
+\setbeamerfont*{itemize item}{}
+\setbeamerfont*{itemize subitem}{}
+\setbeamerfont*{itemize subsubitem}{}
+\setbeamerfont*{itemize/enumerate subbody}{}
+\setbeamerfont*{itemize/enumerate subsubbody}{}
+\setlength{\leftmargini}{5mm}
+\setlength{\leftmarginii}{4.5mm}
+\setlength{\leftmarginiii}{4.5mm}
+\def\@listi{\leftmargin\leftmargini \topsep 2pt \partopsep\z@ \parsep\z@ \itemsep 1.5pt}
+\let\@listI\@listi
+\def\@listii{\leftmargin\leftmarginii \topsep 1pt \partopsep\z@ \parsep\z@ \itemsep 1pt}
+\def\@listiii{\leftmargin\leftmarginiii \topsep 1pt \partopsep\z@ \parsep\z@ \itemsep 1pt}
+\makeatother
+
+% \stacco: pausa fra gruppi di voci (nel pptx erano righe vuote)
+\newcommand{\stacco}{\vspace{2.5mm}}
+% \argomento{testo}: argomento di matematica finanziaria del corso
+% (nel pptx era sottolineato)
+\newcommand{\argomento}[1]{\textcolor{rossopadova}{#1}}
+% \figura{file}{altezza}: immagine centrata, larga al più quanto il testo
+\newcommand{\figura}[2]{%
+  {\centering\includegraphics[width=\linewidth,height=#2,keepaspectratio]{#1}\par}}
+% \marchio{larghezza}{ritaglio}{file}: logo senza i bordi trasparenti, al
+% centro di una casella larga mezza riga; le larghezze danno a ogni logo la
+% stessa area, così sembrano grandi uguali. Il ritaglio (sinistra, basso,
+% destra, alto) è in bp: le immagini sono a 96 dpi, un pixel vale 0,75 bp.
+\newcommand{\marchio}[3]{%
+  \parbox[c][14mm][c]{0.5\linewidth}{\centering
+    \includegraphics[width=#1,trim=#2,clip]{#3}}}
+
+% Prima e ultima slide: logo, titolo grande, filo rosso, autore e dipartimento
+\newcommand{\paginabianca}[1]{%
+  \begin{frame}[plain]
+    \vspace*{2mm}
+    \includegraphics[height=13mm]{logo-unipd-rosso}\par
+    \vspace{17mm}
+    {\fontsize{24}{28}\selectfont\bfseries #1\par}
+    \vspace{3mm}
+    {\color{rossopadova}\rule{20mm}{1.5pt}}\par
+    \vspace{6mm}
+    {\fontsize{12}{14}\selectfont\insertauthor\par}
+    \vspace{1mm}
+    {\color{black!60}\fontsize{9}{11}\selectfont\insertinstitute\par}
+  \end{frame}}
+\newcommand{\copertina}{\paginabianca{\inserttitle}}
+\newcommand{\chiusura}{\paginabianca{Grazie per l’attenzione!}}
+
+% \citazione[nota per chi presenta]{testo}{autore}: citazione a tutta pagina
+\newcommand{\citazione}[3][]{%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[text width=92mm, inner xsep=5mm, inner ysep=1mm, align=left] (q)
+        at ([yshift=2mm]current page.center)
+        {{\leggero\itshape\fontsize{18}{23}\selectfont #2\par}
+         \vspace{5mm}{\color{rossopadova}\fontsize{11}{13}\selectfont #3\par}};
+      \draw[rossopadova, line width=1.5pt] (q.north west) -- (q.south west);
+    \end{tikzpicture}
+    \if\relax\detokenize{#1}\relax\else\note{#1}\fi
+  \end{frame}}
+% \citazionebreve{testo}{autore}: citazione dentro una slide, con il filo rosso
+\newcommand{\citazionebreve}[2]{%
+  \par\noindent
+  \hbox{{\color{rossopadova}\vrule width 1.2pt}\hspace{3mm}%
+    \begin{minipage}{\dimexpr\linewidth-4.2mm\relax}\raggedright
+      {\itshape #1\par}
+      \vspace{1mm}
+      {\color{rossopadova}#2\par}
+    \end{minipage}}\par}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+% 1
+\copertina
+
+% ---------------------------------------------------------------------------
+% 2
+\begin{frame}[plain,c]
+  \centering\includegraphics[height=84mm]{s02-problema}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 3
+\citazione[Concedere beneficio del dubbio sulle mie capacità didattiche]
+  {“Young man, in mathematics you don’t understand things.
+   You just get used to them.”}
+  {John von Neumann}
+
+% ---------------------------------------------------------------------------
+% 4
+\begin{frame}[c]{Educazione Finanziaria}{Commissione Europea, Luglio 2023}
+  \figura{s04-eurobarometro}{56mm}
+  \fonte{https://europa.eu/eurobarometer/surveys/detail/2953}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 5
+\begin{frame}[c]{Finanza Personale}{E pur si muove!}
+  \figura{s05-thebull}{56mm}
+  \fonte{https://www.youtube.com/@thebull_finance}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 6
+\begin{frame}[c]{Finanza Personale}{E pur si muove!}
+  \figura{s06-coletti}{56mm}
+  \fonte{https://www.youtube.com/@PaoloColetti/featured}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 7
+\begin{frame}[c]{Finanza Personale}{E pur si muove!}
+  \figura{s07-mr-rip}{45mm}
+  \vspace{2mm}
+  {\centering R.I.P. = Retire In Progress;\\
+   F.I.R.E. = Financial Independence, Retire Early\par}
+  \fonte{https://www.youtube.com/@mr_rip/featured}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 8
+\begin{frame}{I 4 pilastri della Finanza Personale}{Come allocare il proprio patrimonio}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.58\textwidth}
+      \textit{Ipotesi iniziale:}\\
+      Abbiamo un patrimonio da investire\\
+      (Without loss of generality, of course!)\par
+      \stacco
+      \textbf{Primo Pilastro}: LIQUIDITÀ\par
+      \stacco
+      \textbf{Secondo Pilastro}: SPESE IMPREVISTE\par
+      \stacco
+      \textbf{Terzo Pilastro}: SPESE PREVEDIBILI\par
+      \stacco
+      \textbf{Quarto Pilastro}: INVESTIMENTI A LUNGO TERMINE (più di 10 anni)\par
+    \end{column}
+    \begin{column}{0.37\textwidth}
+      \includegraphics[width=\linewidth]{s08-pilastri}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 9: le due immagini compaiono una alla volta, come nell'originale
+\begin{frame}[c]{Liquidità}{Conto corrente}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.42\textwidth}
+      \uncover<2->{\includegraphics[width=\linewidth]{s09-banca}}
+    \end{column}
+    \begin{column}{0.53\textwidth}
+      \uncover<3->{\includegraphics[width=\linewidth]{s09-carte}}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 10
+\begin{frame}{Caratteristiche}{Conto corrente}
+  \begin{itemize}
+    \item IBAN (International Bank Account Number)
+    \item Ordinare o ricevere bonifici
+    \item Pagare F24 (Delega di pagamento unificata), …
+    \item Domiciliare utenze SDD (Sepa Direct Debit)
+    \item Prelevare e versare contanti
+    \item Libretto assegni
+    \item Carta di debito
+    \item Carta di credito
+    \item …\stacco
+    \item Costo tenuta conto
+    \item Interessi attivi e passivi in caso di fido
+  \end{itemize}
+  \fonte{https://www.confrontaconti.it/conti-correnti/confronto-preventivi-conti-correnti.aspx}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 11
+\begin{frame}{Fiscalità}{Conto corrente}
+  \begin{itemize}
+    \item Gratuito se giacenza media annua < 5.000 Euro\stacco
+    \item 34,20 Euro se giacenza media annua > 5.000 Euro\stacco
+    \item Sugli interessi attivi tassazione al 26\%\stacco
+    \item Garantito dal Fondo Interbancario di tutela dei Depositi (FITD) fino a 100.000 Euro
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 12
+\begin{frame}[c]{Spese impreviste}{Conto di deposito}
+  \figura{s12-ing-direct}{52mm}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 13
+\begin{frame}{Caratteristiche}{Conto di deposito}
+  \begin{itemize}
+    \item IBAN (International Bank Account Number)
+    \item Ordinare o ricevere bonifici verso conti predefiniti
+    \item Interessi attivi
+    \item Liberi o vincolati
+    \item Deposito minimo\stacco
+    \item \argomento{Regime dell’interesse semplice}
+    \begin{itemize}
+      \item Capitale
+      \item Montante
+      \item Interessi
+    \end{itemize}
+  \end{itemize}
+  \fonte{https://www.confrontaconti.it/conti-di-deposito/confronto-preventivi-conti-deposito.aspx}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 14
+\begin{frame}[c]{Numeri creditori}{Conto di deposito}
+  \figura{s14-numeri-creditori}{58mm}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 15
+\begin{frame}{Fiscalità}{Conto di deposito}
+  \begin{itemize}
+    \item 0,20\% sul saldo al 31/12 (patrimoniale), minimo 1 Euro\stacco
+    \item Sugli interessi attivi tassazione al 26\%\stacco
+    \item Garantito dal Fondo Interbancario di tutela dei Depositi (FITD) fino a 100.000 Euro
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 16: prima si vede la foto, al clic compare il testo
+\begin{frame}{Fiscalità}{Conto di deposito}
+  \only<1>{\figura{s16-bollo}{56mm}}%
+  \only<2>{%
+    Si tratta dell’imposta di bollo sui prodotti finanziari, regolata dal
+    D.P.R. 642/1972 (art.~13, comma 2-ter della Tariffa) e portata all’aliquota
+    attuale dello 0,20\% dalla Legge di Stabilità 2014.\par
+    \stacco
+    Viene comunemente definita dagli analisti e dalla stampa finanziaria una
+    \textbf{patrimoniale silenziosa (o “mini-patrimoniale”)}, perché non colpisce
+    il guadagno (gli interessi maturati, già tassati al 26\%), ma il
+    \textbf{capitale stesso detenuto}, indipendentemente dal fatto che
+    l’investimento abbia generato un profitto o una perdita.\par}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 17
+\begin{frame}{Fiscalità}{Conto di deposito}
+  \citazionebreve{«Bisogna prendere il denaro dove si trova: presso i poveri.
+    Hanno poco, ma sono in tanti».}{Ettore Petrolini (1884–1936)}
+  \stacco
+  \textbf{… soprattutto non possono scappare…}\par
+  \stacco
+  {\centering
+   \includegraphics[height=36mm]{s17-foto-1}\hspace{6mm}%
+   \includegraphics[height=36mm]{s17-foto-2}\par}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 18: i loghi in una griglia regolare
+\begin{frame}[c]{Accesso ai mercati finanziari}{Conto titoli}
+  \noindent
+  \marchio{25.3mm}{32.25 130.5 32.25 130.5}{s18-broker-1}%
+  \marchio{31.0mm}{0 179.25 5.25 179.25}{s18-broker-2}\par\noindent
+  \marchio{31.3mm}{12 183.75 12.75 183.75}{s18-broker-3}%
+  \marchio{48.1mm}{23.25 252 23.25 252}{s18-broker-4}\par\noindent
+  \marchio{27.0mm}{15 144.75 15 144}{s18-broker-5}%
+  \marchio{21.1mm}{140.25 99.75 126 131.25}{s18-broker-6}\par\noindent
+  \marchio{33.5mm}{1.5 196.5 2.25 195.75}{s18-broker-7}%
+  \marchio{27.9mm}{24.75 158.25 24 158.25}{s18-broker-8}\par
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 19
+\begin{frame}{Accesso ai mercati finanziari}{Conto titoli}
+  \textbf{Accesso}
+  \begin{itemize}
+    \item MOT = Mercato Obbligazionario Telematico
+    \item MTA = Mercato Telematico Azionario
+  \end{itemize}
+  \stacco
+  \textbf{Costi fissi}
+  \begin{itemize}
+    \item tenuta portafoglio titoli
+  \end{itemize}
+  \textbf{Costi variabili}
+  \begin{itemize}
+    \item costi di acquisto e vendita titoli
+    \begin{itemize}
+      \item fissi per ogni acquisto o vendita
+      \item variabili: percentuale sull’operazione (con minimo e massimo: floor and cap)
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 20
+\begin{frame}[c]{Spese previste}{Obbligazioni}
+  \figura{s20-btp-valore}{32mm}
+  \fonte{https://www.simpletoolsforinvestors.eu/index.shtml}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 21
+\begin{frame}{Caratteristiche}{Obbligazioni}
+  \begin{itemize}
+    \item Richiede un deposito titoli\stacco
+    \item Obbligazione, prezzo di emissione 100
+    \item Cedole annuali, semestrali, …
+    \item A scadenza restituisce capitale 100
+    \item Prediligere le «plain vanilla» tasso fisso\stacco
+    \item Il loro prezzo varia nel tempo per due motivi:
+    \begin{itemize}
+      \item cambio condizioni di mercato
+      \item cambio affidabilità emittente\stacco
+    \end{itemize}
+    \item \argomento{Regime dell’interesse composto}
+    \begin{itemize}
+      \item[] TIR.X(flussi;scadenze)
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 22
+\begin{frame}{Fiscalità}{Obbligazioni}
+  \begin{itemize}
+    \item 0,20\% sul saldo al 31/12 (patrimoniale), minimo 1 Euro\stacco
+    \item Interessi attivi e sulle plusvalenze tassazione al 26\%
+    \item Per i titoli di stato, sugli interessi attivi e sulle plusvalenze
+      tassazione ridotta al 12,5\%
+    \item Possibilità di compensare plusvalenze e minusvalenze\stacco
+    \item Attenzione al regime amministrato o dichiarativo!
+    \item Nessuna garanzia!
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 23
+\begin{frame}[c]{Investimenti a lungo termine}{Azioni, ETF}
+  \figura{s23-grafico}{52mm}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 24
+\begin{frame}{Caratteristiche}{Azioni, ETF}
+  \begin{itemize}
+    \item Richiede un conto titoli\stacco
+    \begin{itemize}
+      \item \argomento{Teoria di Portafoglio alla Markowitz}
+      \item Bilanciamento tra
+      \begin{itemize}
+        \item rendimento
+        \item rischio
+      \end{itemize}
+      \item Effetto diversificazione, importanza degli ETF\stacco
+    \end{itemize}
+    \item Dalle serie storiche un intervallo di 10 anni permette, quasi sempre,
+      di ottenere un rendimento più elevato di quello del mercato obbligazionario
+  \end{itemize}
+  \fonte{https://www.justetf.com/it/}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 25
+\begin{frame}{Fiscalità}{Azioni, ETF}
+  \begin{itemize}
+    \item 0,20\% sul saldo al 31/12 (patrimoniale), minimo 1 Euro\stacco
+    \item Dividendi e plusvalenze tassate al 26\%
+    \item Possibilità di compensare le plusvalenze e minusvalenze (con altri
+      redditi diversi, normativa fiscale complessa)\stacco
+    \item Attenzione al regime amministrato o dichiarativo!
+    \item Elevata volatilità!
+    \item Nessuna garanzia!
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 26
+\begin{frame}{Fiscalità}{Plusvalenze e minusvalenze}
+  \begin{itemize}
+    \item \textbf{Plusvalenza}: vendo a un prezzo più alto di quello di acquisto
+      → tassata al \textbf{26\%} (12,5\% sui titoli di stato)
+    \item \textbf{Minusvalenza}: vendo in perdita → non si paga nulla e la
+      perdita resta come credito, il cosiddetto \textbf{zainetto fiscale}
+    \item \textbf{Compensazione}: le minusvalenze riducono le plusvalenze
+      realizzate nello stesso anno e nei \textbf{4 anni successivi}, poi scadono
+    \begin{itemize}
+      \item es.: plusvalenza di 1.000 Euro, minusvalenza dell’anno prima di
+        600 Euro → si paga il 26\% su 400 Euro = 104 Euro invece di 260
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 27
+\begin{frame}{Fiscalità}{Compensazione}
+  \begin{itemize}
+    \item \textbf{Attenzione agli ETF!}
+    \begin{itemize}
+      \item i guadagni sono \textit{redditi di capitale}: non si compensano con
+        le minusvalenze
+      \item le perdite sono \textit{redditi diversi}: compensano i guadagni su
+        azioni e obbligazioni
+    \end{itemize}
+    \item Dividendi e cedole non si compensano mai
+    \item \textbf{Regime amministrato}: la banca compensa in automatico
+    \item \textbf{Regime dichiarativo}: si compensa nella dichiarazione dei redditi
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 28
+\begin{frame}[c]{Investimento a lungo termine}{Fondo pensione}
+  \figura{s28-orsetto}{56mm}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 29a: la slide 29 del pptx è divisa in due, perché entri con il carattere normale
+\begin{frame}{Caratteristiche}{Fondi pensione}
+  \begin{itemize}
+    \item \textbf{Fondi chiusi (negoziali)}: per i lavoratori di una categoria
+      o azienda; contributo del datore di lavoro; costi bassi
+    \item \textbf{Fondi aperti}: istituiti da banche, SGR, SIM, assicurazioni;
+      aperti a tutti
+    \item \textbf{PIP}: contratti assicurativi, solo adesione individuale;
+      costi in genere più alti
+    \item Si può versare il TFR; si sceglie un comparto (garantito,
+      obbligazionario, bilanciato, azionario)
+  \end{itemize}
+  \fonte{https://www.covip.it/}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 29b
+\begin{frame}{Caratteristiche}{Fondi pensione}
+  \begin{itemize}
+    \item Al pensionamento: fino al \textbf{60\%} in capitale, il resto in
+      rendita (anche a durata definita o con prelievi liberi)
+    \item Anticipazioni (spese sanitarie, prima casa, altre esigenze);
+      trasferimento ad altro fondo dopo 2 anni
+    \item Dal 1° luglio 2026 adesione automatica dei neoassunti del settore
+      privato (rinuncia entro 60 giorni)
+    \item Vigilanza COVIP; per confrontare i costi si usa l’ISC
+  \end{itemize}
+  \fonte{https://www.covip.it/}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 30a: anche la slide 30 del pptx è divisa in due
+\begin{frame}{Fiscalità}{Fondi pensione}
+  \begin{itemize}
+    \item Contributi \textbf{deducibili} dal reddito fino a \textbf{5.300 Euro}
+      all’anno dal 2026 (il TFR versato non rientra nel limite)
+    \begin{itemize}
+      \item es.: versati 5.000 Euro → IRPEF in meno di 1.150 Euro con aliquota
+        marginale 23\%, 1.650 Euro con 33\%, 2.150 Euro con 43\%
+    \end{itemize}
+    \item Rendimenti tassati al \textbf{20\%} sul maturato annuo (12,5\% sulla
+      parte in titoli di stato)
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 30b
+\begin{frame}{Fiscalità}{Fondi pensione}
+  \begin{itemize}
+    \item Prestazioni tassate al \textbf{15\%}, ridotto dello 0,30\% per ogni
+      anno oltre il 15°, fino a un \textbf{minimo del 9\%}
+    \item Anticipazioni per prima casa e altre esigenze: 23\%
+    \item \textbf{Niente imposta di bollo} dello 0,20\%
+    \item \textbf{Non entra nell’ISEE} (la rendita sì, come reddito)
+    \item Nessuna garanzia, salvo il comparto garantito!
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 31
+\chiusura
+
+\end{document}
