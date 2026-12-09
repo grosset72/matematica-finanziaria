@@ -1,6 +1,7 @@
 # Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 9 dicembre 2026)
 
-Cartella: `/Users/luca.grosset/Documents/matematica-finanziaria`, repository git, ramo `main`.
+Repository git: `/Users/luca.grosset/Documents/matematica-finanziaria`, ramo `main`.
+Dal 9/12/2026 tutto il materiale sta nella sottocartella `statistica/` (presentazione, `domande/`, `strumenti/`, questo HANDOFF, l'anteprima). Nella radice restano solo `.git` e `.gitignore`. I percorsi relativi in questo file partono da `statistica/`.
 Remote: `https://github.com/grosset72/matematica-finanziaria.git` (pubblico).
 Push con `GIT_TERMINAL_PROMPT=0 git push`; `gh` non è installato.
 
@@ -31,7 +32,7 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
-Al 9/12/2026 tutto è nel commit e su `origin/main`; il repository è pulito.
+Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`).
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -116,7 +117,7 @@ Si lanciano con `python3`. Vanno tenuti qui: lo scratchpad delle sessioni è tem
 - `genera_swap.py out.json` (seme 20261128), poi `scrivi_swap.py out.json file.xml`, che numera da 31_irs. Rilanciati il 27/11, riproducono identico il file in `domande/`.
 - `verifica_swap.py file.xml [altro.xml …]`: verifica indipendente delle domande sugli swap. Ricava i dati dal testo e ricalcola con `Decimal` a 60 cifre, con un procedimento diverso da quello di `genera_swap.py`; controlla anche gli elenchi tra parentesi, il formato delle risposte, «senza separatore delle migliaia» e le tabelle ripetute. Sui due file degli swap: 50/50 risposte corrette.
 - `fix_forward.py file.xml`, `fix_swap.py file.xml`: correzioni di testo già applicate alle domande originali. Se si rilanciano si fermano per assert, senza toccare il file.
-- `anteprima_domande.py out.html file1.xml [file2.xml …]`: crea una pagina HTML autonoma che mostra le domande come in Moodle, con una scheda per file, la casella di risposta e la soluzione in verde (casella «mostra soluzioni» per nasconderle). L'anteprima di tutte le 170 domande è salvata in `anteprima_domande.html` nella cartella principale: si apre con un doppio clic e non serve un server. Non va su git perché contiene le soluzioni. Per rigenerarla, da `domande/`:
+- `anteprima_domande.py out.html file1.xml [file2.xml …]`: crea una pagina HTML autonoma che mostra le domande come in Moodle, con una scheda per file, la casella di risposta e la soluzione in verde (casella «mostra soluzioni» per nasconderle). L'anteprima di tutte le 170 domande è salvata in `statistica/anteprima_domande.html`: si apre con un doppio clic e non serve un server. Non va su git perché contiene le soluzioni. Per rigenerarla, da `statistica/domande/`:
   `python3 ../strumenti/anteprima_domande.py ../anteprima_domande.html *N0-11*.xml "domande-11 "*.xml *N0-12*.xml "domande-12 "*.xml *N0-13*.xml "domande-13 "*.xml`
 - `slide_fondi_pensione.py`, `slide_intro_fondo_pensione.py`, `slide_plus_minusvalenze.py`: costruiscono le slide aggiunte, partendo dal pptx scompattato. Sono già applicati e servono solo come riferimento.
 
