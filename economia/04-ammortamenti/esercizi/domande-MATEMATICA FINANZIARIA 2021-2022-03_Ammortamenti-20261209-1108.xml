@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/03_Ammortamenti</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/03_Ammortamenti/03_Esame</text>
+    </category>
+    <info format="html">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 18705  -->
+  <question type="shortanswer">
+    <name>
+      <text>01</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un finanziamento di 150.000 Euro viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso mensile&nbsp; composto dello 0,5% della durata di 10 anni. Costruire il piano di ammortamento e calcolare il debito residuo dopo il pagamento della 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>130798</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18706  -->
+  <question type="shortanswer">
+    <name>
+      <text>02</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 170.000 Euro che viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso mensile&nbsp; composto dello 0,75% della durata di 7 anni. Calcolare la quota capitale al pagamento della 10-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1562</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18707  -->
+  <question type="shortanswer">
+    <name>
+      <text>03</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 120.000 Euro che viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 4% della durata di 5 anni. Calcolare la quota interessi versata al pagamento della 15-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>314</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18708  -->
+  <question type="shortanswer">
+    <name>
+      <text>04</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 75.000 Euro che viene restituito mediante versamenti bimestrali a rata costante, immediata, posticipata, regolata al tasso annuo in capitalizzazione composta del 6% della durata di 8 anni. Calcolare il debito residuo dopo il pagamento della 21-esima rata.&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>46429</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18709  -->
+  <question type="shortanswer">
+    <name>
+      <text>05</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 125.000 Euro che viene restituito mediante versamenti semestrali a rata costante, immediata, posticipata, regolata al tasso annuo composto del 7% della durata di 20 anni. Calcolare la quota capitale relativa al versamento della 10-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2032</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18710  -->
+  <question type="shortanswer">
+    <name>
+      <text>06</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 80.000 Euro che viene restituito mediante versamenti trimestrali a rata costante, immediata, posticipata, regolata al tasso annuo composto del 5% della durata di 4 anni. Calcolare la quota interessi versata al pagamento della 15-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>133</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18711  -->
+  <question type="shortanswer">
+    <name>
+      <text>07</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 160.000 Euro che viene restituito mediante versamenti mensili a quota capitale costante, immediati, posticipati, regolati al tasso mensile composto dello 0,5% della durata di 10 anni. Costruire il piano di ammortamento e calcolare l'importo della 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2007</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18712  -->
+  <question type="shortanswer">
+    <name>
+      <text>08</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 60.000 Euro che viene restituito mediante versamenti mensili a quota capitale costante, immediati, posticipati, regolati al tasso annuo nominale convertibile mensilmente del 4% della durata di 3 anni. Costruire il piano di ammortamento e calcolare il debito residuo dopo il versamento della 21-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25000</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18713  -->
+  <question type="shortanswer">
+    <name>
+      <text>09</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 50.000 Euro che viene restituito mediante versamenti mensili a quota capitale costante, immediati, posticipati, regolati al tasso mensile composto dello 0,5% della durata di 5 anni. Costruire il piano di ammortamento e calcolare la quota interessi contenuta nella 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>171</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18714  -->
+  <question type="shortanswer">
+    <name>
+      <text>10</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 180.000 Euro che viene restituito mediante versamenti semestrali a quota capitale costante, immediati, posticipati, regolati al tasso annuo composto del 6% della durata di 10 anni. Costruire il piano di ammortamento e calcolare l'importo della 10-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>11927</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18715  -->
+  <question type="shortanswer">
+    <name>
+      <text>11</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 30.000 Euro che viene restituito mediante versamenti trimestrali a quota capitale costante, immediati, posticipati, regolati al tasso annuo composto del 4% della durata di 3 anni. Costruire il piano di ammortamento e calcolare il debito residuo dopo il versamento della 7-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12500</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18716  -->
+  <question type="shortanswer">
+    <name>
+      <text>12</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 40.000 Euro che viene restituito mediante versamenti bimestrali a quota capitale costante, immediati, posticipati, regolati al tasso annuo composto del 9% della durata di 5 anni. Costruire il piano di ammortamento e calcolare la quota interessi contenuta nella 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>212</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18717  -->
+  <question type="shortanswer">
+    <name>
+      <text>13</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 40.000 Euro che si vuole restituire in 5 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso mensile composto dello 0,5%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo nominale convertibile mensilmente del 5%. Calcolare rata (quota interesse + quota capitale) necessaria estinguere il finanziamento mediante questo piano di ammortamento a due tassi.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>788</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18718  -->
+  <question type="shortanswer">
+    <name>
+      <text>14</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 75.000 Euro che si vuole restituire in 7 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo nominale convertibile mensilmente del 8%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo nominale convertibile mensilmente del 5%. Calcolare la differenza tra la rata totale (quota interesse + quota capitale) che si ottiene in questo piano di ammortamento a due tassi e quella che si otterrebbe con un piano di ammortamento a rata costante, mensile, immediata, posticipata regolato al tasso di interesse annuo convertibile mensilmente dell'8%. &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>79</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18719  -->
+  <question type="shortanswer">
+    <name>
+      <text>15</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 85.000 Euro che si vuole restituire in 12 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo nominale convertibile mensilmente del 9%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo nominale convertibile mensilmente del 7%. Calcolare rata (quota interesse + quota capitale) necessaria estinguere il finanziamento mediante questo piano di ammortamento a due tassi.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1016</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18720  -->
+  <question type="shortanswer">
+    <name>
+      <text>16</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 80.000 Euro che si vuole restituire in 10 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo composto del 7%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo composto del 3%. Calcolare rata (quota interesse + quota capitale) necessaria estinguere il finanziamento mediante questo piano di ammortamento a due tassi.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1026</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18721  -->
+  <question type="shortanswer">
+    <name>
+      <text>17</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 45.000 Euro che si vuole restituire in 6 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo composto del 4%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo composto del 3%. Calcolare la differenza tra la rata totale (quota interesse + quota capitale) che si ottiene in questo piano di ammortamento a due tassi e quella che si otterrebbe con un piano di ammortamento a rata costante, mensile, immediata, posticipata regolato al tasso di interesse annuo composto dell'4%. &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>17</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18722  -->
+  <question type="shortanswer">
+    <name>
+      <text>18</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un finanziamento di 120.000 Euro viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 6% della durata di 10 anni. Subito dopo il pagamento della 24-esima rata il finanziamento viene rinegoziato al tasso annuo nominale convertibile mensilmente del 5% (tutti gli altri parametri rimangono gli stessi: versamenti mensili a rata costante, immediata, posticipata, inoltre le scadenze delle singole rate rimangono invariate in modo che il finanziamento si chiuda nei 10 anni inizialmente previsti). Calcolare la rata dopo la rinegoziazione.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1283</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18723  -->
+  <question type="shortanswer">
+    <name>
+      <text>19</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un finanziamento di 115.000 Euro viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 7% della durata di 10 anni. Subito dopo il pagamento della 36-esima rata il finanziamento viene rinegoziato con lo scopo di abbassare la rata a 1.000 Euro. Sapendo che tutti gli altri parametri rimangono invariati calcolare il minimo numero di ulteriori rate (in aggiunta alle 36 già pagate) necessarie per ripagare completamente il debito residuo.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>125</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/03_Ammortamenti/03_Esercizi</text>
+    </category>
+    <info format="html">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 18724  -->
+  <question type="shortanswer">
+    <name>
+      <text>21</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un finanziamento di 125.000 Euro viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 5,5% della durata di 6 anni. Costruire il piano di ammortamento e calcolare il debito residuo dopo il pagamento della 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>94298</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18725  -->
+  <question type="shortanswer">
+    <name>
+      <text>22</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 185.000 Euro che viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 2,5% della durata di 20 anni. Calcolare la quota capitale al pagamento della 10-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>606</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18726  -->
+  <question type="shortanswer">
+    <name>
+      <text>23</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 94.000 Euro che viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 4,5% della durata di 12 anni. Calcolare la quota interessi versata al pagamento della 15-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>326</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18727  -->
+  <question type="shortanswer">
+    <name>
+      <text>24</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 77.000 Euro che viene restituito mediante versamenti bimestrali a rata costante, immediata, posticipata, regolata al tasso annuo in capitalizzazione composta del 2,5% della durata di 7 anni. Calcolare il debito residuo dopo il pagamento della 22-esima rata.&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>38328</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18728  -->
+  <question type="shortanswer">
+    <name>
+      <text>25</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 55.000 Euro che viene restituito mediante versamenti semestrali a rata costante, immediata, posticipata, regolata al tasso annuo composto del 2,25% della durata di 15 anni. Calcolare la quota capitale relativa al versamento della 11-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1736</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18729  -->
+  <question type="shortanswer">
+    <name>
+      <text>26</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 80.000 Euro che viene restituito mediante versamenti trimestrali a rata costante, immediata, posticipata, regolata al tasso annuo composto del 5,5% della durata di 14 anni. Calcolare la quota interessi versata al pagamento della 15-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>879</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18730  -->
+  <question type="shortanswer">
+    <name>
+      <text>27</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 26.000 Euro che viene restituito mediante versamenti mensili a quota capitale costante, immediati, posticipati, regolati al tasso annuo nominale convertibile mensilmente del 4,25% della durata di 7 anni. Costruire il piano di ammortamento e calcolare l'importo della 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>381</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18731  -->
+  <question type="shortanswer">
+    <name>
+      <text>28</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 65.000 Euro che viene restituito mediante versamenti mensili a quota capitale costante, immediati, posticipati, regolati al tasso mensile composto dello 0,3125% della durata di 6 anni. Costruire il piano di ammortamento e calcolare il debito residuo dopo il versamento della 21-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>46042</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18732  -->
+  <question type="shortanswer">
+    <name>
+      <text>29</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 48.000 Euro che viene restituito mediante versamenti mensili a quota capitale costante, immediati, posticipati, regolati al tasso annuo nominale convertibile mensilmente del 3,75% della durata di 8 anni. Costruire il piano di ammortamento e calcolare la quota interessi contenuta nella 20-esima rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>120</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18733  -->
+  <question type="shortanswer">
+    <name>
+      <text>30</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 48.000 Euro che viene restituito mediante versamenti semestrali a quota capitale costante, immediati, posticipati, regolati al tasso annuo composto del 4,25% della durata di 7 anni. Costruire il piano di ammortamento e calcolare l'importo della 10-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3789</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18734  -->
+  <question type="shortanswer">
+    <name>
+      <text>31</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 87.000 Euro che viene restituito mediante versamenti trimestrali a quota capitale costante, immediati, posticipati, regolati al tasso annuo composto del 6,25% della durata di 2 anni. Costruire il piano di ammortamento e calcolare il debito residuo dopo il versamento della 7-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10875</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18735  -->
+  <question type="shortanswer">
+    <name>
+      <text>32</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento relativo ad un finanziamento di 20.000 Euro che viene restituito mediante versamenti bimestrali a quota capitale costante, immediati, posticipati, regolati al tasso annuo composto del 5% della durata di 2 anni. Costruire il piano di ammortamento e calcolare la quota interessi contenuta nella 10-ma rata. &nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>41</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18736  -->
+  <question type="shortanswer">
+    <name>
+      <text>33</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 85.000 Euro che si vuole restituire in 15 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo nominale convertibile mensilmente del 6%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo nominale convertibile mensilmente del 4%. Calcolare rata (quota interesse + quota capitale) necessaria estinguere il finanziamento mediante questo piano di ammortamento a due tassi.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>770</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18737  -->
+  <question type="shortanswer">
+    <name>
+      <text>34</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 100.000 Euro che si vuole restituire in 10 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo nominale convertibile mensilmente del 4,75%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo nominale convertibile mensilmente del 4,50%. Calcolare la differenza tra la rata totale (quota interesse + quota capitale) che si ottiene in questo piano di ammortamento a due tassi e quella che si otterrebbe con un piano di ammortamento a rata costante, mensile, immediata, posticipata regolato al tasso di interesse annuo convertibile mensilmente dell'4,75%. &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18738  -->
+  <question type="shortanswer">
+    <name>
+      <text>35</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 65.000 Euro che si vuole restituire in 8 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo nominale convertibile mensilmente del 4,25%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo nominale convertibile mensilmente del 3,25%. Calcolare rata (quota interesse + quota capitale) necessaria estinguere il finanziamento mediante questo piano di ammortamento a due tassi.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>824</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18739  -->
+  <question type="shortanswer">
+    <name>
+      <text>36</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 30.000 Euro che si vuole restituire in 3 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo composto del 5%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo composto del 3%. Calcolare rata (quota interesse + quota capitale) necessaria estinguere il finanziamento mediante questo piano di ammortamento a due tassi.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>920</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18740  -->
+  <question type="shortanswer">
+    <name>
+      <text>37</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Costruire il piano di ammortamento a due tassi relativo ad un finanziamento di 50.000 Euro che si vuole restituire in 5 anni. Il capitale preso in prestito paga interessi mensili posticipati al tasso annuo composto del 4,75%. In via separata viene costituito un fondo mediante il pagamento di una rendita mensile, immediata, posticipata regolata al tasso annuo composto del 3,25%. Calcolare la differenza tra la rata totale (quota interesse + quota capitale) che si ottiene in questo piano di ammortamento a due tassi e quella che si otterrebbe con un piano di ammortamento a rata costante, mensile, immediata, posticipata regolato al tasso di interesse annuo composto dell'4,75%. &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>28</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18741  -->
+  <question type="shortanswer">
+    <name>
+      <text>38</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un finanziamento di 150.000 Euro viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 4% della durata di 10 anni. Subito dopo il pagamento della 24-esima rata il finanziamento viene rinegoziato al tasso annuo nominale convertibile mensilmente del 3,75% (tutti gli altri parametri rimangono gli stessi: versamenti mensili a rata costante, immediata, posticipata, inoltre le scadenze delle singole rate rimangono invariate in modo che il finanziamento si chiuda nei 10 anni inizialmente previsti). Calcolare la rata dopo la rinegoziazione.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1504</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18742  -->
+  <question type="shortanswer">
+    <name>
+      <text>39</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un finanziamento di 100.000 Euro viene restituito mediante versamenti mensili a rata costante, immediata, posticipata, regolata al tasso annuo nominale convertibile mensilmente del 4% della durata di 10 anni. Subito dopo il pagamento della 36-esima rata il finanziamento viene rinegoziato con lo scopo di abbassare la rata a 850 Euro. Sapendo che tutti gli altri parametri rimangono invariati calcolare il minimo numero di ulteriori rate (in aggiunta alle 36 già pagate) necessarie per ripagare completamente il debito residuo.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>104</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18743  -->
+  <question type="shortanswer">
+    <name>
+      <text>40</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Viene concesso un finanziamento di 120.000 Euro composto da due periodi: un pre-ammortamento e un ammortamento. Nei primi 12 mesi di pre-ammortamento si pagano soltanto gli interessi sul debito. Successivamente, nel secondo periodo viene concordato un ammortamento della durata di 15 anni che richiede versamenti mensili a rata costante, immediata, posticipata. Sia il pre-ammortamento che l'ammortamento vengono regolati al tasso annuo nominale convertibile mensilmente del 6%. Costruire il piano di ammortamento e calcolare la differenza tra la rata corrisposta durante l'ammortamento e quella corrisposta durante il pre-ammortamento.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>413</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>

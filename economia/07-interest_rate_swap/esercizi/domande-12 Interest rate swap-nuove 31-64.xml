@@ -1,0 +1,1283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi_Esame_Luca_Grosset</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi_Esame_Luca_Grosset/12 Interest rate swap</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>31_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 100.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 5,45% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,95%</td></tr>
+<tr><td>2</td><td>4,40%</td></tr>
+<tr><td>3</td><td>4,45%</td></tr>
+<tr><td>4</td><td>4,65%</td></tr>
+<tr><td>5</td><td>4,95%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-2390</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>32_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 100.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 3,65% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,60%</td></tr>
+<tr><td>2</td><td>2,00%</td></tr>
+<tr><td>3</td><td>2,25%</td></tr>
+<tr><td>4</td><td>2,55%</td></tr>
+<tr><td>5</td><td>3,05%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-3008</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>33_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 2,60% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,35%</td></tr>
+<tr><td>2</td><td>1,55%</td></tr>
+<tr><td>3</td><td>1,90%</td></tr>
+<tr><td>4</td><td>2,25%</td></tr>
+<tr><td>5</td><td>2,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-412</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>34_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 150.000 Euro vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 3% incrementato dello 0,25% rispetto all'anno precedente per tutti gli anni successivi al primo (3% primo anno, 3,25% secondo anno, 3,50% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,45%</td></tr>
+<tr><td>2</td><td>1,60%</td></tr>
+<tr><td>3</td><td>1,95%</td></tr>
+<tr><td>4</td><td>2,30%</td></tr>
+<tr><td>5</td><td>2,55%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-6794</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>35_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 200.000 Euro vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 3,50% incrementato dello 0,30% rispetto all'anno precedente per tutti gli anni successivi al primo (3,50% primo anno, 3,80% secondo anno, 4,10% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,20%</td></tr>
+<tr><td>2</td><td>3,40%</td></tr>
+<tr><td>3</td><td>3,85%</td></tr>
+<tr><td>4</td><td>4,30%</td></tr>
+<tr><td>5</td><td>4,55%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3719</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>36_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 200.000 Euro vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 2,75% incrementato dello 0,40% rispetto all'anno precedente per tutti gli anni successivi al primo (2,75% primo anno, 3,15% secondo anno, 3,55% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,90%</td></tr>
+<tr><td>2</td><td>3,10%</td></tr>
+<tr><td>3</td><td>3,45%</td></tr>
+<tr><td>4</td><td>3,90%</td></tr>
+<tr><td>5</td><td>4,40%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7261</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>37_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 2% incrementato dello 0,40% rispetto all'anno precedente per tutti gli anni successivi al primo (2% primo anno, 2,40% secondo anno, 2,80% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,50%</td></tr>
+<tr><td>2</td><td>2,55%</td></tr>
+<tr><td>3</td><td>2,85%</td></tr>
+<tr><td>4</td><td>3,15%</td></tr>
+<tr><td>5</td><td>3,20%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4657</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>38_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 2,75% incrementato dello 0,30% rispetto all'anno precedente per tutti gli anni successivi al primo (2,75% primo anno, 3,05% secondo anno, 3,35% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,25%</td></tr>
+<tr><td>2</td><td>2,65%</td></tr>
+<tr><td>3</td><td>3,15%</td></tr>
+<tr><td>4</td><td>3,20%</td></tr>
+<tr><td>5</td><td>3,45%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1027</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>39_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 200.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,55%</td></tr>
+<tr><td>2</td><td>2,85%</td></tr>
+<tr><td>3</td><td>3,00%</td></tr>
+<tr><td>4</td><td>3,10%</td></tr>
+<tr><td>5</td><td>3,40%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,37</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>40_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 200.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>4,00%</td></tr>
+<tr><td>2</td><td>4,45%</td></tr>
+<tr><td>3</td><td>4,65%</td></tr>
+<tr><td>4</td><td>5,05%</td></tr>
+<tr><td>5</td><td>5,55%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,46</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>41_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 100.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,50%</td></tr>
+<tr><td>2</td><td>1,90%</td></tr>
+<tr><td>3</td><td>2,00%</td></tr>
+<tr><td>4</td><td>2,30%</td></tr>
+<tr><td>5</td><td>2,75%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,71</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>42_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 100.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,55%</td></tr>
+<tr><td>2</td><td>1,65%</td></tr>
+<tr><td>3</td><td>1,70%</td></tr>
+<tr><td>4</td><td>2,15%</td></tr>
+<tr><td>5</td><td>2,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,56</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>43_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,45%</td></tr>
+<tr><td>2</td><td>2,85%</td></tr>
+<tr><td>3</td><td>3,30%</td></tr>
+<tr><td>4</td><td>3,65%</td></tr>
+<tr><td>5</td><td>4,15%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,08</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>44_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 120.000 Euro che diminuisce di 10.000 Euro ogni anno (quindi il nozionale è 120.000 Euro il primo anno, 110.000 Euro il secondo, 100.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 3,35% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,85%</td></tr>
+<tr><td>2</td><td>3,25%</td></tr>
+<tr><td>3</td><td>3,65%</td></tr>
+<tr><td>4</td><td>3,75%</td></tr>
+<tr><td>5</td><td>4,10%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2679</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>45_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 200.000 Euro che diminuisce di 40.000 Euro ogni anno (quindi il nozionale è 200.000 Euro il primo anno, 160.000 Euro il secondo, 120.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 3,70% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,50%</td></tr>
+<tr><td>2</td><td>3,70%</td></tr>
+<tr><td>3</td><td>4,20%</td></tr>
+<tr><td>4</td><td>4,55%</td></tr>
+<tr><td>5</td><td>4,75%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3375</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>46_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 120.000 Euro che diminuisce di 20.000 Euro ogni anno (quindi il nozionale è 120.000 Euro il primo anno, 100.000 Euro il secondo, 80.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso dell'1,95% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,20%</td></tr>
+<tr><td>2</td><td>1,25%</td></tr>
+<tr><td>3</td><td>1,75%</td></tr>
+<tr><td>4</td><td>2,10%</td></tr>
+<tr><td>5</td><td>2,50%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>522</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>47_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 120.000 Euro che diminuisce di 20.000 Euro ogni anno (quindi il nozionale è 120.000 Euro il primo anno, 100.000 Euro il secondo, 80.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 4,55% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,80%</td></tr>
+<tr><td>2</td><td>3,30%</td></tr>
+<tr><td>3</td><td>3,55%</td></tr>
+<tr><td>4</td><td>3,90%</td></tr>
+<tr><td>5</td><td>4,20%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-2613</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>48_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 150.000 Euro che diminuisce di 30.000 Euro ogni anno (quindi il nozionale è 150.000 Euro il primo anno, 120.000 Euro il secondo, 90.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso dell'1,45% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,40%</td></tr>
+<tr><td>2</td><td>1,65%</td></tr>
+<tr><td>3</td><td>1,80%</td></tr>
+<tr><td>4</td><td>2,25%</td></tr>
+<tr><td>5</td><td>2,70%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2997</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>49_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 150.000 Euro che diminuisce di 20.000 Euro ogni anno (quindi il nozionale è 150.000 Euro il primo anno, 130.000 Euro il secondo, 110.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,55%</td></tr>
+<tr><td>2</td><td>1,85%</td></tr>
+<tr><td>3</td><td>2,00%</td></tr>
+<tr><td>4</td><td>2,25%</td></tr>
+<tr><td>5</td><td>2,75%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,45</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>50_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 200.000 Euro che diminuisce di 30.000 Euro ogni anno (quindi il nozionale è 200.000 Euro il primo anno, 170.000 Euro il secondo, 140.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,05%</td></tr>
+<tr><td>2</td><td>3,55%</td></tr>
+<tr><td>3</td><td>4,05%</td></tr>
+<tr><td>4</td><td>4,25%</td></tr>
+<tr><td>5</td><td>4,70%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,31</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>51_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 200.000 Euro che diminuisce di 30.000 Euro ogni anno (quindi il nozionale è 200.000 Euro il primo anno, 170.000 Euro il secondo, 140.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,60%</td></tr>
+<tr><td>2</td><td>1,80%</td></tr>
+<tr><td>3</td><td>2,20%</td></tr>
+<tr><td>4</td><td>2,55%</td></tr>
+<tr><td>5</td><td>2,85%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,54</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>52_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 120.000 Euro che diminuisce di 20.000 Euro ogni anno (quindi il nozionale è 120.000 Euro il primo anno, 100.000 Euro il secondo, 80.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,30%</td></tr>
+<tr><td>2</td><td>2,55%</td></tr>
+<tr><td>3</td><td>2,60%</td></tr>
+<tr><td>4</td><td>2,95%</td></tr>
+<tr><td>5</td><td>3,30%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,97</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>53_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 120.000 Euro che diminuisce di 20.000 Euro ogni anno (quindi il nozionale è 120.000 Euro il primo anno, 100.000 Euro il secondo, 80.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso annuo costante durante tutta la durata del contratto e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,80%</td></tr>
+<tr><td>2</td><td>2,10%</td></tr>
+<tr><td>3</td><td>2,55%</td></tr>
+<tr><td>4</td><td>2,85%</td></tr>
+<tr><td>5</td><td>3,05%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse annuo fisso necessario affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,75</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>54_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 250.000 Euro che diminuisce di 30.000 Euro ogni anno (quindi il nozionale è 250.000 Euro il primo anno, 220.000 Euro il secondo, 190.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 3,25% incrementato dello 0,40% rispetto all'anno precedente per tutti gli anni successivi al primo (3,25% primo anno, 3,65% secondo anno, 4,05% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,45%</td></tr>
+<tr><td>2</td><td>3,95%</td></tr>
+<tr><td>3</td><td>4,00%</td></tr>
+<tr><td>4</td><td>4,05%</td></tr>
+<tr><td>5</td><td>4,25%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2076</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>55_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 100.000 Euro che diminuisce di 15.000 Euro ogni anno (quindi il nozionale è 100.000 Euro il primo anno, 85.000 Euro il secondo, 70.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso dell'1,25% incrementato dello 0,20% rispetto all'anno precedente per tutti gli anni successivi al primo (1,25% primo anno, 1,45% secondo anno, 1,65% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,25%</td></tr>
+<tr><td>2</td><td>1,45%</td></tr>
+<tr><td>3</td><td>1,60%</td></tr>
+<tr><td>4</td><td>2,10%</td></tr>
+<tr><td>5</td><td>2,25%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1513</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>56_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 250.000 Euro che diminuisce di 50.000 Euro ogni anno (quindi il nozionale è 250.000 Euro il primo anno, 200.000 Euro il secondo, 150.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso dell'1,25% incrementato dello 0,50% rispetto all'anno precedente per tutti gli anni successivi al primo (1,25% primo anno, 1,75% secondo anno, 2,25% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,05%</td></tr>
+<tr><td>2</td><td>1,25%</td></tr>
+<tr><td>3</td><td>1,70%</td></tr>
+<tr><td>4</td><td>1,85%</td></tr>
+<tr><td>5</td><td>2,30%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-600</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>57_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 100.000 Euro che diminuisce di 10.000 Euro ogni anno (quindi il nozionale è 100.000 Euro il primo anno, 90.000 Euro il secondo, 80.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso del 2,25% incrementato dello 0,30% rispetto all'anno precedente per tutti gli anni successivi al primo (2,25% primo anno, 2,55% secondo anno, 2,85% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,00%</td></tr>
+<tr><td>2</td><td>1,25%</td></tr>
+<tr><td>3</td><td>1,75%</td></tr>
+<tr><td>4</td><td>2,20%</td></tr>
+<tr><td>5</td><td>2,55%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-1694</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>58_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un capitale di 100.000 Euro che diminuisce di 15.000 Euro ogni anno (quindi il nozionale è 100.000 Euro il primo anno, 85.000 Euro il secondo, 70.000 Euro il terzo, ...) vengono pagati gli interessi annui (immediati, posticipati) al tasso fisso dell'1% incrementato dello 0,30% rispetto all'anno precedente per tutti gli anni successivi al primo (1% primo anno, 1,30% secondo anno, 1,60% terzo anno, ...) e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,50%</td></tr>
+<tr><td>2</td><td>1,95%</td></tr>
+<tr><td>3</td><td>2,00%</td></tr>
+<tr><td>4</td><td>2,30%</td></tr>
+<tr><td>5</td><td>2,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il valore del contratto al momento della sottoscrizione.<br>Approssimare il risultato all'Euro senza utilizzare cifre decimali e senza separatore delle migliaia.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2945</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>59_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 150.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 4% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,10%</td></tr>
+<tr><td>2</td><td>3,30%</td></tr>
+<tr><td>3</td><td>3,70%</td></tr>
+<tr><td>4</td><td>3,95%</td></tr>
+<tr><td>5</td><td><b><i>i(5)</i></b></td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse spot <b><i>i(5)</i></b> affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,03</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>60_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 120.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 2,95% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,90%</td></tr>
+<tr><td>2</td><td>2,30%</td></tr>
+<tr><td>3</td><td>2,40%</td></tr>
+<tr><td>4</td><td>2,75%</td></tr>
+<tr><td>5</td><td><b><i>i(5)</i></b></td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse spot <b><i>i(5)</i></b> affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,98</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>61_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 2,80% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,05%</td></tr>
+<tr><td>2</td><td>2,20%</td></tr>
+<tr><td>3</td><td>2,65%</td></tr>
+<tr><td>4</td><td>2,70%</td></tr>
+<tr><td>5</td><td><b><i>i(5)</i></b></td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse spot <b><i>i(5)</i></b> affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,82</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>62_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 3,15% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,60%</td></tr>
+<tr><td>2</td><td>2,70%</td></tr>
+<tr><td>3</td><td>2,85%</td></tr>
+<tr><td>4</td><td>3,05%</td></tr>
+<tr><td>5</td><td><b><i>i(5)</i></b></td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse spot <b><i>i(5)</i></b> affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,17</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>63_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 250.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso dell'1,90% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,15%</td></tr>
+<tr><td>2</td><td>1,45%</td></tr>
+<tr><td>3</td><td>1,50%</td></tr>
+<tr><td>4</td><td>1,85%</td></tr>
+<tr><td>5</td><td><b><i>i(5)</i></b></td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse spot <b><i>i(5)</i></b> affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,91</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>64_irs</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In un contratto di Interest Rate Swap della durata di 5 anni basato su un nozionale di 100.000 Euro vengono pagati gli interessi annui (immediati, posticipati) ad un tasso fisso del 3,60% annuo, costante durante tutta la durata del contratto, e si ricevono gli interessi variabili calcolati rispetto ad un indice per il quale si è in grado di stimare la seguente struttura spot (tassi annui in regime di capitalizzazione composta):</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anno)</th><th scope="col">tasso variabile i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,95%</td></tr>
+<tr><td>2</td><td>3,05%</td></tr>
+<tr><td>3</td><td>3,20%</td></tr>
+<tr><td>4</td><td>3,25%</td></tr>
+<tr><td>5</td><td><b><i>i(5)</i></b></td></tr>
+</tbody>
+</table>
+<p><br>Calcolare il tasso di interesse spot <b><i>i(5)</i></b> affinché il valore del contratto alla sottoscrizione sia nullo.<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,63</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>

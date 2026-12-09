@@ -3,7 +3,7 @@
 Repository git: `/Users/luca.grosset/Documents/matematica-finanziaria`, ramo `main`.
 Dal 9/12/2026 la radice contiene due sottocartelle (più `.git` e `.gitignore`):
 - `statistica/`: tutto il materiale precedente (presentazione, `domande/`, `strumenti/`, questo HANDOFF, l'anteprima). I percorsi relativi in questo file partono da qui;
-- `economia/`: scheletro dell'insegnamento di Matematica Finanziaria per la laurea magistrale MAFiB (vedi §6).
+- `economia/`: insegnamento di Matematica Finanziaria per la laurea magistrale MAFiB (vedi §6).
 Remote: `https://github.com/grosset72/matematica-finanziaria.git` (pubblico).
 Push con `GIT_TERMINAL_PROMPT=0 git push`; `gh` non è installato.
 
@@ -34,7 +34,7 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
-Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`.
+Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`, `7c9a24d` HANDOFF con `economia/`; poi la struttura di `economia/` per argomenti (§6).
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -136,10 +136,26 @@ Da decidere, se l'autore vuole:
 
 Insegnamento di 42 ore per la laurea magistrale MAFiB (Dipartimento di Scienze Economiche, Padova), **erogato in inglese**: 21 lezioni da 1,5 ore effettive.
 
-Struttura (creata il 9/12/2026): `economia/lezione-01/` … `economia/lezione-21/`, ognuna con le sottocartelle `slide/`, `esercizi/`, `appunti/` ed `excel/`. Ogni sottocartella contiene un `.gitkeep` vuoto, che serve solo a farla registrare da git.
+Le cartelle sono per **argomento**, non per lezione: un argomento può occupare più di una lezione da 1,5 ore. Ogni cartella ha le sottocartelle `slide/`, `esercizi/`, `appunti/` ed `excel/`; quelle vuote contengono un `.gitkeep`, che serve solo a farle registrare da git (va tolto quando la cartella si riempie).
+
+| Cartella | Contenuto (9/12/2026) |
+|---|---|
+| `01-introduzione_al_corso` | `slide/EducazioneFinanziaria.pptx` (copia della presentazione in `statistica/`) |
+| `02-leggi_finanziarie` | `esercizi/`: quiz 01_Leggi_capitalizzazione, 40 domande |
+| `03-rendite` | `esercizi/`: quiz 02_Rendite, 40 domande |
+| `04-ammortamenti` | `esercizi/`: quiz 03_Ammortamenti, 39 domande |
+| `05-valutazione_investimenti` | `excel/`: quiz 04_Valutazione_investimenti, 40 domande (messo in `excel/`, non in `esercizi/`) |
+| `06-tassi_forward` | `esercizi/`: forward nuove 23-72 (copia di `statistica/domande/`) |
+| `07-interest_rate_swap` | `esercizi/`: swap nuove 31-64 (copia di `statistica/domande/`) |
+| `08-obbligazioni` | `esercizi/`: quiz 07_Obbligazioni, 55 domande cloze |
+| `09-markowitz` | `esercizi/`: Markowitz nuove 06-60 (copia di `statistica/domande/`) |
+| `10-fondo_pensione` | vuota |
+| `11-struttura_a_termine` | vuota |
+
+I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`) e non sono ancora stati verificati.
 
 Scelte dell'autore:
 - niente calendario né date: la struttura si riusa in più anni accademici;
-- nomi delle cartelle in italiano.
+- nomi delle cartelle in italiano, nella forma `NN-argomento`.
 
-Gli argomenti delle lezioni non sono ancora stati definiti.
+Lo scheletro iniziale (`lezione-01` … `lezione-21`) è stato sostituito il 9/12/2026 da queste 11 cartelle; `lezione-12` … `lezione-21` sono nel Cestino.

@@ -1,0 +1,1875 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi_Esame_Luca_Grosset</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi_Esame_Luca_Grosset/11 Tassi Spot Forward</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>23_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,85%</td></tr>
+<tr><td>2</td><td>2,35%</td></tr>
+<tr><td>3</td><td>2,65%</td></tr>
+<tr><td>4</td><td>3,00%</td></tr>
+<tr><td>5</td><td>3,50%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al secondo anno (ovvero calcolare f(1,2)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,85</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>24_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,05%</td></tr>
+<tr><td>2</td><td>1,35%</td></tr>
+<tr><td>3</td><td>1,90%</td></tr>
+<tr><td>4</td><td>2,15%</td></tr>
+<tr><td>5</td><td>2,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al terzo anno (ovvero calcolare f(1,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,33</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>25_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,60%</td></tr>
+<tr><td>2</td><td>1,80%</td></tr>
+<tr><td>3</td><td>2,25%</td></tr>
+<tr><td>4</td><td>2,75%</td></tr>
+<tr><td>5</td><td>3,20%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al quarto anno per una scadenza al quinto anno (ovvero calcolare f(4,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,02</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>26_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,15%</td></tr>
+<tr><td>2</td><td>1,50%</td></tr>
+<tr><td>3</td><td>1,75%</td></tr>
+<tr><td>4</td><td>1,80%</td></tr>
+<tr><td>5</td><td>2,20%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quarto anno (ovvero calcolare f(3,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,95</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>27_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,95%</td></tr>
+<tr><td>2</td><td>1,35%</td></tr>
+<tr><td>3</td><td>1,65%</td></tr>
+<tr><td>4</td><td>2,00%</td></tr>
+<tr><td>5</td><td>2,45%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quarto anno (ovvero calcolare f(3,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,06</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>28_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,50%</td></tr>
+<tr><td>2</td><td>0,85%</td></tr>
+<tr><td>3</td><td>1,35%</td></tr>
+<tr><td>4</td><td>1,85%</td></tr>
+<tr><td>5</td><td>1,90%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al terzo anno (ovvero calcolare f(2,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,36</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>29_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,50%</td></tr>
+<tr><td>2</td><td>2,95%</td></tr>
+<tr><td>3</td><td>3,25%</td></tr>
+<tr><td>4</td><td>3,40%</td></tr>
+<tr><td>5</td><td>3,75%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al terzo anno (ovvero calcolare f(1,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,63</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>30_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,65%</td></tr>
+<tr><td>2</td><td>1,20%</td></tr>
+<tr><td>3</td><td>1,25%</td></tr>
+<tr><td>4</td><td>1,75%</td></tr>
+<tr><td>5</td><td>2,15%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al terzo anno (ovvero calcolare f(2,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,35</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>31_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,30%</td></tr>
+<tr><td>2</td><td>1,45%</td></tr>
+<tr><td>3</td><td>2,00%</td></tr>
+<tr><td>4</td><td>2,55%</td></tr>
+<tr><td>5</td><td>3,00%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al quarto anno per una scadenza al quinto anno (ovvero calcolare f(4,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,82</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>32_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,55%</td></tr>
+<tr><td>2</td><td>0,85%</td></tr>
+<tr><td>3</td><td>1,30%</td></tr>
+<tr><td>4</td><td>1,75%</td></tr>
+<tr><td>5</td><td>2,00%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al terzo anno (ovvero calcolare f(1,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,68</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>33_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,55%</td></tr>
+<tr><td>2</td><td>2,65%</td></tr>
+<tr><td>3</td><td>2,90%</td></tr>
+<tr><td>4</td><td>3,00%</td></tr>
+<tr><td>5</td><td>3,30%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quinto anno (ovvero calcolare f(1,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,49</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>34_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,55%</td></tr>
+<tr><td>2</td><td>2,90%</td></tr>
+<tr><td>3</td><td>3,30%</td></tr>
+<tr><td>4</td><td>3,45%</td></tr>
+<tr><td>5</td><td>3,55%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al terzo anno (ovvero calcolare f(1,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,68</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>35_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,45%</td></tr>
+<tr><td>2</td><td>1,90%</td></tr>
+<tr><td>3</td><td>1,95%</td></tr>
+<tr><td>4</td><td>2,35%</td></tr>
+<tr><td>5</td><td>2,90%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quarto anno (ovvero calcolare f(3,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,56</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>36_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,05%</td></tr>
+<tr><td>2</td><td>1,45%</td></tr>
+<tr><td>3</td><td>1,70%</td></tr>
+<tr><td>4</td><td>2,15%</td></tr>
+<tr><td>5</td><td>2,35%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al secondo anno (ovvero calcolare f(1,2)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,85</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>37_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,25%</td></tr>
+<tr><td>2</td><td>2,80%</td></tr>
+<tr><td>3</td><td>2,95%</td></tr>
+<tr><td>4</td><td>3,20%</td></tr>
+<tr><td>5</td><td>3,55%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al terzo anno (ovvero calcolare f(2,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,25</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>38_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,75%</td></tr>
+<tr><td>2</td><td>3,15%</td></tr>
+<tr><td>3</td><td>3,40%</td></tr>
+<tr><td>4</td><td>3,60%</td></tr>
+<tr><td>5</td><td>4,05%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quarto anno (ovvero calcolare f(2,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,05</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>39_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,60%</td></tr>
+<tr><td>2</td><td>2,10%</td></tr>
+<tr><td>3</td><td>2,25%</td></tr>
+<tr><td>4</td><td>2,75%</td></tr>
+<tr><td>5</td><td>2,95%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quinto anno (ovvero calcolare f(2,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,52</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>40_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,30%</td></tr>
+<tr><td>2</td><td>2,50%</td></tr>
+<tr><td>3</td><td>3,05%</td></tr>
+<tr><td>4</td><td>3,40%</td></tr>
+<tr><td>5</td><td>3,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quinto anno (ovvero calcolare f(1,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,93</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>41_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,20%</td></tr>
+<tr><td>2</td><td>1,25%</td></tr>
+<tr><td>3</td><td>1,55%</td></tr>
+<tr><td>4</td><td>1,85%</td></tr>
+<tr><td>5</td><td>2,25%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quarto anno (ovvero calcolare f(1,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,07</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>42_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,55%</td></tr>
+<tr><td>2</td><td>1,70%</td></tr>
+<tr><td>3</td><td>2,05%</td></tr>
+<tr><td>4</td><td>2,20%</td></tr>
+<tr><td>5</td><td>2,25%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al quarto anno per una scadenza al quinto anno (ovvero calcolare f(4,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,45</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>43_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,75%</td></tr>
+<tr><td>2</td><td>1,30%</td></tr>
+<tr><td>3</td><td>1,65%</td></tr>
+<tr><td>4</td><td>2,25%</td></tr>
+<tr><td>5</td><td>2,30%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quinto anno (ovvero calcolare f(3,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,28</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>44_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,85%</td></tr>
+<tr><td>2</td><td>1,25%</td></tr>
+<tr><td>3</td><td>1,35%</td></tr>
+<tr><td>4</td><td>1,60%</td></tr>
+<tr><td>5</td><td>2,20%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quinto anno (ovvero calcolare f(1,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,54</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>45_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,55%</td></tr>
+<tr><td>2</td><td>3,10%</td></tr>
+<tr><td>3</td><td>3,50%</td></tr>
+<tr><td>4</td><td>3,85%</td></tr>
+<tr><td>5</td><td>4,20%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quarto anno (ovvero calcolare f(3,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,91</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>46_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,25%</td></tr>
+<tr><td>2</td><td>2,65%</td></tr>
+<tr><td>3</td><td>3,20%</td></tr>
+<tr><td>4</td><td>3,80%</td></tr>
+<tr><td>5</td><td>4,00%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quinto anno (ovvero calcolare f(1,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,44</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>47_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,50%</td></tr>
+<tr><td>2</td><td>1,10%</td></tr>
+<tr><td>3</td><td>1,60%</td></tr>
+<tr><td>4</td><td>2,00%</td></tr>
+<tr><td>5</td><td>2,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quinto anno (ovvero calcolare f(2,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,61</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>48_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,60%</td></tr>
+<tr><td>2</td><td>3,00%</td></tr>
+<tr><td>3</td><td>3,50%</td></tr>
+<tr><td>4</td><td>4,10%</td></tr>
+<tr><td>5</td><td>4,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quarto anno (ovvero calcolare f(3,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,92</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>49_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,85%</td></tr>
+<tr><td>2</td><td>3,35%</td></tr>
+<tr><td>3</td><td>3,90%</td></tr>
+<tr><td>4</td><td>4,20%</td></tr>
+<tr><td>5</td><td>4,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quarto anno (ovvero calcolare f(2,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,06</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>50_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,50%</td></tr>
+<tr><td>2</td><td>0,90%</td></tr>
+<tr><td>3</td><td>1,45%</td></tr>
+<tr><td>4</td><td>1,75%</td></tr>
+<tr><td>5</td><td>1,90%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quinto anno (ovvero calcolare f(3,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,58</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>51_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,70%</td></tr>
+<tr><td>2</td><td>2,95%</td></tr>
+<tr><td>3</td><td>3,00%</td></tr>
+<tr><td>4</td><td>3,30%</td></tr>
+<tr><td>5</td><td>3,65%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al quarto anno per una scadenza al quinto anno (ovvero calcolare f(4,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,06</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>52_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,40%</td></tr>
+<tr><td>2</td><td>2,00%</td></tr>
+<tr><td>3</td><td>2,45%</td></tr>
+<tr><td>4</td><td>2,90%</td></tr>
+<tr><td>5</td><td>3,30%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al terzo anno (ovvero calcolare f(1,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,98</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>53_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,00%</td></tr>
+<tr><td>2</td><td>2,30%</td></tr>
+<tr><td>3</td><td>2,80%</td></tr>
+<tr><td>4</td><td>2,90%</td></tr>
+<tr><td>5</td><td>3,25%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quinto anno (ovvero calcolare f(2,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,89</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>54_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,55%</td></tr>
+<tr><td>2</td><td>0,70%</td></tr>
+<tr><td>3</td><td>1,30%</td></tr>
+<tr><td>4</td><td>1,35%</td></tr>
+<tr><td>5</td><td>1,80%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quarto anno (ovvero calcolare f(1,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,62</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>55_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,75%</td></tr>
+<tr><td>2</td><td>1,15%</td></tr>
+<tr><td>3</td><td>1,60%</td></tr>
+<tr><td>4</td><td>2,20%</td></tr>
+<tr><td>5</td><td>2,65%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quarto anno (ovvero calcolare f(2,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,26</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>56_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,10%</td></tr>
+<tr><td>2</td><td>2,70%</td></tr>
+<tr><td>3</td><td>2,75%</td></tr>
+<tr><td>4</td><td>3,20%</td></tr>
+<tr><td>5</td><td>3,70%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quinto anno (ovvero calcolare f(3,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,14</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>57_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,70%</td></tr>
+<tr><td>2</td><td>3,00%</td></tr>
+<tr><td>3</td><td>3,25%</td></tr>
+<tr><td>4</td><td>3,70%</td></tr>
+<tr><td>5</td><td>4,00%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al terzo anno (ovvero calcolare f(2,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,75</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>58_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>3,00%</td></tr>
+<tr><td>2</td><td>3,30%</td></tr>
+<tr><td>3</td><td>3,90%</td></tr>
+<tr><td>4</td><td>4,30%</td></tr>
+<tr><td>5</td><td>4,45%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quarto anno (ovvero calcolare f(2,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,31</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>59_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,05%</td></tr>
+<tr><td>2</td><td>2,50%</td></tr>
+<tr><td>3</td><td>3,00%</td></tr>
+<tr><td>4</td><td>3,30%</td></tr>
+<tr><td>5</td><td>3,65%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quarto anno (ovvero calcolare f(1,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,72</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>60_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,90%</td></tr>
+<tr><td>2</td><td>1,50%</td></tr>
+<tr><td>3</td><td>1,90%</td></tr>
+<tr><td>4</td><td>2,40%</td></tr>
+<tr><td>5</td><td>2,45%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quinto anno (ovvero calcolare f(2,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,09</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>61_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,00%</td></tr>
+<tr><td>2</td><td>1,35%</td></tr>
+<tr><td>3</td><td>1,45%</td></tr>
+<tr><td>4</td><td>1,90%</td></tr>
+<tr><td>5</td><td>1,95%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quinto anno (ovvero calcolare f(2,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,35</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>62_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,50%</td></tr>
+<tr><td>2</td><td>3,10%</td></tr>
+<tr><td>3</td><td>3,70%</td></tr>
+<tr><td>4</td><td>3,75%</td></tr>
+<tr><td>5</td><td>4,25%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quinto anno (ovvero calcolare f(1,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,69</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>63_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,85%</td></tr>
+<tr><td>2</td><td>2,15%</td></tr>
+<tr><td>3</td><td>2,70%</td></tr>
+<tr><td>4</td><td>3,25%</td></tr>
+<tr><td>5</td><td>3,80%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al terzo anno (ovvero calcolare f(2,3)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,81</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>64_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,95%</td></tr>
+<tr><td>2</td><td>3,25%</td></tr>
+<tr><td>3</td><td>3,45%</td></tr>
+<tr><td>4</td><td>3,65%</td></tr>
+<tr><td>5</td><td>3,70%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al secondo anno (ovvero calcolare f(1,2)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,55</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>65_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,95%</td></tr>
+<tr><td>2</td><td>2,15%</td></tr>
+<tr><td>3</td><td>2,20%</td></tr>
+<tr><td>4</td><td>2,25%</td></tr>
+<tr><td>5</td><td>2,50%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al secondo anno (ovvero calcolare f(1,2)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,35</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>66_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1,95%</td></tr>
+<tr><td>2</td><td>2,55%</td></tr>
+<tr><td>3</td><td>3,10%</td></tr>
+<tr><td>4</td><td>3,20%</td></tr>
+<tr><td>5</td><td>3,45%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quinto anno (ovvero calcolare f(3,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,98</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>67_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,65%</td></tr>
+<tr><td>2</td><td>2,85%</td></tr>
+<tr><td>3</td><td>3,00%</td></tr>
+<tr><td>4</td><td>3,25%</td></tr>
+<tr><td>5</td><td>3,45%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al secondo anno per una scadenza al quarto anno (ovvero calcolare f(2,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,65</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>68_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,35%</td></tr>
+<tr><td>2</td><td>2,65%</td></tr>
+<tr><td>3</td><td>2,70%</td></tr>
+<tr><td>4</td><td>3,10%</td></tr>
+<tr><td>5</td><td>3,65%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quarto anno (ovvero calcolare f(1,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,35</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>69_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,95%</td></tr>
+<tr><td>2</td><td>1,30%</td></tr>
+<tr><td>3</td><td>1,55%</td></tr>
+<tr><td>4</td><td>1,70%</td></tr>
+<tr><td>5</td><td>1,75%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al quarto anno per una scadenza al quinto anno (ovvero calcolare f(4,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,95</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>70_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,90%</td></tr>
+<tr><td>2</td><td>1,25%</td></tr>
+<tr><td>3</td><td>1,55%</td></tr>
+<tr><td>4</td><td>2,15%</td></tr>
+<tr><td>5</td><td>2,60%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al quarto anno (ovvero calcolare f(1,4)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,57</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>71_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,75%</td></tr>
+<tr><td>2</td><td>1,10%</td></tr>
+<tr><td>3</td><td>1,20%</td></tr>
+<tr><td>4</td><td>1,65%</td></tr>
+<tr><td>5</td><td>2,15%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al terzo anno per una scadenza al quinto anno (ovvero calcolare f(3,5)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,59</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="shortanswer">
+    <name>
+      <text>72_forward</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Assegnata la seguente struttura a scadenza per i tassi spot:</p>
+<table>
+<thead>
+<tr><th scope="col">scadenza (anni)</th><th scope="col">tasso i(t)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2,15%</td></tr>
+<tr><td>2</td><td>2,65%</td></tr>
+<tr><td>3</td><td>3,10%</td></tr>
+<tr><td>4</td><td>3,55%</td></tr>
+<tr><td>5</td><td>3,85%</td></tr>
+</tbody>
+</table>
+<p><br>Calcolare, in regime di capitalizzazione composta, il tasso forward al primo anno per una scadenza al secondo anno (ovvero calcolare f(1,2)).<br>Esprimere il risultato in percentuale approssimando a due cifre decimali.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,15</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>

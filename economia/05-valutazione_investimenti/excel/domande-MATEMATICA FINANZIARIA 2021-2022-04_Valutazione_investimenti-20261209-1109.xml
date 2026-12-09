@@ -1,0 +1,1567 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/04_Valutazione_investimenti</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/04_Valutazione_investimenti/04_Esame</text>
+    </category>
+    <info format="html">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 18745  -->
+  <question type="shortanswer">
+    <name>
+      <text>01</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,00</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18746  -->
+  <question type="shortanswer">
+    <name>
+      <text>02</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 3% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,83</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18747  -->
+  <question type="shortanswer">
+    <name>
+      <text>03</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero &nbsp;(esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8,00</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18748  -->
+  <question type="shortanswer">
+    <name>
+      <text>04</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto del 2% &nbsp; (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8,81</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18749  -->
+  <question type="shortanswer">
+    <name>
+      <text>05</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua a rata costante, immediata, posticipata, perpetua. Si calcoli l'importo della rata sapendo che il periodo di recupero dell'investimento è 5 anni.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30000</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18750  -->
+  <question type="shortanswer">
+    <name>
+      <text>06</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-50.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10,85</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18751  -->
+  <question type="shortanswer">
+    <name>
+      <text>07</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-30.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+1.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+1.000 Euro</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td><td>+1.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+30.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,46</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18752  -->
+  <question type="shortanswer">
+    <name>
+      <text>08</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 10.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il tasso interno di rendimento.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,92</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18753  -->
+  <question type="shortanswer">
+    <name>
+      <text>09</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 160.000 Euro; in seguito si ottiene una rendita annua di 5.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il tasso interno di rendimento.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,03</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18754  -->
+  <question type="shortanswer">
+    <name>
+      <text>10</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-60.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>943</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18755  -->
+  <question type="shortanswer">
+    <name>
+      <text>11</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 1,25% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-75.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr><td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>806</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18756  -->
+  <question type="shortanswer">
+    <name>
+      <text>12</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 10.000 Euro, immediata, posticipata, della durata di 15 anni. Calcolare il valore attuale netto di tale investimento ipotizzando che il tasso di interesse annuo composto sia del 5,50%.&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>376</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18757  -->
+  <question type="shortanswer">
+    <name>
+      <text>13</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 155.000 Euro; in seguito si ottiene una rendita annua di 2.000 Euro, differita di un anno, posticipata, perpetua. Calcolare valore attuale netto ipotizzando un tasso annuo composto del 1,20%.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9690</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18758  -->
+  <question type="shortanswer">
+    <name>
+      <text>14</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-75.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr><td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr>
+<td>9</td>
+<td>&nbsp;</td><td>+30.000 Euro</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,02</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18759  -->
+  <question type="shortanswer">
+    <name>
+      <text>15</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 3,5% &nbsp;(approssimare il risultato utilizzando solo due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-60.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0,97</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18760  -->
+  <question type="shortanswer">
+    <name>
+      <text>16</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-60.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>76</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18761  -->
+  <question type="shortanswer">
+    <name>
+      <text>17</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-160.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;7</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;10</td>
+<td>&nbsp;</td><td>+45.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0,86</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18762  -->
+  <question type="shortanswer">
+    <name>
+      <text>18</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-160.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;7</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;10</td>
+<td>&nbsp;</td><td>+45.000 Euro</td>
+</tr><tr>
+<td>&nbsp;14</td>
+<td>&nbsp;</td><td>&nbsp;+45.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13,25</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18763  -->
+  <question type="shortanswer">
+    <name>
+      <text>19</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-120.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;7</td>
+<td>&nbsp;</td><td>&nbsp;+70.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+70.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>22648</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18764  -->
+  <question type="shortanswer">
+    <name>
+      <text>20</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano pari all'1% per scadenze uguali al primo anno e crescano poi dello 0,25% ogni anno successivo al primo &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-120.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;7</td>
+<td>&nbsp;</td><td>&nbsp;+70.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+10.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8124</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/04_Valutazione_investimenti/04_Esercizi</text>
+    </category>
+    <info format="html">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 18765  -->
+  <question type="shortanswer">
+    <name>
+      <text>21</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 25.000 Euro. Calcolare periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,80</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18766  -->
+  <question type="shortanswer">
+    <name>
+      <text>22</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 4% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,15</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18767  -->
+  <question type="shortanswer">
+    <name>
+      <text>23</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 8.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero &nbsp;(esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10,00</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18768  -->
+  <question type="shortanswer">
+    <name>
+      <text>24</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto del 1,50% &nbsp; (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8,59</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18769  -->
+  <question type="shortanswer">
+    <name>
+      <text>25</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua a rata costante, immediata, posticipata, perpetua. Si calcoli l'importo della rata sapendo che il periodo di recupero dell'investimento è 30 anni.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5000</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18770  -->
+  <question type="shortanswer">
+    <name>
+      <text>26</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-50.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td><td>+10.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,06</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18771  -->
+  <question type="shortanswer">
+    <name>
+      <text>27</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento di un investimento che richiede un pagamento iniziale di 100.000 Euro e permette di ottenere una rendita annuale immediata, posticipata di 10.000 Euro della durata di 15 anni &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,56</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18772  -->
+  <question type="shortanswer">
+    <name>
+      <text>28</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 110.000 Euro; in seguito si ottiene una rendita annua di 12.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il tasso interno di rendimento (approssimare il risultato a due cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4,41</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18773  -->
+  <question type="shortanswer">
+    <name>
+      <text>29</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua di 6.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il tasso interno di rendimento.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3,85</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18774  -->
+  <question type="shortanswer">
+    <name>
+      <text>30</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 4% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-60.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+15.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+20.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4775</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18775  -->
+  <question type="shortanswer">
+    <name>
+      <text>31</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-75.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr><td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+5.000 Euro</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td><td>+30.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1203</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18776  -->
+  <question type="shortanswer">
+    <name>
+      <text>32</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 12.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il valore attuale netto di tale investimento ipotizzando che il tasso di interesse annuo composto sia del 6%.&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>606</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18777  -->
+  <question type="shortanswer">
+    <name>
+      <text>33</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 135.000 Euro; in seguito si ottiene una rendita annua di 1.500 Euro, differita di un anno, posticipata, perpetua. Calcolare valore attuale netto ipotizzando un tasso annuo composto del 1%.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13515</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18778  -->
+  <question type="shortanswer">
+    <name>
+      <text>34</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-85.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr>
+<tr><td>5</td>
+<td>&nbsp;</td><td>+35.000 Euro</td>
+</tr>
+<tr>
+<td>9</td>
+<td>&nbsp;</td><td>+30.000 Euro</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td><td>+15.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,10</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18779  -->
+  <question type="shortanswer">
+    <name>
+      <text>35</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 4% &nbsp;(approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-60.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+15.000 Euro</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td><td>+25.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1,14</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18780  -->
+  <question type="shortanswer">
+    <name>
+      <text>36</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-50.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+15.000 Euro</td>
+</tr>
+<tr><td>3</td>
+<td>&nbsp;</td><td>+10.000 Euro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td><td>+33.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1967</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18781  -->
+  <question type="shortanswer">
+    <name>
+      <text>37</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-160.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;7</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;10</td>
+<td>&nbsp;</td><td>+55.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0,91</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18782  -->
+  <question type="shortanswer">
+    <name>
+      <text>38</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-160.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>3</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;6</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+30.000 Euro</td>
+</tr><tr>
+<td>&nbsp;10</td>
+<td>&nbsp;</td><td>+38.000 Euro</td>
+</tr><tr>
+<td>&nbsp;14</td>
+<td>&nbsp;</td><td>&nbsp;+45.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13,74</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18783  -->
+  <question type="shortanswer">
+    <name>
+      <text>39</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3,50% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-120.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;6</td>
+<td>&nbsp;</td><td>&nbsp;+70.000 Euro</td>
+</tr><tr>
+<td>&nbsp;11</td>
+<td>&nbsp;</td><td>&nbsp;+35.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>11546</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18784  -->
+  <question type="shortanswer">
+    <name>
+      <text>40</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano pari all'1% per scadenze uguali al primo anno e crescano poi dello 0,30% ogni anno successivo al primo &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+<caption></caption>
+<thead>
+<tr><th scope="col">tempo (anni)<br></th>
+<th scope="col">&nbsp;</th><th scope="col">flussi di cassa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>&nbsp;</td><td>-120.000 Euro</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr><td>2</td>
+<td>&nbsp;</td><td>+20.000 Euro</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td><td>+25.000 Euro</td>
+</tr><tr>
+<td>&nbsp;7</td>
+<td>&nbsp;</td><td>&nbsp;+70.000 Euro</td>
+</tr><tr>
+<td>&nbsp;8</td>
+<td>&nbsp;</td><td>&nbsp;+10.000 Euro</td>
+</tr>
+</tbody></table><br><p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7244</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>

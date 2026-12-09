@@ -1,0 +1,996 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/02_Rendite</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/02_Rendite/02_Esame</text>
+    </category>
+    <info format="html">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 18664  -->
+  <question type="shortanswer">
+    <name>
+      <text>01</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita semestrale a rata costante di 500 Euro della durata di 6 semestri, immediata, posticipata, al tasso annuo nominale convertibile semestralmente del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3234</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18665  -->
+  <question type="shortanswer">
+    <name>
+      <text>02</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 5 anni un montante di 5.000 Euro utilizzando una rendita trimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'8% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>206</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18666  -->
+  <question type="shortanswer">
+    <name>
+      <text>03</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 10.000 Euro con una rendita mensile a rata costante di 200 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile mensilmente del 6% (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale montante).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>45</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18667  -->
+  <question type="shortanswer">
+    <name>
+      <text>04</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita mensile a rata costante di 700 Euro, immediata, posticipata, della durata di 30 mesi sapendo che il fondo di accumulo paga un tasso di interesse annuo composto del 5% (approssimare il risultato all'Euro senza utilizzare cifre decimali).&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>22289</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18668  -->
+  <question type="shortanswer">
+    <name>
+      <text>05</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 7 anni un montante di 10.000 Euro utilizzando una rendita bimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo composto del 5% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>201</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18669  -->
+  <question type="shortanswer">
+    <name>
+      <text>06</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 12.000 Euro con una rendita trimestrale a rata costante di 600 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse composto annuo del 6% (esprimere il risultato con il più piccolo numero intero di trimestri che permette di superare tale montante).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18670  -->
+  <question type="shortanswer">
+    <name>
+      <text>07</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 150 Euro della durata di 6 anni, immediata, posticipata, al tasso annuo nominale convertibile mensilmente del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9051</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18671  -->
+  <question type="shortanswer">
+    <name>
+      <text>08</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'4% sapendo che il valore di tale rendita alla stipula è di 3.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>204</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18672  -->
+  <question type="shortanswer">
+    <name>
+      <text>09</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata di una rendita semestrale a rata costante di 2.000 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile semestralmente del 6% sapendo che il valore attuale alla stipula di tale rendita è di 15.000 Euro (esprimere il risultato con il più piccolo numero intero di semestri che permette di superare tale valore atteso).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18673  -->
+  <question type="shortanswer">
+    <name>
+      <text>10</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 125 Euro della durata di 6 anni, immediata, posticipata, al tasso annuo composto del 9% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7002</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18674  -->
+  <question type="shortanswer">
+    <name>
+      <text>11</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita quadrimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo composto del 9% sapendo che il valore di tale rendita alla stipula è di 7.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>700</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18675  -->
+  <question type="shortanswer">
+    <name>
+      <text>12</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata di una rendita mensile a rata costante di 1.000 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno composto del 2% sapendo che il valore attuale alla stipula di tale rendita è di 200.000 Euro (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale valore atteso).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>243</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18676  -->
+  <question type="shortanswer">
+    <name>
+      <text>13</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita di 500 Euro bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 7% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>42857</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18677  -->
+  <question type="shortanswer">
+    <name>
+      <text>14</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 2% che ha un valore attuale alla stipula di 200.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>667</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18678  -->
+  <question type="shortanswer">
+    <name>
+      <text>15</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo nominale convertibile semestralmente associato ad una rendita di 500 Euro a semestre, perpetua, immediata, posticipata, che ha un valore attuale alla stipula di 20.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,00</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18679  -->
+  <question type="shortanswer">
+    <name>
+      <text>16</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 250 Euro, perpetua, differita di un anno, posticipata, al tasso di interesse annuo nominale convertibile mensilmente del 6% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>47095</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18680  -->
+  <question type="shortanswer">
+    <name>
+      <text>17</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata di una rendita bimestrale a rata costante, perpetua, differita di 14 mesi, anticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 3% sapendo che il suo valore attuale alla stipula è di 60.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>309</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18681  -->
+  <question type="shortanswer">
+    <name>
+      <text>18</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.000 Euro all'anno, immediata, posticipata, della durata di 15 anni che ha un valore attuale alla stipula di 10.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,56</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18682  -->
+  <question type="shortanswer">
+    <name>
+      <text>19</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.000 Euro all'anno, immediata, posticipata, della durata di 16 anni che ha un montante alla scadenza di 20.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,90</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18683  -->
+  <question type="shortanswer">
+    <name>
+      <text>20</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 250 Euro, immediata, anticipata, della durata di 15 mesi, stipulata &nbsp;al tasso di interesse annuo nominale convertibile mensilmente del 6% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3622</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 0  -->
+  <question type="category">
+    <category>
+      <text>$course$/top/Esercizi Matematica Finanziaria/02_Rendite/02_Esercizi</text>
+    </category>
+    <info format="html">
+      <text></text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+<!-- question: 18684  -->
+  <question type="shortanswer">
+    <name>
+      <text>21</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita semestrale a rata costante di 750 Euro della durata di 12 semestri, immediata, posticipata, al tasso annuo nominale convertibile semestralmente del 5% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10347</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18685  -->
+  <question type="shortanswer">
+    <name>
+      <text>22</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 10 anni un montante di 6.000 Euro utilizzando una rendita trimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'8% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>99</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18686  -->
+  <question type="shortanswer">
+    <name>
+      <text>23</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 25.000 Euro con una rendita mensile a rata costante di 400 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile mensilmente del 12% (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale montante).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>49</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18687  -->
+  <question type="shortanswer">
+    <name>
+      <text>24</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita mensile a rata costante di 150 Euro, immediata, posticipata, della durata di 30 mesi sapendo che il fondo di accumulo paga un tasso di interesse annuo composto del 7% (approssimare il risultato all'Euro senza utilizzare cifre decimali).&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4889</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18688  -->
+  <question type="shortanswer">
+    <name>
+      <text>25</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 12 anni un montante di 25.000 Euro utilizzando una rendita bimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo composto del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>241</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18689  -->
+  <question type="shortanswer">
+    <name>
+      <text>26</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 24.000 Euro con una rendita trimestrale a rata costante di 1.600 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse composto annuo del 7% (esprimere il risultato con il più piccolo numero intero di trimestri che permette di superare tale montante).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>14</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18690  -->
+  <question type="shortanswer">
+    <name>
+      <text>27</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 250 Euro della durata di 5 anni, immediata, posticipata, al tasso annuo nominale convertibile mensilmente del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12931</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18691  -->
+  <question type="shortanswer">
+    <name>
+      <text>28</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 10 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'4% sapendo che il valore di tale rendita alla stipula è di 35.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1066</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18692  -->
+  <question type="shortanswer">
+    <name>
+      <text>29</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata di una rendita semestrale a rata costante di 1.600 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile semestralmente del 7% sapendo che il valore attuale alla stipula di tale rendita è di 26.000 Euro (esprimere il risultato con il più piccolo numero intero di semestri che permette di superare tale valore atteso).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18693  -->
+  <question type="shortanswer">
+    <name>
+      <text>30</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 325 Euro della durata di 5 anni, immediata, posticipata, al tasso annuo composto del 10% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>15450</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18694  -->
+  <question type="shortanswer">
+    <name>
+      <text>31</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita quadrimestrale, immediata, posticipata, della durata di 6 anni che investe in un fondo dove viene assicurato un interesse annuo composto del 6% sapendo che il valore di tale rendita alla stipula è di 27.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1795</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18695  -->
+  <question type="shortanswer">
+    <name>
+      <text>32</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la durata di una rendita mensile a rata costante di 1.250 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno composto del 9% sapendo che il valore attuale alla stipula di tale rendita è di 70.000 Euro (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale valore atteso).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>72</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18696  -->
+  <question type="shortanswer">
+    <name>
+      <text>33</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita di 660 Euro bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 9% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>44000</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18697  -->
+  <question type="shortanswer">
+    <name>
+      <text>34</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 5% che ha un valore attuale alla stipula di 95.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>792</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18698  -->
+  <question type="shortanswer">
+    <name>
+      <text>35</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo nominale convertibile semestralmente associato ad una rendita di 450 Euro a semestre, perpetua, immediata, posticipata, che ha un valore attuale alla stipula di 12.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7,50</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18699  -->
+  <question type="shortanswer">
+    <name>
+      <text>36</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 750 Euro, perpetua, differita di un anno, posticipata, al tasso di interesse annuo nominale convertibile mensilmente del 12% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>66559</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18700  -->
+  <question type="shortanswer">
+    <name>
+      <text>37</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare la rata di una rendita bimestrale a rata costante, perpetua, differita di 8 mesi, anticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 6% sapendo che il suo valore attuale alla stipula è di 35.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>361</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18701  -->
+  <question type="shortanswer">
+    <name>
+      <text>38</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.500 Euro all'anno, immediata, posticipata, della durata di 22 anni che ha un valore attuale alla stipula di 25.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2,56</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18702  -->
+  <question type="shortanswer">
+    <name>
+      <text>39</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.250 Euro all'anno, immediata, posticipata, della durata di 18 anni che ha un montante alla scadenza di 37.500 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5,69</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 18703  -->
+  <question type="shortanswer">
+    <name>
+      <text>40</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 335 Euro, immediata, anticipata, della durata di 18 mesi, stipulata &nbsp;al tasso di interesse annuo nominale convertibile mensilmente del 9% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5663</text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>
