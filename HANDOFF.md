@@ -1,4 +1,4 @@
-# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 29 novembre 2026)
+# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 9 dicembre 2026)
 
 Cartella: `/Users/luca.grosset/Documents/matematica-finanziaria`, repository git, ramo `main`.
 Remote: `https://github.com/grosset72/matematica-finanziaria.git` (pubblico).
@@ -17,7 +17,10 @@ Push con `GIT_TERMINAL_PROMPT=0 git push`; `gh` non è installato.
 
 ## 1. Stato di git
 
-Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino al 27/11/2026, dal più recente (l'ultimo è `6d16b4b`, HANDOFF aggiornato):
+Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino al 4/12/2026, dal più recente:
+- `f2c7821` (4/12) verifica indipendente delle domande su forward e Markowitz (`strumenti/verifica_forward_markowitz.py`);
+- `5e88335` (30/11) anteprima HTML delle domande (`strumenti/anteprima_domande.py`, riga in `.gitignore`) e HANDOFF aggiornato;
+- `6d16b4b` HANDOFF aggiornato; `fix_swap.py` si ferma se rilanciato;
 - `99038c3` domande swap: revisione e 34 nuove domande (31-64);
 - `2316e73` HANDOFF e script di generazione in `strumenti/`;
 - `69781e6` 55 nuove domande su Markowitz (06-60);
@@ -28,7 +31,7 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
-**Non ancora nel commit (29/11):** `strumenti/anteprima_domande.py` (nuovo) e la riga aggiunta a `.gitignore`. Commit solo se l'autore lo chiede.
+Al 9/12/2026 tutto è nel commit e su `origin/main`; il repository è pulito.
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
