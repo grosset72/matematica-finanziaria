@@ -29,10 +29,17 @@ def ck(nome, calcolati, note=''):
     det = [c if isinstance(c, str) else f'{c[0]:.6f}' for c in calcolati]
     stato = []
     for k, (m, c) in enumerate(zip(mood, calc)):
-        if m != c:
+        if ' '.join(m.split()) != c:
             stato.append(f'campo {k+1}: Moodle {m!r} ≠ calcolo {c!r}')
+        elif m != m.strip():
+            note = (note + '; ' if note else '') + f'campo {k+1}: spazio nella risposta {m!r}'
     if len(mood) != len(calc): stato.append(f'campi {len(mood)} vs {len(calc)}')
     righe.append((nome, mood, calc, det, stato, note))
+
+def nel_testo(nome, *valori):
+    """I dati ricopiati nello script devono comparire nel testo (formato italiano)."""
+    for v in valori:
+        assert v in dati[nome][0], f'domanda {nome}: {v} non compare nel testo'
 
 def ys(F, Pr, t): return (F/Pr - 1)/t                      # rendimento semplice
 def yc(F, Pr, t): return pw(F/Pr, 1/t) - 1                  # rendimento composto (annuo)
@@ -169,21 +176,33 @@ def zcb_diff(nome, mesi, F, d):
 zcb_diff('26', 9, D(1000), D('0.09'))
 zcb_diff('28', 4, D(1000), D('0.12'))
 zcb_diff('30', 8, D(2500), D('0.21'))
-zcb_diff('27', 3, D(1000), D('0.07'))
+zcb_diff('27', 3, D(1000), D('0.05'))
 zcb_diff('29', 10, D(2000), D('0.17'))
 
 # --- due ZCB con lo stesso rendimento semplice: scadenza del secondo
 def scadenza2(nome, F, oggi, P1, scad1, P2):
     g1 = D((scad1 - oggi).days)
     g2 = g1*(F/P2 - 1)/(F/P1 - 1)
-    cand = {fmt(g2, 0): oggi + dt.timedelta(days=int(fmt(g2, 0)))}
     ris = (oggi + dt.timedelta(days=int(fmt(g2, 0)))).strftime('%d/%m/%Y')
-    ck(nome, [ris], f'giorni esatti={g2:.4f}')
+    tronc = (oggi + dt.timedelta(days=int(g2))).strftime('%d/%m/%Y')
+    ck(nome, [ris], f'giorni esatti={g2:.4f}; troncando i giorni: {tronc}')
 scadenza2('32', D(1500), dt.date(2017,3,10), D('1465.46'), dt.date(2017,8,10), D('1467.90'))
 scadenza2('34', D(2800), dt.date(2017,1,25), D('2777.16'), dt.date(2017,6,11), D('2781.80'))
-scadenza2('31', D(1500), dt.date(2017,2,3), D('1465.46'), dt.date(2017,7,15), D('1498.10'))
+scadenza2('31', D(1500), dt.date(2017,2,3), D('1465.46'), dt.date(2017,7,15), D('1498.26'))
 scadenza2('33', D(2500), dt.date(2017,3,25), D('2447.56'), dt.date(2017,9,21), D('2437.89'))
-scadenza2('35', D(1800), dt.date(2017,1,25), D('1744.16'), dt.date(2017,5,20), D('1741.11'))
+scadenza2('35', D(1800), dt.date(2017,1,25), D('1744.16'), dt.date(2017,5,20), D('1741.34'))
+
+# --- i dati ricopiati compaiono nel testo (formato italiano, virgola decimale)
+nel_testo('36', '29878', '29881,12', '11 mesi')
+nel_testo('27', '3 mesi', '1000 euro', '0,05%')
+nel_testo('31', '1500', '3/2/2017', '1465,46', '1498,26', '15/07/2017', 'intero più vicino')
+nel_testo('32', '1500', '10/3/2017', '1465,46', '1467,90', '10/08/2017', 'intero più vicino')
+nel_testo('33', '2500', '25/3/2017', '2447,56', '2437,89', '21/09/2017', 'intero più vicino')
+nel_testo('34', '2800', '25/1/2017', '2777,16', '2781,80', '11/06/2017', 'intero più vicino')
+nel_testo('35', '1800', '25/1/2017', '1744,16', '1741,34', '20/05/2017', 'intero più vicino')
+for nome, q in (('06', '99,125'), ('08', '98,654'), ('10', '98,897'), ('07', '98,259'), ('09', '98,771')):
+    nel_testo(nome, q)
+nel_testo('22', '5,2%', '1019'); nel_testo('24', '4,2%', '1016')
 
 ok = 0
 for nome, mood, calc, det, stato, note in righe:

@@ -158,14 +158,18 @@ I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/
 
 **Verifica del 9/12/2026.** Ogni risposta è stata ricalcolata in modo esatto (`Decimal` a 60 cifre, `comune.py`):
 - **02–05** (leggi, rendite, ammortamenti, valutazione investimenti): `verifica_02_leggi.py` … `verifica_05_investimenti.py` ricavano i dati dal testo. **159/159 risposte corrette.** I refusi sono stati corretti con `fix_refusi.py` (36 sostituzioni, solo nei testi; se rilanciato si ferma per assert); `controlla_testi.py` non ne trova altri.
-- **08 obbligazioni** (cloze): in `verifica_08_obbligazioni.py` i dati sono ricopiati a mano. 44 domande su 55 senza differenze. **Da correggere, non ancora fatto:**
-  - 36 (07_Obbligazioni): le risposte 31259 e 5,04 non sono compatibili con i dati; dai dati vengono 30944 e 3,89;
-  - Esame 06: 1,62 → 1,64 (Act/365, 197 giorni; 1,62 viene dalla base 360, mentre le altre quattro domande dello stesso tipo usano 365);
-  - Esercizi 27: 4,37 → 4,38 (esatto 4,37504, troppo vicino al confine: meglio cambiare i dati);
-  - Esercizi 29: 14,67 → 14,68 (esatto 14,6765);
-  - Esercizi 31, Esame 32 e 34 (scadenza del secondo ZCB): Moodle tronca i giorni (8,72 → 8; 141,96 → 141; 108,99 → 108), arrotondando la data viene un giorno dopo; il testo non dice quale regola usare (in 33 e 35 non cambia nulla);
-  - refusi: 47 «mancavanO»; decimali col punto in 13 domande («99.125», «5.2%»); 5 risposte che cominciano con uno spazio (46, 21, 27, 32, 35).
-  Lo script segnala anche la 11, ma solo perché l'opzione «alla pari» contiene un a capo: non è un errore.
+- **08 obbligazioni** (cloze): in `verifica_08_obbligazioni.py` i dati sono ricopiati a mano; gli spazi nelle risposte sono segnalati a parte. All'inizio 44 domande su 55 senza differenze.
+  **Corretto il 9/12/2026, ora 55/55.** Prima con `fix_obbligazioni.py` (solo risposte):
+  - 36 (07_Obbligazioni): 31259 e 5,04 → **30944** e **3,89** (le vecchie risposte non erano compatibili con i dati);
+  - Esame 06: 1,62 → **1,64** (Act/365, 197 giorni; 1,62 veniva dalla base 360, le altre quattro domande dello stesso tipo usano 365);
+  - Esercizi 29: 14,67 → **14,68** (esatto 14,6765, margine 0,148).
+
+  Poi, su proposta approvata dall'autore, con `fix_obbligazioni_proposte.py` (17 domande):
+  - Esercizi 27: scarto 0,07% → **0,05%** (con 0,07% il rendimento esatto 4,37504 era a 0,004 dal confine); risposte **991** e **3,69**;
+  - scadenza del secondo ZCB (Esercizi 31, 33, 35; Esame 32, 34): ora si arrotonda al giorno più vicino e il testo lo dice («Arrotondare il numero di giorni all'intero più vicino.»). Moodle prima troncava i giorni. I prezzi di 32 e 34 erano costruiti su 142 e 109 giorni, quindi le risposte sono ora **30/07/2017** e **14/05/2017**. In 31 il secondo prezzo è ora **1498,26** (8 giorni, risposta 11/02/2017 invariata). In 35 è **1741,34** (121 giorni, risposta 26/05/2017 invariata). In 33 non cambia nulla;
+  - refusi: «mancavanO» (47); virgola decimale al posto del punto in 13 domande (36, 06, 07, 08, 09, 10, 22, 24, 31–35); tolto lo spazio iniziale in 5 risposte (46, 21, 27, 32, 35).
+
+  Entrambi gli script si fermano per assert se rilanciati. `verifica_08_obbligazioni.py` controlla anche che i dati ricopiati compaiano nel testo delle domande cambiate.
 - **Non toccato, da decidere con l'autore:**
   - 20 risposte che finiscono con 0 (02: 03 12 13 14 24 31 33 34; 03: 15 19 35; 05: 01 03 21 23 34; 08: 21 25 28 30);
   - domande che non dicono come arrotondare: 04 tutte; 05: 05 08 09 12 13 25 29 32 33; 02: 19 39; 08 quasi tutte;
