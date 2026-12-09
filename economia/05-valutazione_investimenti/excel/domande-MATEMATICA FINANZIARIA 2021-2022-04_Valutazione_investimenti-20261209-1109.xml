@@ -28,7 +28,7 @@
       <text>01</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -52,7 +52,7 @@
       <text>02</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 3% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 3% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -343,7 +343,7 @@
       <text>11</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 1,25% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto dell'1,25% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -416,7 +416,7 @@
       <text>13</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 155.000 Euro; in seguito si ottiene una rendita annua di 2.000 Euro, differita di un anno, posticipata, perpetua. Calcolare valore attuale netto ipotizzando un tasso annuo composto del 1,20%.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 155.000 Euro; in seguito si ottiene una rendita annua di 2.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il valore attuale netto ipotizzando un tasso annuo composto dell'1,20%.</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -538,7 +538,7 @@
       <text>16</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori di due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -585,7 +585,7 @@
       <text>17</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -641,7 +641,7 @@
       <text>18</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -700,7 +700,7 @@
       <text>19</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori di due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -817,7 +817,7 @@
       <text>21</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 25.000 Euro. Calcolare periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 25.000 Euro. Calcolare il periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -841,7 +841,7 @@
       <text>22</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 4% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 4% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -889,7 +889,7 @@
       <text>24</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto del 1,50% &nbsp; (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto dell'1,50% &nbsp; (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1180,7 +1180,7 @@
       <text>33</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 135.000 Euro; in seguito si ottiene una rendita annua di 1.500 Euro, differita di un anno, posticipata, perpetua. Calcolare valore attuale netto ipotizzando un tasso annuo composto del 1%.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 135.000 Euro; in seguito si ottiene una rendita annua di 1.500 Euro, differita di un anno, posticipata, perpetua. Calcolare il valore attuale netto ipotizzando un tasso annuo composto dell'1%.</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1302,7 +1302,7 @@
       <text>36</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori di due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1349,7 +1349,7 @@
       <text>37</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1405,7 +1405,7 @@
       <text>38</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori ai due anni e minori uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1464,7 +1464,7 @@
       <text>39</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3,50% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori ai due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3,50% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori di due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>

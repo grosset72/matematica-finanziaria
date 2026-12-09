@@ -34,7 +34,7 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
-Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`, `7c9a24d` HANDOFF con `economia/`; poi la struttura di `economia/` per argomenti (§6).
+Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`, `7c9a24d` HANDOFF con `economia/`, `085e2a2` struttura di `economia/` per argomenti e primi quiz; poi verifica dei quiz 2021-2022, refusi corretti in 02–05 e script in `economia/strumenti/` (§6).
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -152,7 +152,24 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 | `10-fondo_pensione` | vuota |
 | `11-struttura_a_termine` | vuota |
 
-I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`) e non sono ancora stati verificati.
+Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script di verifica e correzione (si lanciano da `economia/`, con `python3 strumenti/<script> <file.xml>`).
+
+I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`, fine riga LF).
+
+**Verifica del 9/12/2026.** Ogni risposta è stata ricalcolata in modo esatto (`Decimal` a 60 cifre, `comune.py`):
+- **02–05** (leggi, rendite, ammortamenti, valutazione investimenti): `verifica_02_leggi.py` … `verifica_05_investimenti.py` ricavano i dati dal testo. **159/159 risposte corrette.** I refusi sono stati corretti con `fix_refusi.py` (36 sostituzioni, solo nei testi; se rilanciato si ferma per assert); `controlla_testi.py` non ne trova altri.
+- **08 obbligazioni** (cloze): in `verifica_08_obbligazioni.py` i dati sono ricopiati a mano. 44 domande su 55 senza differenze. **Da correggere, non ancora fatto:**
+  - 36 (07_Obbligazioni): le risposte 31259 e 5,04 non sono compatibili con i dati; dai dati vengono 30944 e 3,89;
+  - Esame 06: 1,62 → 1,64 (Act/365, 197 giorni; 1,62 viene dalla base 360, mentre le altre quattro domande dello stesso tipo usano 365);
+  - Esercizi 27: 4,37 → 4,38 (esatto 4,37504, troppo vicino al confine: meglio cambiare i dati);
+  - Esercizi 29: 14,67 → 14,68 (esatto 14,6765);
+  - Esercizi 31, Esame 32 e 34 (scadenza del secondo ZCB): Moodle tronca i giorni (8,72 → 8; 141,96 → 141; 108,99 → 108), arrotondando la data viene un giorno dopo; il testo non dice quale regola usare (in 33 e 35 non cambia nulla);
+  - refusi: 47 «mancavanO»; decimali col punto in 13 domande («99.125», «5.2%»); 5 risposte che cominciano con uno spazio (46, 21, 27, 32, 35).
+  Lo script segnala anche la 11, ma solo perché l'opzione «alla pari» contiene un a capo: non è un errore.
+- **Non toccato, da decidere con l'autore:**
+  - 20 risposte che finiscono con 0 (02: 03 12 13 14 24 31 33 34; 03: 15 19 35; 05: 01 03 21 23 34; 08: 21 25 28 30);
+  - domande che non dicono come arrotondare: 04 tutte; 05: 05 08 09 12 13 25 29 32 33; 02: 19 39; 08 quasi tutte;
+  - convenzioni usate nelle risposte ma non scritte nel testo: 03/17 e 37 rendita differita anticipata con la prima rata alla fine del differimento (con l'altra regola 311 e 364); 05 periodo di recupero con interpolazione lineare tra le date dei flussi; 08/51–55 tassa del 12,5% pagata all'acquisto (aliquota e momento non scritti); 08 rendimenti composti annui e Act/365.
 
 Scelte dell'autore:
 - niente calendario né date: la struttura si riusa in più anni accademici;

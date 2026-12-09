@@ -436,7 +436,7 @@
       <text>18</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il capitale che permette di ottenere un montante di 20.000 Euro quando viene impegnato per 20 mesi in regime di capitalizzazione composta al tasso annuo nominale convertibile bimensilmente dell'9% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il capitale che permette di ottenere un montante di 20.000 Euro quando viene impegnato per 20 mesi in regime di capitalizzazione composta al tasso annuo nominale convertibile bimestralmente del 9% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -927,7 +927,7 @@
       <text>38</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il capitale che permette di ottenere un montante di 15.000 Euro quando viene impegnato per 30 mesi in regime di capitalizzazione composta al tasso annuo nominale convertibile bimensilmente dell'6% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il capitale che permette di ottenere un montante di 15.000 Euro quando viene impegnato per 30 mesi in regime di capitalizzazione composta al tasso annuo nominale convertibile bimestralmente del 6% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>

@@ -76,7 +76,7 @@
       <text>03</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 10.000 Euro con una rendita mensile a rata costante di 200 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile mensilmente del 6% (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale montante).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 10.000 Euro con una rendita mensile a rata costante di 200 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse annuo nominale convertibile mensilmente del 6% (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale montante).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -196,7 +196,7 @@
       <text>08</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'4% sapendo che il valore di tale rendita alla stipula è di 3.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente del 4% sapendo che il valore di tale rendita alla stipula è di 3.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -220,7 +220,7 @@
       <text>09</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la durata di una rendita semestrale a rata costante di 2.000 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile semestralmente del 6% sapendo che il valore attuale alla stipula di tale rendita è di 15.000 Euro (esprimere il risultato con il più piccolo numero intero di semestri che permette di superare tale valore atteso).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la durata di una rendita semestrale a rata costante di 2.000 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse annuo nominale convertibile semestralmente del 6% sapendo che il valore attuale alla stipula di tale rendita è di 15.000 Euro (esprimere il risultato con il più piccolo numero intero di semestri che permette di superare tale valore attuale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -292,7 +292,7 @@
       <text>12</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la durata di una rendita mensile a rata costante di 1.000 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno composto del 2% sapendo che il valore attuale alla stipula di tale rendita è di 200.000 Euro (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale valore atteso).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la durata di una rendita mensile a rata costante di 1.000 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse annuo composto del 2% sapendo che il valore attuale alla stipula di tale rendita è di 200.000 Euro (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale valore attuale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -567,7 +567,7 @@
       <text>23</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 25.000 Euro con una rendita mensile a rata costante di 400 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile mensilmente del 12% (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale montante).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la durata necessaria per costituire un montante di 25.000 Euro con una rendita mensile a rata costante di 400 Euro, immediata, posticipata, in un fondo che permette di ottenere un tasso di interesse annuo nominale convertibile mensilmente del 12% (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale montante).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -687,7 +687,7 @@
       <text>28</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 10 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'4% sapendo che il valore di tale rendita alla stipula è di 35.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 10 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente del 4% sapendo che il valore di tale rendita alla stipula è di 35.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -711,7 +711,7 @@
       <text>29</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la durata di una rendita semestrale a rata costante di 1.600 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno nominale convertibile semestralmente del 7% sapendo che il valore attuale alla stipula di tale rendita è di 26.000 Euro (esprimere il risultato con il più piccolo numero intero di semestri che permette di superare tale valore atteso).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la durata di una rendita semestrale a rata costante di 1.600 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse annuo nominale convertibile semestralmente del 7% sapendo che il valore attuale alla stipula di tale rendita è di 26.000 Euro (esprimere il risultato con il più piccolo numero intero di semestri che permette di superare tale valore attuale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -783,7 +783,7 @@
       <text>32</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la durata di una rendita mensile a rata costante di 1.250 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse anno composto del 9% sapendo che il valore attuale alla stipula di tale rendita è di 70.000 Euro (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale valore atteso).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la durata di una rendita mensile a rata costante di 1.250 Euro, immediata, posticipata, investita in un fondo che permette di ottenere un tasso di interesse annuo composto del 9% sapendo che il valore attuale alla stipula di tale rendita è di 70.000 Euro (esprimere il risultato con il più piccolo numero intero di mesi che permette di superare tale valore attuale).</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
