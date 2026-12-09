@@ -147,7 +147,7 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 | `05-valutazione_investimenti` | `excel/`: quiz 04_Valutazione_investimenti, 40 domande (messo in `excel/`, non in `esercizi/`) |
 | `06-tassi_forward` | `esercizi/`: forward nuove 23-72 (copia di `statistica/domande/`) |
 | `07-interest_rate_swap` | `esercizi/`: swap nuove 31-64 (copia di `statistica/domande/`) |
-| `08-obbligazioni` | `esercizi/`: quiz 07_Obbligazioni, 55 domande cloze |
+| `08-obbligazioni` | `esercizi/`: quiz 07_Obbligazioni, 55 domande cloze, **da rivedere tutte** (vedi sotto) |
 | `09-markowitz` | `esercizi/`: Markowitz nuove 06-60 (copia di `statistica/domande/`) |
 | `10-fondo_pensione` | vuota |
 | `11-struttura_a_termine` | vuota |
@@ -174,6 +174,8 @@ I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/
   - 20 risposte che finiscono con 0 (02: 03 12 13 14 24 31 33 34; 03: 15 19 35; 05: 01 03 21 23 34; 08: 21 25 28 30);
   - domande che non dicono come arrotondare: 04 tutte; 05: 05 08 09 12 13 25 29 32 33; 02: 19 39; 08 quasi tutte;
   - convenzioni usate nelle risposte ma non scritte nel testo: 03/17 e 37 rendita differita anticipata con la prima rata alla fine del differimento (con l'altra regola 311 e 364); 05 periodo di recupero con interpolazione lineare tra le date dei flussi; 08/51–55 tassa del 12,5% pagata all'acquisto (aliquota e momento non scritti); 08 rendimenti composti annui e Act/365.
+
+**Da fare: rivedere tutte le domande sulle obbligazioni** (quiz 07_Obbligazioni in `08-obbligazioni/esercizi/`). Lo ha chiesto l'autore il 9/12/2026: così come sono non gli piacciono. Le correzioni del 9/12 hanno reso giuste le risposte, ma non bastano. I punti ancora aperti sul quiz 08 elencati sopra (risposte che finiscono con 0, arrotondamenti non indicati, convenzioni non scritte) rientrano in questa revisione. Alla ripresa chiedere all'autore che cosa non va e come vuole le nuove domande, poi proporle in chat prima di inserirle (§0) e verificarle in modo esatto.
 
 Scelte dell'autore:
 - niente calendario né date: la struttura si riusa in più anni accademici;
