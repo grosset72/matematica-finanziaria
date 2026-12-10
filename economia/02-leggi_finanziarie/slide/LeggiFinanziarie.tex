@@ -279,7 +279,32 @@
 \end{frame}
 
 % ---------------------------------------------------------------------------
-% 11: esercizi 17-19, 37-39
+% 11: un BTP a cedola fissa, per capire il significato di j
+\begin{frame}{BTP a cedola fissa}{Il significato di $j$}
+  {\centering
+  \begin{tabular}{ll}
+    \toprule
+    Titolo & Btp-1mg31 6\% \\
+    ISIN & IT0001444378 \\
+    Scadenza & 01/05/2031 \\
+    Periodicità cedola & semestrale \\
+    Tasso cedola periodale & 3,00 \\
+    \bottomrule
+  \end{tabular}\par}
+  \stacco
+  \begin{itemize}
+    \item Il 6\% è un \argomento{tasso annuo nominale}: si paga in due cedole
+          semestrali del 3\%
+    \item $j_2 = 6\%$, quindi $i_2 = j_2/2 = 3\%$
+    \item Su 1.000~€ nominali: 30~€ il 1° maggio e 30~€ il 1° novembre
+    \item Se la prima cedola si reinveste al 3\% per sei mesi, in un anno
+          si ottiene $1{,}03^2 - 1 = 6{,}09\%$, più del 6\%
+  \end{itemize}
+  \fonte{https://www.borsaitaliana.it/borsa/obbligazioni/mot/btp/lista.html}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 12: esercizi 17-19, 37-39
 \begin{frame}{Interesse composto}{Tasso annuo nominale convertibile}
   \begin{itemize}
     \item $j_k$ è il tasso annuo nominale convertibile $k$ volte l’anno;
@@ -298,7 +323,7 @@
 \end{frame}
 
 % ---------------------------------------------------------------------------
-% 12: esercizi 20, 40
+% 13: esercizi 20, 40
 \begin{frame}{Interesse composto}{Convenzione lineare}
   \begin{itemize}
     \item La durata è di $n$ periodi interi più una frazione $f$ di periodo
@@ -317,7 +342,7 @@
 \end{frame}
 
 % ---------------------------------------------------------------------------
-% 13
+% 14
 \begin{frame}{Riepilogo}{Le formule}
   \renewcommand{\arraystretch}{1.7}
   {\centering
@@ -335,7 +360,7 @@
 \end{frame}
 
 % ---------------------------------------------------------------------------
-% 14
+% 15
 \chiusura
 
 \end{document}

@@ -141,7 +141,7 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 | Cartella | Contenuto (9/12/2026) |
 |---|---|
 | `01-introduzione_al_corso` | `slide/`: `EducazioneFinanziaria.pptx` (copia della presentazione in `statistica/`) e la versione Beamer, `EducazioneFinanziaria.tex` con il PDF e le immagini in `img/` (33 slide, vedi sotto) |
-| `02-leggi_finanziarie` | `esercizi/`: quiz 01_Leggi_capitalizzazione, 40 domande; `slide/`: `LeggiFinanziarie.tex` e PDF (14 slide, vedi sotto); `appunti/`: foglio informativo del conto deposito illimity e dati del BTP Strip Feb29 |
+| `02-leggi_finanziarie` | `esercizi/`: quiz 01_Leggi_capitalizzazione, 40 domande; `slide/`: `LeggiFinanziarie.tex` e PDF (15 slide, vedi sotto); `appunti/`: foglio informativo del conto deposito illimity e dati del BTP Strip Feb29 e del BTP 1/5/2031 6% |
 | `03-rendite` | `esercizi/`: quiz 02_Rendite, 40 domande |
 | `04-ammortamenti` | `esercizi/`: quiz 03_Ammortamenti, 39 domande |
 | `05-valutazione_investimenti` | `excel/`: quiz 04_Valutazione_investimenti, 40 domande (messo in `excel/`, non in `esercizi/`) |
@@ -177,7 +177,7 @@ Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script 
 - **Come guardare le pagine:** `/usr/local/bin/gs -sDEVICE=png16m -r150 -o p%02d.png EducazioneFinanziaria.pdf`. Il testo che Ghostscript estrae da un PDF di LuaLaTeX non ha spazi, quindi i confronti si fanno sui caratteri.
 
 **Slide di `02` (10/12/2026).** `slide/LeggiFinanziarie.tex` ha lo stesso preambolo di `01`. Si compila da `slide/` con `latexmk -lualatex LeggiFinanziarie`; dopo, `latexmk -c` toglie i file ausiliari.
-- **Contenuto:** interesse semplice e composto (formule dirette e inverse), tassi equivalenti, tasso annuo nominale convertibile, convenzione lineare e riepilogo. Coprono tutti i tipi di esercizio del quiz; nei commenti del `.tex` c'è il numero degli esercizi di ogni slide.
+- **Contenuto:** interesse semplice e composto (formule dirette e inverse), tassi equivalenti, un BTP a cedola fissa (Btp-1mg31 6%: j₂ = 6%, cedola semestrale 3%; richiesto dall'autore per spiegare il significato di j), tasso annuo nominale convertibile, convenzione lineare e riepilogo. Coprono tutti i tipi di esercizio del quiz; nei commenti del `.tex` c'è il numero degli esercizi di ogni slide.
 - **Esempio per l'interesse semplice:** il conto deposito illimity. Il foglio informativo dell'8/10/2026 è in `appunti/` e dice «non applica la capitalizzazione periodica», con divisore anno civile.
 - **Esempio per l'interesse composto:** il BTP Strip Feb29 (IT0005367906). Al prezzo di 92,96 (9/12/2026), con regolamento a T+2 e 783 giorni alla scadenza, il rendimento composto è 3,46%, come quello lordo della scheda di Borsa Italiana; il netto è 3,04%. I dati sono in `appunti/`. I CTZ non vanno bene come esempio: non si emettono più da marzo 2021.
 - **Differenza dal template:** le formule usano `Scale=MatchUppercase` al posto di `MatchLowercase`, perché altrimenti risultavano più grandi del testo.
