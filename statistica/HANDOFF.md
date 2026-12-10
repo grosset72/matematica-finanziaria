@@ -142,7 +142,7 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 |---|---|
 | `01-introduzione_al_corso` | `slide/`: `EducazioneFinanziaria.pptx` (copia della presentazione in `statistica/`) e la versione Beamer, `EducazioneFinanziaria.tex` con il PDF e le immagini in `img/` (33 slide, vedi sotto) |
 | `02-leggi_finanziarie` | `esercizi/`: quiz 01_Leggi_capitalizzazione, 40 domande; `slide/`: `LeggiFinanziarie.tex` e PDF (15 slide, vedi sotto); `appunti/`: foglio informativo del conto deposito illimity e dati del BTP Strip Feb29 e del BTP 1/5/2031 6% |
-| `03-rendite` | `esercizi/`: quiz 02_Rendite, 40 domande |
+| `03-rendite` | `esercizi/`: quiz 02_Rendite, 40 domande; `slide/`: `Rendite.tex` e PDF (16 slide, vedi sotto) |
 | `04-ammortamenti` | `esercizi/`: quiz 03_Ammortamenti, 39 domande |
 | `05-valutazione_investimenti` | `excel/`: quiz 04_Valutazione_investimenti, 40 domande (messo in `excel/`, non in `esercizi/`) |
 | `06-tassi_forward` | `esercizi/`: forward nuove 23-72 (copia di `statistica/domande/`) |
@@ -182,6 +182,12 @@ Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script 
 - **Esempio per l'interesse composto:** il BTP Strip Feb29 (IT0005367906). Al prezzo di 92,96 (9/12/2026), con regolamento a T+2 e 783 giorni alla scadenza, il rendimento composto è 3,46%, come quello lordo della scheda di Borsa Italiana; il netto è 3,04%. I dati sono in `appunti/`. I CTZ non vanno bene come esempio: non si emettono più da marzo 2021.
 - **Differenza dal template:** le formule usano `Scale=MatchUppercase` al posto di `MatchLowercase`, perché altrimenti risultavano più grandi del testo.
 - **Dati in tabella:** al posto delle immagini dei documenti ci sono tabelle con la fonte nel piè di pagina.
+
+**Slide di `03` (10/12/2026).** `slide/Rendite.tex` ha lo stesso preambolo di `02`. Si compila da `slide/` con `latexmk -lualatex Rendite`.
+- **Ordine voluto dall'autore:** tasso del periodo, linea del tempo, serie geometrica (slide richiesta dall'autore: «non è un'applicazione banale»), valore attuale, poi montante. Seguono rendita anticipata, perpetua, differite, tasso, foglio di calcolo e riepilogo. Nei commenti del `.tex` ci sono gli esercizi di ogni slide.
+- **Esempi:** la definizione di rendita non ha esempi di prodotti, perché i prodotti saranno trattati più avanti. Negli esempi numerici le etichette restano, su richiesta dell'autore: pensione integrativa, PAC, borsa di studio.
+- **Rendita anticipata differita:** la slide scrive la convenzione usata nelle risposte di 03/17 e 37, cioè prima rata alla fine del differimento.
+- **Funzioni di Excel:** sono scritte in Source Sans, non in carattere a spaziatura fissa, per tenere i caratteri uniformi.
 
 I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`, fine riga LF).
 

@@ -1,0 +1,410 @@
+% !TEX program = lualatex
+% Rendite: serie geometrica, valore attuale e montante delle rendite
+% posticipate, anticipate, perpetue e differite, formule inverse, tasso e
+% funzioni del foglio di calcolo. Coprono tutti gli esercizi del quiz
+% 02_Rendite (cartella ../esercizi/); nei commenti, gli esercizi di ogni slide.
+% Ordine voluto dall'autore: prima il valore attuale, poi il montante.
+% Preambolo e stile («D minimale») sono quelli di
+% 02-leggi_finanziarie/slide/LeggiFinanziarie.tex.
+% Si compila con LuaLaTeX: `latexmk -lualatex Rendite`.
+\documentclass[11pt,t]{beamer}
+
+\usefonttheme{professionalfonts}
+\usepackage[italian]{babel}
+\usepackage{unicode-math}
+\usepackage{tikz}
+\usepackage{booktabs}
+
+% ---------------------------------------------------------------------------
+% Caratteri
+\setsansfont{SourceSans3}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-RegularIt,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt]
+\setmathfont{Latin Modern Math}[Scale=MatchUppercase]
+\AtBeginDocument{\frenchspacing}
+
+\title{Rendite}
+\author{Prof.~Luca Grosset}
+\institute{Dipartimento di Matematica “Tullio Levi-Civita”\\Università degli Studi di Padova}
+\date{}
+
+\graphicspath{{img/}}
+\definecolor{rossopadova}{HTML}{B3071B}
+\urlstyle{same}
+
+% ---------------------------------------------------------------------------
+% Aspetto: sfondo bianco, titoli scuri, accenti rossi
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=9mm, text margin right=9mm}
+\setbeamercolor{normal text}{fg=black!85}
+\setbeamercolor{structure}{fg=rossopadova}
+\setbeamercolor{frametitle}{fg=black!85}
+\setbeamercolor{framesubtitle}{fg=rossopadova}
+
+\makeatletter
+% Titolo a sinistra, sottotitolo rosso sotto, breve filo rosso
+\setbeamertemplate{frametitle}{%
+  \vspace*{4.5mm}%
+  {\usebeamercolor[fg]{frametitle}\fontsize{18}{21}\selectfont\bfseries
+   \insertframetitle\par}%
+  \ifx\insertframesubtitle\@empty\else
+    \vspace{0.6mm}%
+    {\usebeamercolor[fg]{framesubtitle}\fontsize{10.5}{12}\selectfont
+     \insertframesubtitle\par}%
+  \fi
+  \nointerlineskip\vspace{2.4mm}%
+  \hbox{\color{rossopadova}\vrule width 14mm height 1.2pt}%
+  \vspace{-1.3mm}}
+
+% Piè di pagina: sigillo a sinistra; a destra la fonte, se c'è, e il numero
+% \fonte{indirizzo}: collegamento alla fonte della slide, nel piè di pagina
+\newcommand{\fonte}[1]{\gdef\fonteattuale{\url{#1}}}
+\let\fonteattuale\@empty
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace*{9mm}%
+    \raisebox{-0.5mm}{\includegraphics[height=5mm]{sigillo-unipd-rosso}}\hfill
+    {\color{black!55}\fontsize{7}{8}\selectfont\fonteattuale}\hspace{3mm}%
+    \makebox[3.5mm][r]{\color{black!45}\fontsize{8}{9}\selectfont\insertframenumber}%
+    \hspace*{9mm}}%
+  \vspace*{4mm}%
+  \global\let\fonteattuale\@empty}
+
+% Elenchi: quadratino rosso al primo livello, trattino grigio ai successivi,
+% stessa dimensione del testo a ogni livello
+\setbeamertemplate{itemize item}{\raisebox{0.25ex}{\color{rossopadova}\rule{0.55ex}{0.55ex}}}
+\setbeamertemplate{itemize subitem}{\color{black!45}–}
+\setbeamertemplate{itemize subsubitem}{\color{black!45}–}
+\setbeamerfont*{itemize item}{}
+\setbeamerfont*{itemize subitem}{}
+\setbeamerfont*{itemize subsubitem}{}
+\setbeamerfont*{itemize/enumerate subbody}{}
+\setbeamerfont*{itemize/enumerate subsubbody}{}
+\setlength{\leftmargini}{5mm}
+\setlength{\leftmarginii}{4.5mm}
+\setlength{\leftmarginiii}{4.5mm}
+\def\@listi{\leftmargin\leftmargini \topsep 2pt \partopsep\z@ \parsep\z@ \itemsep 1.5pt}
+\let\@listI\@listi
+\def\@listii{\leftmargin\leftmarginii \topsep 1pt \partopsep\z@ \parsep\z@ \itemsep 1pt}
+\def\@listiii{\leftmargin\leftmarginiii \topsep 1pt \partopsep\z@ \parsep\z@ \itemsep 1pt}
+\makeatother
+
+% \stacco: pausa fra gruppi di voci
+\newcommand{\stacco}{\vspace{2.5mm}}
+% \argomento{testo}: concetto da ricordare, in rosso
+\newcommand{\argomento}[1]{\textcolor{rossopadova}{#1}}
+% \formula{...}: formula centrata, staccata dal testo
+\newcommand{\formula}[1]{\par\vspace{1.5mm}{\centering$\displaystyle #1$\par}\vspace{1.5mm}}
+
+% Prima e ultima slide: logo, titolo grande, filo rosso, autore e dipartimento
+\newcommand{\paginabianca}[1]{%
+  \begin{frame}[plain]
+    \vspace*{2mm}
+    \includegraphics[height=13mm]{logo-unipd-rosso}\par
+    \vspace{17mm}
+    {\fontsize{24}{28}\selectfont\bfseries #1\par}
+    \vspace{3mm}
+    {\color{rossopadova}\rule{20mm}{1.5pt}}\par
+    \vspace{6mm}
+    {\fontsize{12}{14}\selectfont\insertauthor\par}
+    \vspace{1mm}
+    {\color{black!60}\fontsize{9}{11}\selectfont\insertinstitute\par}
+  \end{frame}}
+\newcommand{\copertina}{\paginabianca{\inserttitle}}
+\newcommand{\chiusura}{\paginabianca{Grazie per l’attenzione!}}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+% 1
+\copertina
+
+% ---------------------------------------------------------------------------
+% 2
+\begin{frame}{Rendite}{Che cos’è una rendita}
+  \begin{itemize}
+    \item Una successione di importi, le \argomento{rate} $R$, pagati a
+          intervalli regolari, i \argomento{periodi}
+  \end{itemize}
+  \stacco
+  \begin{itemize}
+    \item Per periodo: annua, semestrale, quadrimestrale, trimestrale,
+          bimestrale, mensile
+    \item Per durata: \textbf{temporanea} ($n$ rate) o \textbf{perpetua}
+    \item Per il momento delle rate: \textbf{posticipata} (alla fine di ogni
+          periodo) o \textbf{anticipata} (all’inizio)
+    \item Per l’inizio: \textbf{immediata} o \textbf{differita} di $d$ periodi
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 3
+\begin{frame}{Rendite}{Il tasso del periodo}
+  \begin{itemize}
+    \item Il tasso deve riferirsi allo stesso periodo delle rate
+    \item Da un tasso annuo nominale convertibile $k$ volte l’anno:
+  \end{itemize}
+  \formula{i_k = \frac{j_k}{k}}
+  \begin{itemize}
+    \item Da un tasso annuo composto $i$ (tassi equivalenti):
+  \end{itemize}
+  \formula{i_k = (1 + i)^{1/k} - 1}
+  \begin{itemize}
+    \item Esempio: 5\% annuo composto, quindi tasso mensile
+          $1{,}05^{1/12} - 1 = 0{,}4074\%$
+    \item Nelle slide seguenti $i$ indica il tasso del periodo
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 4
+\begin{frame}{Rendite}{Linea del tempo}
+  \centering
+  \begin{tikzpicture}[x=9mm, y=0.72mm]
+    % posticipata
+    \node[anchor=west] at (-1, 34) {\textbf{Posticipata}};
+    \draw[black!60] (-0.3, 22) -- (8.3, 22);
+    \foreach \x/\t in {0/0, 1/1, 2/2, 3/3, 7/n-1, 8/n}
+      { \draw[black!60] (\x, 21) -- (\x, 23); \node at (\x, 18) {$\t$}; }
+    \node at (5, 18) {$\cdots$};
+    \foreach \x in {1, 2, 3, 7, 8}
+      \node[text=rossopadova] at (\x, 27) {$R$};
+    \node[text=rossopadova] at (5, 27) {$\cdots$};
+    \node[anchor=north] at (0, 15) {$V$};
+    \node[anchor=north] at (8, 15) {$M$};
+    % anticipata
+    \node[anchor=west] at (-1, 2) {\textbf{Anticipata}};
+    \draw[black!60] (-0.3, -12) -- (8.3, -12);
+    \foreach \x/\t in {0/0, 1/1, 2/2, 3/3, 7/n-1, 8/n}
+      { \draw[black!60] (\x, -13) -- (\x, -11); \node at (\x, -16) {$\t$}; }
+    \node at (5, -16) {$\cdots$};
+    \foreach \x in {0, 1, 2, 3, 7}
+      \node[text=rossopadova] at (\x, -7) {$R$};
+    \node[text=rossopadova] at (5, -7) {$\cdots$};
+    \node[anchor=north] at (0, -20) {$V$};
+    \node[anchor=north] at (8, -20) {$M$};
+  \end{tikzpicture}\par
+  \stacco
+  \raggedright
+  \begin{itemize}
+    \item \argomento{Valore attuale} $V$: valore delle rate all’inizio, nel tempo 0
+    \item \argomento{Montante} $M$: valore delle rate alla fine, nel tempo $n$
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 5
+\begin{frame}{Serie geometrica}{La somma delle potenze}
+  \begin{itemize}
+    \item Per $q \neq 1$:
+  \end{itemize}
+  \formula{S = 1 + q + q^2 + \dots + q^{n-1} = \frac{1 - q^n}{1 - q}}
+  \begin{itemize}
+    \item Dimostrazione: moltiplicando per $q$ si ottiene
+          $q\,S = q + q^2 + \dots + q^n$
+    \item Sottraendo, tutti i termini intermedi si cancellano:
+          $S - q\,S = 1 - q^n$
+    \item Se $|q| < 1$, per $n \to \infty$ si ha $q^n \to 0$ e quindi
+  \end{itemize}
+  \formula{1 + q + q^2 + \dots = \frac{1}{1 - q}}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 6: esercizi 07, 10, 27, 30
+\begin{frame}{Rendita posticipata}{Valore attuale}
+  \begin{itemize}
+    \item Ogni rata si sconta al tempo 0; con $v = (1 + i)^{-1}$:
+  \end{itemize}
+  \formula{V = R\,v + R\,v^2 + \dots + R\,v^n = R\,v\,(1 + v + \dots + v^{n-1})}
+  \begin{itemize}
+    \item Serie geometrica con $q = v$, e $v/(1 - v) = 1/i$:
+  \end{itemize}
+  \formula{V = R\,v\,\frac{1 - v^n}{1 - v} = R\,\frac{1 - (1 + i)^{-n}}{i}}
+  \begin{itemize}
+    \item Esempio, pensione integrativa: 1.000~€ al mese per 20 anni con
+          $j_{12} = 6\%$
+          \begin{itemize}
+            \item $i = 0{,}5\%$, $n = 240$
+            \item $V = 1.000 \cdot (1 - 1{,}005^{-240})/0{,}005 = 139.580{,}77$~€
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 7: esercizi 08, 09, 11, 12, 28, 29, 31, 32
+\begin{frame}{Rendita posticipata}{Rata e durata dal valore attuale}
+  \begin{itemize}
+    \item Rata:
+          \formula{R = V\,\frac{i}{1 - (1 + i)^{-n}}}
+    \item Durata (esiste solo se $V\,i < R$):
+          \formula{n = -\frac{\ln(1 - V\,i/R)}{\ln(1 + i)}}
+    \item Se $n$ non è intero si arrotonda per eccesso: il più piccolo
+          numero di rate che supera il valore attuale
+    \item Esempi con $j_{12} = 6\%$ e $V = 150.000$~€:
+          \begin{itemize}
+            \item in 20 anni la rata è $R = 1.074{,}65$~€
+            \item con 1.000~€ al mese $n = 277{,}95$, quindi 278 mesi
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 8: esercizi 01, 04, 21, 24
+\begin{frame}{Rendita posticipata}{Montante}
+  \begin{itemize}
+    \item Il montante è il valore attuale portato al tempo $n$:
+  \end{itemize}
+  \formula{M = V\,(1 + i)^n = R\,\frac{(1 + i)^n - 1}{i}}
+  \begin{itemize}
+    \item Esempio, PAC: 200~€ al mese per 10 anni con $j_{12} = 6\%$
+          \begin{itemize}
+            \item $i = 0{,}5\%$, $n = 120$
+            \item $M = 200 \cdot (1{,}005^{120} - 1)/0{,}005 = 32.775{,}87$~€
+            \item i versamenti sono $200 \cdot 120 = 24.000$~€
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 9: esercizi 02, 03, 05, 06, 22, 23, 25, 26
+\begin{frame}{Rendita posticipata}{Rata e durata dal montante}
+  \begin{itemize}
+    \item Rata:
+          \formula{R = M\,\frac{i}{(1 + i)^n - 1}}
+    \item Durata:
+          \formula{n = \frac{\ln(1 + M\,i/R)}{\ln(1 + i)}}
+    \item Se $n$ non è intero si arrotonda per eccesso: il più piccolo
+          numero di rate che supera il montante
+    \item Esempi con $j_{12} = 6\%$ e $M = 30.000$~€:
+          \begin{itemize}
+            \item in 10 anni la rata è $R = 183{,}06$~€
+            \item con 200~€ al mese $n = 112{,}2$, quindi 113 mesi
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 10: esercizi 20, 40
+\begin{frame}{Rendita anticipata}{Ogni rata arriva un periodo prima}
+  \begin{itemize}
+    \item Ogni rata vale $(1 + i)$ volte la corrispondente posticipata:
+  \end{itemize}
+  \formula{V_{\text{ant}} = (1 + i)\,V_{\text{post}} \qquad\qquad
+           M_{\text{ant}} = (1 + i)\,M_{\text{post}}}
+  \begin{itemize}
+    \item Esempio: 300~€ al mese per 12 mesi con $j_{12} = 6\%$
+          \begin{itemize}
+            \item posticipata:
+                  $V = 300 \cdot (1 - 1{,}005^{-12})/0{,}005 = 3.485{,}68$~€
+            \item anticipata: $V = 1{,}005 \cdot 3.485{,}68 = 3.503{,}11$~€
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 11: esercizi 13-15, 33-35
+\begin{frame}{Rendita perpetua}{Infinite rate}
+  \begin{itemize}
+    \item Per $n \to \infty$ si ha $(1 + i)^{-n} \to 0$; per una perpetua
+          posticipata:
+  \end{itemize}
+  \formula{V = \frac{R}{i} \qquad\qquad R = V\,i \qquad\qquad i = \frac{R}{V}}
+  \begin{itemize}
+    \item Il montante non esiste: le rate non finiscono mai
+    \item Esempio, borsa di studio: 600~€ a semestre con $j_2 = 4\%$
+          \begin{itemize}
+            \item $i = 2\%$, $V = 600/0{,}02 = 30.000$~€
+            \item viceversa, da 600~€ e 30.000~€: $i = 2\%$ semestrale,
+                  quindi $j_2 = 4\%$
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 12: esercizi 16, 17, 36, 37
+\begin{frame}{Rendite differite}{Rate dopo $d$ periodi di attesa}
+  \begin{itemize}
+    \item Il valore della rendita immediata si sconta di $d$ periodi:
+  \end{itemize}
+  \formula{V = (1 + i)^{-d}\,V_{\text{immediata}}}
+  \begin{itemize}
+    \item Posticipata: la prima rata è nel tempo $d + 1$
+    \item Anticipata: la prima rata è alla \argomento{fine del differimento},
+          nel tempo $d$
+    \item Esempio: perpetua di 300~€ al mese, differita di 24 mesi,
+          $j_{12} = 6\%$
+          \begin{itemize}
+            \item posticipata: $V = 1{,}005^{-24} \cdot 300/0{,}005 = 53.231{,}14$~€
+            \item anticipata:
+                  $V = 1{,}005^{-24} \cdot 1{,}005 \cdot 300/0{,}005 = 53.497{,}30$~€
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 13: esercizi 18, 19, 38, 39
+\begin{frame}{Rendite}{Il tasso di una rendita}
+  \begin{itemize}
+    \item Dati $V$ (oppure $M$), $R$ e $n$, il tasso risolve
+  \end{itemize}
+  \formula{V = R\,\frac{1 - (1 + i)^{-n}}{i}}
+  \begin{itemize}
+    \item Non c’è una formula per $i$: si usa il foglio di calcolo,
+          oppure si procede per tentativi
+    \item Esempio: 1.000~€ l’anno per 12 anni, con valore attuale 10.000~€
+          \begin{itemize}
+            \item al 2\%: $V = 10.575{,}34$~€, troppo alto
+            \item al 3\%: $V = 9.954{,}00$~€, troppo basso
+            \item soluzione: $i = 2{,}92\%$
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 14
+\begin{frame}{Rendite}{Il foglio di calcolo}
+  \begin{itemize}
+    \item Funzioni di Excel (in italiano):
+          \begin{itemize}
+            \item {VA(tasso; periodi; rata)}: valore attuale
+            \item {VAL.FUT(tasso; periodi; rata)}: montante
+            \item {RATA(tasso; periodi; va; [vf])}: rata
+            \item {NUM.RATE(tasso; rata; va; [vf])}: durata
+            \item {TASSO(periodi; rata; va; [vf])}: tasso
+          \end{itemize}
+    \item Ultimo argomento facoltativo, \textit{tipo}: 0 posticipata, 1 anticipata
+    \item Importi pagati e incassati hanno segni opposti
+    \item Esempi:
+          \begin{itemize}
+            \item {=VA(0,5\%; 240; -1000)} restituisce 139.580,77
+            \item {=TASSO(12; -1000; 10000)} restituisce 2,92\%
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 15
+\begin{frame}{Riepilogo}{Le formule}
+  \renewcommand{\arraystretch}{1.7}
+  {\centering
+  \begin{tabular}{lcc}
+    \toprule
+    & Valore attuale & Montante \\
+    \midrule
+    Posticipata & $V = R\,(1 - v^n)/i$ & $M = R\,(v^{-n} - 1)/i$ \\
+    Anticipata & $(1 + i)\,V$ & $(1 + i)\,M$ \\
+    Perpetua & $V = R/i$ & -- \\
+    Differita di $d$ periodi & $v^d\,V$ & -- \\
+    \bottomrule
+  \end{tabular}\par}
+  \stacco
+  \begin{itemize}
+    \item $v = (1 + i)^{-1}$; tasso del periodo: $i_k = j_k/k$ oppure
+          $i_k = (1 + i)^{1/k} - 1$
+    \item Durata: arrotondare per eccesso al numero intero di rate
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 16
+\chiusura
+
+\end{document}
