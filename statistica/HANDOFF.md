@@ -1,4 +1,4 @@
-# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 9 dicembre 2026)
+# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 10 dicembre 2026)
 
 Repository git: `/Users/luca.grosset/Documents/matematica-finanziaria`, ramo `main`.
 Dal 9/12/2026 la radice contiene due sottocartelle (più `.git` e `.gitignore`):
@@ -35,6 +35,14 @@ Lo stato attuale si vede con `git status -sb` e `git log --oneline`. Commit fino
 `.gitignore` contiene `.DS_Store`, `*_backup_*.pptx` e `anteprima_domande.html`.
 
 Il 9/12/2026 i file sono stati spostati in `statistica/` con `git mv`, quindi la storia si conserva (`git log --follow`). Commit del 9/12: `6659b6c` HANDOFF aggiornato, `aaf525d` spostamento in `statistica/`, `c4e7217` scheletro di `economia/`, `7c9a24d` HANDOFF con `economia/`, `085e2a2` struttura di `economia/` per argomenti e primi quiz; poi verifica dei quiz 2021-2022, refusi corretti in 02–05 e script in `economia/strumenti/`, correzioni del quiz 08 e slide di `01` in Beamer (§6).
+
+Commit del 10/12, dal più vecchio, tutti pubblicati su `origin/main` (§6):
+- `ce449f3` una sola categoria Moodle per i quiz 02–05 e 08;
+- `a4c859b` nota uniforme sull'arrotondamento nei quiz 02–07 e 09;
+- `89ec59d` slide delle leggi finanziarie (`02`);
+- `a53e8de` slide sul BTP a cedola fissa in `02`;
+- `c2c1ea3` slide delle rendite (`03`);
+- infine questo HANDOFF.
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -124,6 +132,8 @@ Si lanciano con `python3`. Vanno tenuti qui: lo scratchpad delle sessioni è tem
 - `slide_fondi_pensione.py`, `slide_intro_fondo_pensione.py`, `slide_plus_minusvalenze.py`: costruiscono le slide aggiunte, partendo dal pptx scompattato. Sono già applicati e servono solo come riferimento.
 
 ## 5. Prossimi passi
+
+**Alla ripresa (dopo il 10/12/2026):** il lavoro su `economia/` prosegue argomento per argomento. Le slide di `01`, `02` e `03` sono fatte; le prossime sono quelle di `04-ammortamenti`, sul quiz 03_Ammortamenti, con lo stesso preambolo (vedi «Come si fanno le slide» in §6). Resta aperta anche la revisione del quiz sulle obbligazioni (fine di §6). Chiedere all'autore da dove vuole ripartire.
 
 **In corso (29/11):** l'autore rilegge con calma le 170 domande in `anteprima_domande.html`. Alla ripresa, chiedere le osservazioni emerse dalla lettura e correggere i file XML (fine riga CRLF negli originali, verifica esatta di ogni risposta modificata, vedi §3), poi rigenerare l'anteprima.
 
@@ -230,6 +240,18 @@ Due cose da sapere:
   - 20 risposte che finiscono con 0 (02: 03 12 13 14 24 31 33 34; 03: 15 19 35; 05: 01 03 21 23 34; 08: 21 25 28 30);
   - domande che non dicono come arrotondare: 04 tutte; 05: 05 08 09 12 13 25 29 32 33; 02: 19 39; 08 quasi tutte;
   - convenzioni usate nelle risposte ma non scritte nel testo: 03/17 e 37 rendita differita anticipata con la prima rata alla fine del differimento (con l'altra regola 311 e 364); 05 periodo di recupero con interpolazione lineare tra le date dei flussi; 08/51–55 tassa del 12,5% pagata all'acquisto (aliquota e momento non scritti); 08 rendimenti composti annui e Act/365.
+
+**Come si fanno le slide di un argomento** (metodo seguito per `02` e `03` il 10/12/2026):
+1. leggere tutti gli esercizi del quiz della cartella (`python3 strumenti/stampa_domande.py <file.xml>`) e dividerli per tipo: le slide devono bastare per risolverli tutti;
+2. proporre in chat lo schema e il testo di ogni slide, con esempi numerici ricalcolati che non ripetano i dati degli esercizi; scrivere il `.tex` solo dopo il sì;
+3. partire dal preambolo di `03-rendite/slide/Rendite.tex`, copiare in `slide/img/` il logo e il sigillo, compilare con `latexmk -lualatex`, guardare ogni pagina in PNG (Ghostscript, §6) e correggere ciò che sborda senza cambiare la dimensione del testo;
+4. alla fine `latexmk -c`, spostare nel Cestino `.nav` e `.snm` e togliere i `.gitkeep` delle cartelle riempite.
+
+Preferenze emerse:
+- l'autore vuole esempi tratti da prodotti veri, con il documento scaricato e messo in `appunti/`, ma chiede il permesso prima di ogni download;
+- vuole anche le slide che preparano un passaggio non banale, come quella sulla serie geometrica prima del valore attuale;
+- l'ordine degli argomenti lo decide lui;
+- caratteri uniformi anche nelle funzioni di Excel, senza carattere a spaziatura fissa.
 
 **Da fare: rivedere tutte le domande sulle obbligazioni** (quiz 07_Obbligazioni in `08-obbligazioni/esercizi/`). Lo ha chiesto l'autore il 9/12/2026: così come sono non gli piacciono. Le correzioni del 9/12 hanno reso giuste le risposte, ma non bastano. I punti ancora aperti sul quiz 08 elencati sopra (risposte che finiscono con 0, arrotondamenti non indicati, convenzioni non scritte) rientrano in questa revisione. Alla ripresa chiedere all'autore che cosa non va e come vuole le nuove domande, poi proporle in chat prima di inserirle (§0) e verificarle in modo esatto.
 
