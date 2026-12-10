@@ -11,17 +11,6 @@
     <idnumber></idnumber>
   </question>
 
-<!-- question: 0  -->
-  <question type="category">
-    <category>
-      <text>$course$/top/Esercizi Matematica Finanziaria/02_Rendite/02_Esame</text>
-    </category>
-    <info format="html">
-      <text></text>
-    </info>
-    <idnumber></idnumber>
-  </question>
-
 <!-- question: 18664  -->
   <question type="shortanswer">
     <name>
@@ -500,17 +489,6 @@
         <text></text>
       </feedback>
     </answer>
-  </question>
-
-<!-- question: 0  -->
-  <question type="category">
-    <category>
-      <text>$course$/top/Esercizi Matematica Finanziaria/02_Rendite/02_Esercizi</text>
-    </category>
-    <info format="html">
-      <text></text>
-    </info>
-    <idnumber></idnumber>
   </question>
 
 <!-- question: 18684  -->
@@ -992,5 +970,4 @@
       </feedback>
     </answer>
   </question>
-
 </quiz>

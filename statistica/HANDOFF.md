@@ -178,6 +178,8 @@ Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script 
 
 I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`, fine riga LF).
 
+**Una sola categoria per quiz (10/12/2026).** Su richiesta dell'autore le sottocategorie `NN_Esame` e `NN_Esercizi` dei quiz 02–05 e 08 sono state unite nella categoria principale, che tiene il nome di prima. Le domande sono in ordine di nome (01, 02, …) e il loro testo non è cambiato. Lo ha fatto `strumenti/unisci_categorie.py`, che si ferma per assert se lo si rilancia. Dopo l'unione le verifiche danno tutte risposte corrette: 40, 40, 39, 40 e 55.
+
 **Verifica del 9/12/2026.** Ogni risposta è stata ricalcolata in modo esatto (`Decimal` a 60 cifre, `comune.py`):
 - **02–05** (leggi, rendite, ammortamenti, valutazione investimenti): `verifica_02_leggi.py` … `verifica_05_investimenti.py` ricavano i dati dal testo. **159/159 risposte corrette.** I refusi sono stati corretti con `fix_refusi.py` (36 sostituzioni, solo nei testi; se rilanciato si ferma per assert); `controlla_testi.py` non ne trova altri.
 - **08 obbligazioni** (cloze): in `verifica_08_obbligazioni.py` i dati sono ricopiati a mano; gli spazi nelle risposte sono segnalati a parte. All'inizio 44 domande su 55 senza differenze.

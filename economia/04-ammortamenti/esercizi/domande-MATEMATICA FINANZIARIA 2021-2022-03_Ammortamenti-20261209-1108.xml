@@ -11,17 +11,6 @@
     <idnumber></idnumber>
   </question>
 
-<!-- question: 0  -->
-  <question type="category">
-    <category>
-      <text>$course$/top/Esercizi Matematica Finanziaria/03_Ammortamenti/03_Esame</text>
-    </category>
-    <info format="html">
-      <text></text>
-    </info>
-    <idnumber></idnumber>
-  </question>
-
 <!-- question: 18705  -->
   <question type="shortanswer">
     <name>
@@ -476,17 +465,6 @@
         <text></text>
       </feedback>
     </answer>
-  </question>
-
-<!-- question: 0  -->
-  <question type="category">
-    <category>
-      <text>$course$/top/Esercizi Matematica Finanziaria/03_Ammortamenti/03_Esercizi</text>
-    </category>
-    <info format="html">
-      <text></text>
-    </info>
-    <idnumber></idnumber>
   </question>
 
 <!-- question: 18724  -->
@@ -968,5 +946,4 @@
       </feedback>
     </answer>
   </question>
-
 </quiz>

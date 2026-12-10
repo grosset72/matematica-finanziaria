@@ -11,17 +11,6 @@
     <idnumber></idnumber>
   </question>
 
-<!-- question: 0  -->
-  <question type="category">
-    <category>
-      <text>$course$/top/Esercizi Matematica Finanziaria/04_Valutazione_investimenti/04_Esame</text>
-    </category>
-    <info format="html">
-      <text></text>
-    </info>
-    <idnumber></idnumber>
-  </question>
-
 <!-- question: 18745  -->
   <question type="shortanswer">
     <name>
@@ -800,17 +789,6 @@
     </answer>
   </question>
 
-<!-- question: 0  -->
-  <question type="category">
-    <category>
-      <text>$course$/top/Esercizi Matematica Finanziaria/04_Valutazione_investimenti/04_Esercizi</text>
-    </category>
-    <info format="html">
-      <text></text>
-    </info>
-    <idnumber></idnumber>
-  </question>
-
 <!-- question: 18765  -->
   <question type="shortanswer">
     <name>
@@ -1563,5 +1541,4 @@
       </feedback>
     </answer>
   </question>
-
 </quiz>
