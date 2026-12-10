@@ -1,0 +1,341 @@
+% !TEX program = lualatex
+% Leggi finanziarie: interesse semplice e composto, tassi equivalenti, tasso
+% annuo nominale convertibile e convenzione lineare. Coprono tutti gli esercizi
+% del quiz 01_Leggi_capitalizzazione (cartella ../esercizi/).
+% Esempi: il conto deposito illimity per l'interesse semplice (foglio
+% informativo in ../appunti/) e il BTP Strip Feb29 per l'interesse composto
+% (dati della scheda di Borsa Italiana in ../appunti/).
+% Preambolo e stile («D minimale») sono quelli di
+% 01-introduzione_al_corso/slide/EducazioneFinanziaria.tex.
+% Si compila con LuaLaTeX: `latexmk -lualatex LeggiFinanziarie`.
+\documentclass[11pt,t]{beamer}
+
+\usefonttheme{professionalfonts}
+\usepackage[italian]{babel}
+\usepackage{unicode-math}
+\usepackage{tikz}
+\usepackage{booktabs}
+
+% ---------------------------------------------------------------------------
+% Caratteri
+\setsansfont{SourceSans3}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-RegularIt,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt]
+\setmathfont{Latin Modern Math}[Scale=MatchUppercase]
+\AtBeginDocument{\frenchspacing}
+
+\title{Leggi finanziarie}
+\author{Prof.~Luca Grosset}
+\institute{Dipartimento di Matematica “Tullio Levi-Civita”\\Università degli Studi di Padova}
+\date{}
+
+\graphicspath{{img/}}
+\definecolor{rossopadova}{HTML}{B3071B}
+\urlstyle{same}
+
+% ---------------------------------------------------------------------------
+% Aspetto: sfondo bianco, titoli scuri, accenti rossi
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=9mm, text margin right=9mm}
+\setbeamercolor{normal text}{fg=black!85}
+\setbeamercolor{structure}{fg=rossopadova}
+\setbeamercolor{frametitle}{fg=black!85}
+\setbeamercolor{framesubtitle}{fg=rossopadova}
+
+\makeatletter
+% Titolo a sinistra, sottotitolo rosso sotto, breve filo rosso
+\setbeamertemplate{frametitle}{%
+  \vspace*{4.5mm}%
+  {\usebeamercolor[fg]{frametitle}\fontsize{18}{21}\selectfont\bfseries
+   \insertframetitle\par}%
+  \ifx\insertframesubtitle\@empty\else
+    \vspace{0.6mm}%
+    {\usebeamercolor[fg]{framesubtitle}\fontsize{10.5}{12}\selectfont
+     \insertframesubtitle\par}%
+  \fi
+  \nointerlineskip\vspace{2.4mm}%
+  \hbox{\color{rossopadova}\vrule width 14mm height 1.2pt}%
+  \vspace{-1.3mm}}
+
+% Piè di pagina: sigillo a sinistra; a destra la fonte, se c'è, e il numero
+% \fonte{indirizzo}: collegamento alla fonte della slide, nel piè di pagina
+\newcommand{\fonte}[1]{\gdef\fonteattuale{\url{#1}}}
+\let\fonteattuale\@empty
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace*{9mm}%
+    \raisebox{-0.5mm}{\includegraphics[height=5mm]{sigillo-unipd-rosso}}\hfill
+    {\color{black!55}\fontsize{7}{8}\selectfont\fonteattuale}\hspace{3mm}%
+    \makebox[3.5mm][r]{\color{black!45}\fontsize{8}{9}\selectfont\insertframenumber}%
+    \hspace*{9mm}}%
+  \vspace*{4mm}%
+  \global\let\fonteattuale\@empty}
+
+% Elenchi: quadratino rosso al primo livello, trattino grigio ai successivi,
+% stessa dimensione del testo a ogni livello
+\setbeamertemplate{itemize item}{\raisebox{0.25ex}{\color{rossopadova}\rule{0.55ex}{0.55ex}}}
+\setbeamertemplate{itemize subitem}{\color{black!45}–}
+\setbeamertemplate{itemize subsubitem}{\color{black!45}–}
+\setbeamerfont*{itemize item}{}
+\setbeamerfont*{itemize subitem}{}
+\setbeamerfont*{itemize subsubitem}{}
+\setbeamerfont*{itemize/enumerate subbody}{}
+\setbeamerfont*{itemize/enumerate subsubbody}{}
+\setlength{\leftmargini}{5mm}
+\setlength{\leftmarginii}{4.5mm}
+\setlength{\leftmarginiii}{4.5mm}
+\def\@listi{\leftmargin\leftmargini \topsep 2pt \partopsep\z@ \parsep\z@ \itemsep 1.5pt}
+\let\@listI\@listi
+\def\@listii{\leftmargin\leftmarginii \topsep 1pt \partopsep\z@ \parsep\z@ \itemsep 1pt}
+\def\@listiii{\leftmargin\leftmarginiii \topsep 1pt \partopsep\z@ \parsep\z@ \itemsep 1pt}
+\makeatother
+
+% \stacco: pausa fra gruppi di voci
+\newcommand{\stacco}{\vspace{2.5mm}}
+% \argomento{testo}: concetto da ricordare, in rosso
+\newcommand{\argomento}[1]{\textcolor{rossopadova}{#1}}
+% \formula{...}: formula centrata, staccata dal testo
+\newcommand{\formula}[1]{\par\vspace{1.5mm}{\centering$\displaystyle #1$\par}\vspace{1.5mm}}
+
+% Prima e ultima slide: logo, titolo grande, filo rosso, autore e dipartimento
+\newcommand{\paginabianca}[1]{%
+  \begin{frame}[plain]
+    \vspace*{2mm}
+    \includegraphics[height=13mm]{logo-unipd-rosso}\par
+    \vspace{17mm}
+    {\fontsize{24}{28}\selectfont\bfseries #1\par}
+    \vspace{3mm}
+    {\color{rossopadova}\rule{20mm}{1.5pt}}\par
+    \vspace{6mm}
+    {\fontsize{12}{14}\selectfont\insertauthor\par}
+    \vspace{1mm}
+    {\color{black!60}\fontsize{9}{11}\selectfont\insertinstitute\par}
+  \end{frame}}
+\newcommand{\copertina}{\paginabianca{\inserttitle}}
+\newcommand{\chiusura}{\paginabianca{Grazie per l’attenzione!}}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+% 1
+\copertina
+
+% ---------------------------------------------------------------------------
+% 2: esempio per l'interesse semplice
+\begin{frame}{Conto di deposito}{Il foglio informativo (illimity, 08/10/2026)}
+  \begin{itemize}
+    \item Le somme si vincolano per un periodo prefissato a un tasso stabilito
+    \item Esempio: vincolo di 18 mesi al \textbf{2,50\%} annuo lordo,
+          interessi pagati alla scadenza
+  \end{itemize}
+  \stacco
+  {\itshape «La Banca non applica la capitalizzazione periodica degli interessi»\par}
+  \stacco
+  \begin{itemize}
+    \item Gli interessi si calcolano sui giorni effettivi, con divisore anno civile (365)
+    \item Quindi gli interessi non producono altri interessi:
+          \argomento{regime dell’interesse semplice}
+  \end{itemize}
+  \fonte{https://www.illimitybank.com/}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 3: esercizi 01, 09, 21, 29
+\begin{frame}{Interesse semplice}{Le grandezze}
+  \begin{itemize}
+    \item $C$ capitale, $t$ durata in anni, $i$ tasso annuo,
+          $I$ interessi, $M$ montante
+    \item Gli interessi sono proporzionali al capitale e alla durata:
+  \end{itemize}
+  \formula{I = C\, i\, t \qquad\qquad M = C + I = C\,(1 + i\, t)}
+  \begin{itemize}
+    \item Esempio: 10.000 € per 18 mesi al 2,50\%
+          \begin{itemize}
+            \item $I = 10.000 \cdot 0{,}025 \cdot 1{,}5 = 375$~€
+            \item $M = 10.375$~€
+          \end{itemize}
+    \item Con i giorni: $t = \text{giorni}/365$. Nel foglio informativo:
+          \begin{itemize}
+            \item $14.000 \cdot 0{,}005 \cdot 182/365 = 34{,}90$~€
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 4: esercizi 02-04, 10-12, 22-24, 30-32
+\begin{frame}{Interesse semplice}{Le formule inverse}
+  \begin{itemize}
+    \item Capitale:
+          \formula{C = \frac{M}{1 + i\, t} \qquad\text{oppure}\qquad C = \frac{I}{i\, t}}
+    \item Tasso:
+          \formula{i = \frac{M/C - 1}{t} \qquad\text{oppure}\qquad i = \frac{I}{C\, t}}
+    \item Durata:
+          \formula{t = \frac{M/C - 1}{i} \qquad\text{oppure}\qquad t = \frac{I}{C\, i}}
+    \item Esempio: 10.000 € diventano 10.375 € in 18 mesi, quindi
+          $i = (1{,}0375 - 1)/1{,}5 = 2{,}50\%$
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 5: esercizi 13, 14, 33, 34
+\begin{frame}{Interesse semplice}{Tassi equivalenti}
+  \begin{itemize}
+    \item L’anno è diviso in $k$ periodi; $i_k$ è il tasso del singolo periodo
+          \begin{itemize}
+            \item $k = 2$ semestre, $k = 3$ quadrimestre, $k = 4$ trimestre,
+                  $k = 6$ bimestre, $k = 12$ mese
+          \end{itemize}
+    \item $i$ e $i_k$ sono \argomento{equivalenti} se producono lo stesso montante
+  \end{itemize}
+  \formula{C\,(1 + i) = C\,(1 + k\, i_k) \quad\Longrightarrow\quad i = k\, i_k}
+  \begin{itemize}
+    \item Esempio: 2,60\% annuo, quindi $i_2 = 2{,}60\%/2 = 1{,}30\%$ semestrale
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 6: esempio per l'interesse composto
+\begin{frame}{BTP Strip}{Titoli di Stato senza cedola}
+  \begin{itemize}
+    \item \textit{Coupon stripping}: le cedole e il capitale (il \textit{mantello})
+          di un BTP diventano titoli separati
+    \item Ogni parte è uno \argomento{zero coupon}: si compra sotto 100 e
+          alla scadenza si incassano 100
+  \end{itemize}
+  \stacco
+  {\centering
+  \begin{tabular}{ll}
+    \toprule
+    Titolo & Btpstripital Zc Feb29 Eur \\
+    ISIN & IT0005367906 \\
+    Prezzo ufficiale (09/12/2026) & 92,96 \\
+    Scadenza & 01/02/2029 \\
+    Rendimento effettivo a scadenza lordo & 3,46 \\
+    Rendimento effettivo a scadenza netto & 3,04 \\
+    \bottomrule
+  \end{tabular}\par}
+  \fonte{https://www.borsaitaliana.it/borsa/obbligazioni/mot/btp/lista.html}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 7: esercizi 05, 25
+\begin{frame}{Interesse composto}{Gli interessi producono interessi}
+  \begin{itemize}
+    \item Alla fine di ogni anno gli interessi si aggiungono al capitale
+  \end{itemize}
+  \formula{M = C\,(1 + i)^t}
+  \begin{itemize}
+    \item La formula vale anche per $t$ non intero
+    \item Confronto: 10.000 € al 3\% per 3 anni
+          \begin{itemize}
+            \item semplice: $10.000 \cdot (1 + 0{,}03 \cdot 3) = 10.900$~€
+            \item composto: $10.000 \cdot 1{,}03^3 = 10.927{,}27$~€
+          \end{itemize}
+    \item Per $t > 1$ il composto dà di più, per $t < 1$ il semplice
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 8: esercizi 06-08, 26-28
+\begin{frame}{Interesse composto}{Le formule inverse}
+  \begin{itemize}
+    \item Capitale:
+          \formula{C = M\,(1 + i)^{-t}}
+    \item Tasso:
+          \formula{i = \left(\frac{M}{C}\right)^{1/t} - 1}
+    \item Durata:
+          \formula{t = \frac{\ln(M/C)}{\ln(1 + i)}}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 9
+\begin{frame}{Interesse composto}{Il rendimento del BTP Strip}
+  \begin{itemize}
+    \item Si paga 92,96 l’11/12/2026 (regolamento a due giorni)
+          e si incassa 100 l’01/02/2029
+    \item Durata: 783 giorni, $t = 783/365 = 2{,}1452$ anni
+  \end{itemize}
+  \formula{i = \left(\frac{100}{92{,}96}\right)^{1/2{,}1452} - 1 = 3{,}46\%}
+  \begin{itemize}
+    \item È il rendimento lordo della scheda di Borsa Italiana
+    \item Con l’interesse semplice verrebbe 3,53\%:
+          i titoli di Stato usano il \argomento{regime composto}
+    \item Con un rendimento del 3\% il prezzo sarebbe
+          $100 \cdot 1{,}03^{-2{,}1452} = 93{,}86$
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 10: esercizi 15, 16, 35, 36
+\begin{frame}{Interesse composto}{Tassi equivalenti}
+  \begin{itemize}
+    \item $i$ e $i_k$ sono \argomento{equivalenti} se producono lo stesso montante
+  \end{itemize}
+  \formula{(1 + i_k)^k = 1 + i}
+  \formula{i_k = (1 + i)^{1/k} - 1 \qquad\qquad i = (1 + i_k)^k - 1}
+  \begin{itemize}
+    \item Esempio: 3,46\% annuo, quindi
+          $i_2 = 1{,}0346^{1/2} - 1 = 1{,}72\%$ semestrale
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 11: esercizi 17-19, 37-39
+\begin{frame}{Interesse composto}{Tasso annuo nominale convertibile}
+  \begin{itemize}
+    \item $j_k$ è il tasso annuo nominale convertibile $k$ volte l’anno;
+          il tasso del periodo è
+  \end{itemize}
+  \formula{i_k = \frac{j_k}{k} \qquad\qquad M = C \left(1 + \frac{j_k}{k}\right)^{k\,t}}
+  \begin{itemize}
+    \item Il tasso annuo effettivo è
+  \end{itemize}
+  \formula{i = \left(1 + \frac{j_k}{k}\right)^k - 1}
+  \begin{itemize}
+    \item È il «tasso rapportato su base annua» del foglio informativo:
+          con capitalizzazione semestrale, $j_2 = 2{,}60\%$ darebbe
+          $1{,}013^2 - 1 = 2{,}617\%$
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 12: esercizi 20, 40
+\begin{frame}{Interesse composto}{Convenzione lineare}
+  \begin{itemize}
+    \item La durata è di $n$ periodi interi più una frazione $f$ di periodo
+    \item Composto sui periodi interi, semplice sulla frazione:
+  \end{itemize}
+  \formula{M = C\,(1 + i_k)^n\,(1 + i_k\, f)}
+  \begin{itemize}
+    \item Esempio: 10.000 € per 14 mesi a $j_4 = 4\%$
+          \begin{itemize}
+            \item $i_4 = 1\%$; 14 mesi sono 4 trimestri e 2/3 di trimestre
+            \item $M = 10.000 \cdot 1{,}01^4 \cdot (1 + 0{,}01 \cdot 2/3) = 10.475{,}41$~€
+            \item con la convenzione esponenziale:
+                  $10.000 \cdot 1{,}01^{14/3} = 10.475{,}30$~€
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 13
+\begin{frame}{Riepilogo}{Le formule}
+  \renewcommand{\arraystretch}{1.7}
+  {\centering
+  \begin{tabular}{lcc}
+    \toprule
+    & Interesse semplice & Interesse composto \\
+    \midrule
+    Montante & $M = C\,(1 + i\,t)$ & $M = C\,(1 + i)^t$ \\
+    Capitale & $C = M/(1 + i\,t)$ & $C = M\,(1 + i)^{-t}$ \\
+    Tasso & $i = (M/C - 1)/t$ & $i = (M/C)^{1/t} - 1$ \\
+    Durata & $t = (M/C - 1)/i$ & $t = \ln(M/C)/\ln(1 + i)$ \\
+    Tassi equivalenti & $i = k\, i_k$ & $1 + i = (1 + i_k)^k$ \\
+    \bottomrule
+  \end{tabular}\par}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 14
+\chiusura
+
+\end{document}
