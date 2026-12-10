@@ -17,7 +17,7 @@
       <text>01</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -41,7 +41,7 @@
       <text>02</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 3% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 3%.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -65,7 +65,7 @@
       <text>03</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero &nbsp;(esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -89,7 +89,7 @@
       <text>04</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto del 2% &nbsp; (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto del 2%.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -113,7 +113,7 @@
       <text>05</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua a rata costante, immediata, posticipata, perpetua. Si calcoli l'importo della rata sapendo che il periodo di recupero dell'investimento è 5 anni.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua a rata costante, immediata, posticipata, perpetua. Si calcoli l'importo della rata sapendo che il periodo di recupero dell'investimento è 5 anni.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -137,7 +137,7 @@
       <text>06</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -162,7 +162,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><p>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -186,7 +186,7 @@
       <text>07</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -211,7 +211,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+30.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+30.000 Euro</td></tr></tbody></table><p>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -235,7 +235,7 @@
       <text>08</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 10.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il tasso interno di rendimento.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 10.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il tasso interno di rendimento.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -259,7 +259,7 @@
       <text>09</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 160.000 Euro; in seguito si ottiene una rendita annua di 5.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il tasso interno di rendimento.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 160.000 Euro; in seguito si ottiene una rendita annua di 5.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il tasso interno di rendimento.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -283,7 +283,7 @@
       <text>10</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 2%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -308,7 +308,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -332,7 +332,7 @@
       <text>11</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto dell'1,25% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto dell'1,25%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -357,7 +357,7 @@
 </tr>
 <tr>
 <td>10</td>
-<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -381,7 +381,7 @@
       <text>12</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 10.000 Euro, immediata, posticipata, della durata di 15 anni. Calcolare il valore attuale netto di tale investimento ipotizzando che il tasso di interesse annuo composto sia del 5,50%.&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 10.000 Euro, immediata, posticipata, della durata di 15 anni. Calcolare il valore attuale netto di tale investimento ipotizzando che il tasso di interesse annuo composto sia del 5,50%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -405,7 +405,7 @@
       <text>13</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 155.000 Euro; in seguito si ottiene una rendita annua di 2.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il valore attuale netto ipotizzando un tasso annuo composto dell'1,20%.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 155.000 Euro; in seguito si ottiene una rendita annua di 2.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il valore attuale netto ipotizzando un tasso annuo composto dell'1,20%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -429,7 +429,7 @@
       <text>14</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 2%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -454,7 +454,7 @@
 </tr>
 <tr>
 <td>10</td>
-<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -478,7 +478,7 @@
       <text>15</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 3,5% &nbsp;(approssimare il risultato utilizzando solo due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 3,5%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -527,7 +527,7 @@
       <text>16</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori di due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori di due anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -550,7 +550,7 @@
 <td>6</td>
 <td>&nbsp;</td><td>+25.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -574,7 +574,7 @@
       <text>17</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -606,7 +606,7 @@
 <td>&nbsp;10</td>
 <td>&nbsp;</td><td>+45.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -630,7 +630,7 @@
       <text>18</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -665,7 +665,7 @@
 <td>&nbsp;14</td>
 <td>&nbsp;</td><td>&nbsp;+45.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -689,7 +689,7 @@
       <text>19</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori di due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori di due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -718,7 +718,7 @@
 <td>&nbsp;8</td>
 <td>&nbsp;</td><td>&nbsp;+70.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -742,7 +742,7 @@
       <text>20</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano pari all'1% per scadenze uguali al primo anno e crescano poi dello 0,25% ogni anno successivo al primo &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano pari all'1% per scadenze uguali al primo anno e crescano poi dello 0,25% ogni anno successivo al primo.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -771,7 +771,7 @@
 <td>&nbsp;8</td>
 <td>&nbsp;</td><td>&nbsp;+10.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -795,7 +795,7 @@
       <text>21</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 25.000 Euro. Calcolare il periodo di recupero (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 25.000 Euro. Calcolare il periodo di recupero.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -819,7 +819,7 @@
       <text>22</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 4% (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 50.000 Euro; al termine del primo anno (successivo al versamento iniziale) si ricevono 25.000 Euro, al termine del terzo anno 20.000 Euro e al termine del settimo anno 20.000 Euro. Calcolare il periodo di recupero attualizzato pesando le entrate ad un tasso annuo composto del 4%.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -843,7 +843,7 @@
       <text>23</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 8.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero &nbsp;(esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 8.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -867,7 +867,7 @@
       <text>24</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto dell'1,50% &nbsp; (esprimere il risultato in anni approssimando alla seconda cifra decimale).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento immediato di 80.000 Euro e permette di ottenere una rendita di 10.000 Euro annuale, immediata, posticipata, perpetua. Calcolare il periodo di recupero pesando le entrate ad un tasso annuo composto dell'1,50%.<br>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -891,7 +891,7 @@
       <text>25</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua a rata costante, immediata, posticipata, perpetua. Si calcoli l'importo della rata sapendo che il periodo di recupero dell'investimento è 30 anni.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua a rata costante, immediata, posticipata, perpetua. Si calcoli l'importo della rata sapendo che il periodo di recupero dell'investimento è 30 anni.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -915,7 +915,7 @@
       <text>26</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento del seguente investimento.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -940,7 +940,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+5.000 Euro</td></tr></tbody></table><p>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -964,7 +964,7 @@
       <text>27</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento di un investimento che richiede un pagamento iniziale di 100.000 Euro e permette di ottenere una rendita annuale immediata, posticipata di 10.000 Euro della durata di 15 anni &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p><p></p>]]></text>
+      <text><![CDATA[<p>Si calcoli il tasso interno di rendimento di un investimento che richiede un pagamento iniziale di 100.000 Euro e permette di ottenere una rendita annuale immediata, posticipata di 10.000 Euro della durata di 15 anni.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -988,7 +988,7 @@
       <text>28</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 110.000 Euro; in seguito si ottiene una rendita annua di 12.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il tasso interno di rendimento (approssimare il risultato a due cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 110.000 Euro; in seguito si ottiene una rendita annua di 12.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il tasso interno di rendimento.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1012,7 +1012,7 @@
       <text>29</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua di 6.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il tasso interno di rendimento.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 150.000 Euro; in seguito si ottiene una rendita annua di 6.000 Euro, differita di un anno, posticipata, perpetua. Calcolare il tasso interno di rendimento.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1036,7 +1036,7 @@
       <text>30</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 4% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 4%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1061,7 +1061,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+20.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+20.000 Euro</td></tr></tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1085,7 +1085,7 @@
       <text>31</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento attualizzando al tasso di interesse annuo composto del 2%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1110,7 +1110,7 @@
 </tr>
 <tr>
 <td>10</td>
-<td>&nbsp;</td><td>+30.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+30.000 Euro</td></tr></tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1134,7 +1134,7 @@
       <text>32</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 12.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il valore attuale netto di tale investimento ipotizzando che il tasso di interesse annuo composto sia del 6%.&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 100.000 Euro; in seguito si ottiene una rendita annua di 12.000 Euro, immediata, posticipata, della durata di 12 anni. Calcolare il valore attuale netto di tale investimento ipotizzando che il tasso di interesse annuo composto sia del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1158,7 +1158,7 @@
       <text>33</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 135.000 Euro; in seguito si ottiene una rendita annua di 1.500 Euro, differita di un anno, posticipata, perpetua. Calcolare il valore attuale netto ipotizzando un tasso annuo composto dell'1%.</p>]]></text>
+      <text><![CDATA[<p>Un investimento richiede un versamento iniziale immediato di 135.000 Euro; in seguito si ottiene una rendita annua di 1.500 Euro, differita di un anno, posticipata, perpetua. Calcolare il valore attuale netto ipotizzando un tasso annuo composto dell'1%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1182,7 +1182,7 @@
       <text>34</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 2% &nbsp;(approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 2%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1207,7 +1207,7 @@
 </tr>
 <tr>
 <td>10</td>
-<td>&nbsp;</td><td>+15.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+15.000 Euro</td></tr></tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1231,7 +1231,7 @@
       <text>35</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 4% &nbsp;(approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento attualizzando al tasso di interesse annuo composto del 4%.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1256,7 +1256,7 @@
 </tr>
 <tr>
 <td>7</td>
-<td>&nbsp;</td><td>+25.000 Euro</td></tr></tbody></table><br><p></p>]]></text>
+<td>&nbsp;</td><td>+25.000 Euro</td></tr></tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1280,7 +1280,7 @@
       <text>36</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori di due anni &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 2% annuo per le scadenze fino a due anni compresi, del 2,75% annuo per scadenze strettamente maggiori di due anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1303,7 +1303,7 @@
 <td>6</td>
 <td>&nbsp;</td><td>+33.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1327,7 +1327,7 @@
       <text>37</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (approssimare il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli l'indice di profitto (profittabilità) del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1359,7 +1359,7 @@
 <td>&nbsp;10</td>
 <td>&nbsp;</td><td>+55.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1383,7 +1383,7 @@
       <text>38</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni (esprimere il risultato in anni approssimando il risultato utilizzando due cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il tempo di recupero attualizzato del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot alla sottoscrizione dell'investimento siano del 2% annuo per le scadenze fino a due anni compresi; del 2,75% annuo per scadenze strettamente maggiori di due anni e minori o uguali a cinque anni; del 3,50% annuo per scadenze strettamente maggiori di cinque anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1418,7 +1418,7 @@
 <td>&nbsp;14</td>
 <td>&nbsp;</td><td>&nbsp;+45.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Due decimali, arrotondati come in Excel: 4,8333 → 4,83)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1442,7 +1442,7 @@
       <text>39</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3,50% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori di due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano del 3,50% annuo per le scadenze fino a due anni compresi; del 3,75% annuo per scadenze strettamente maggiori di due anni &nbsp;e minori o uguali ai sei anni; del 7% annuo per scadenze strettamente maggiori di sei anni.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1471,7 +1471,7 @@
 <td>&nbsp;11</td>
 <td>&nbsp;</td><td>&nbsp;+35.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -1495,7 +1495,7 @@
       <text>40</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano pari all'1% per scadenze uguali al primo anno e crescano poi dello 0,30% ogni anno successivo al primo &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p><p></p><br><table>
+      <text><![CDATA[<p>Si calcoli il valore attuale netto del seguente investimento ipotizzando che &nbsp;i tassi di interesse spot siano pari all'1% per scadenze uguali al primo anno e crescano poi dello 0,30% ogni anno successivo al primo.</p><p></p><br><table>
 <caption></caption>
 <thead>
 <tr><th scope="col">tempo (anni)<br></th>
@@ -1524,7 +1524,7 @@
 <td>&nbsp;8</td>
 <td>&nbsp;</td><td>&nbsp;+10.000 Euro</td>
 </tr>
-</tbody></table><br><p></p>]]></text>
+</tbody></table><p>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>

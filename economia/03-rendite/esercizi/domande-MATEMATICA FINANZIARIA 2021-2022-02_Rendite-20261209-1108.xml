@@ -17,7 +17,7 @@
       <text>01</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita semestrale a rata costante di 500 Euro della durata di 6 semestri, immediata, posticipata, al tasso annuo nominale convertibile semestralmente del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita semestrale a rata costante di 500 Euro della durata di 6 semestri, immediata, posticipata, al tasso annuo nominale convertibile semestralmente del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -41,7 +41,7 @@
       <text>02</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 5 anni un montante di 5.000 Euro utilizzando una rendita trimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'8% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 5 anni un montante di 5.000 Euro utilizzando una rendita trimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'8%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -89,7 +89,7 @@
       <text>04</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita mensile a rata costante di 700 Euro, immediata, posticipata, della durata di 30 mesi sapendo che il fondo di accumulo paga un tasso di interesse annuo composto del 5% (approssimare il risultato all'Euro senza utilizzare cifre decimali).&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita mensile a rata costante di 700 Euro, immediata, posticipata, della durata di 30 mesi sapendo che il fondo di accumulo paga un tasso di interesse annuo composto del 5%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -113,7 +113,7 @@
       <text>05</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 7 anni un montante di 10.000 Euro utilizzando una rendita bimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo composto del 5% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 7 anni un montante di 10.000 Euro utilizzando una rendita bimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo composto del 5%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -161,7 +161,7 @@
       <text>07</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 150 Euro della durata di 6 anni, immediata, posticipata, al tasso annuo nominale convertibile mensilmente del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 150 Euro della durata di 6 anni, immediata, posticipata, al tasso annuo nominale convertibile mensilmente del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -185,7 +185,7 @@
       <text>08</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente del 4% sapendo che il valore di tale rendita alla stipula è di 3.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente del 4% sapendo che il valore di tale rendita alla stipula è di 3.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -233,7 +233,7 @@
       <text>10</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 125 Euro della durata di 6 anni, immediata, posticipata, al tasso annuo composto del 9% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 125 Euro della durata di 6 anni, immediata, posticipata, al tasso annuo composto del 9%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -257,7 +257,7 @@
       <text>11</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita quadrimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo composto del 9% sapendo che il valore di tale rendita alla stipula è di 7.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita quadrimestrale, immediata, posticipata, della durata di 4 anni che investe in un fondo dove viene assicurato un interesse annuo composto del 9% sapendo che il valore di tale rendita alla stipula è di 7.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -305,7 +305,7 @@
       <text>13</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita di 500 Euro bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 7% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita di 500 Euro bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 7%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -329,7 +329,7 @@
       <text>14</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 2% che ha un valore attuale alla stipula di 200.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 2% che ha un valore attuale alla stipula di 200.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -353,7 +353,7 @@
       <text>15</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il tasso di interesse annuo nominale convertibile semestralmente associato ad una rendita di 500 Euro a semestre, perpetua, immediata, posticipata, che ha un valore attuale alla stipula di 20.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo nominale convertibile semestralmente associato ad una rendita di 500 Euro a semestre, perpetua, immediata, posticipata, che ha un valore attuale alla stipula di 20.000 Euro.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -377,7 +377,7 @@
       <text>16</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 250 Euro, perpetua, differita di un anno, posticipata, al tasso di interesse annuo nominale convertibile mensilmente del 6% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 250 Euro, perpetua, differita di un anno, posticipata, al tasso di interesse annuo nominale convertibile mensilmente del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -401,7 +401,7 @@
       <text>17</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata di una rendita bimestrale a rata costante, perpetua, differita di 14 mesi, anticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 3% sapendo che il suo valore attuale alla stipula è di 60.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata di una rendita bimestrale a rata costante, perpetua, differita di 14 mesi, anticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 3% sapendo che il suo valore attuale alla stipula è di 60.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -425,7 +425,7 @@
       <text>18</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.000 Euro all'anno, immediata, posticipata, della durata di 15 anni che ha un valore attuale alla stipula di 10.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.000 Euro all'anno, immediata, posticipata, della durata di 15 anni che ha un valore attuale alla stipula di 10.000 Euro.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -449,7 +449,7 @@
       <text>19</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.000 Euro all'anno, immediata, posticipata, della durata di 16 anni che ha un montante alla scadenza di 20.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.000 Euro all'anno, immediata, posticipata, della durata di 16 anni che ha un montante alla scadenza di 20.000 Euro.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -473,7 +473,7 @@
       <text>20</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 250 Euro, immediata, anticipata, della durata di 15 mesi, stipulata &nbsp;al tasso di interesse annuo nominale convertibile mensilmente del 6% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 250 Euro, immediata, anticipata, della durata di 15 mesi, stipulata &nbsp;al tasso di interesse annuo nominale convertibile mensilmente del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -497,7 +497,7 @@
       <text>21</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita semestrale a rata costante di 750 Euro della durata di 12 semestri, immediata, posticipata, al tasso annuo nominale convertibile semestralmente del 5% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita semestrale a rata costante di 750 Euro della durata di 12 semestri, immediata, posticipata, al tasso annuo nominale convertibile semestralmente del 5%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -521,7 +521,7 @@
       <text>22</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 10 anni un montante di 6.000 Euro utilizzando una rendita trimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'8% (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 10 anni un montante di 6.000 Euro utilizzando una rendita trimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente dell'8%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -569,7 +569,7 @@
       <text>24</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita mensile a rata costante di 150 Euro, immediata, posticipata, della durata di 30 mesi sapendo che il fondo di accumulo paga un tasso di interesse annuo composto del 7% (approssimare il risultato all'Euro senza utilizzare cifre decimali).&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il montante alla scadenza di una rendita mensile a rata costante di 150 Euro, immediata, posticipata, della durata di 30 mesi sapendo che il fondo di accumulo paga un tasso di interesse annuo composto del 7%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -593,7 +593,7 @@
       <text>25</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 12 anni un montante di 25.000 Euro utilizzando una rendita bimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo composto del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata necessaria per costituire in 12 anni un montante di 25.000 Euro utilizzando una rendita bimestrale a rata costante, immediata, posticipata, che investe in un fondo dove viene assicurato un interesse annuo composto del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -641,7 +641,7 @@
       <text>27</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 250 Euro della durata di 5 anni, immediata, posticipata, al tasso annuo nominale convertibile mensilmente del 6% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 250 Euro della durata di 5 anni, immediata, posticipata, al tasso annuo nominale convertibile mensilmente del 6%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -665,7 +665,7 @@
       <text>28</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 10 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente del 4% sapendo che il valore di tale rendita alla stipula è di 35.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita trimestrale, immediata, posticipata, della durata di 10 anni che investe in un fondo dove viene assicurato un interesse annuo nominale convertibile trimestralmente del 4% sapendo che il valore di tale rendita alla stipula è di 35.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -713,7 +713,7 @@
       <text>30</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 325 Euro della durata di 5 anni, immediata, posticipata, al tasso annuo composto del 10% &nbsp;(approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile a rata costante di 325 Euro della durata di 5 anni, immediata, posticipata, al tasso annuo composto del 10%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -737,7 +737,7 @@
       <text>31</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita quadrimestrale, immediata, posticipata, della durata di 6 anni che investe in un fondo dove viene assicurato un interesse annuo composto del 6% sapendo che il valore di tale rendita alla stipula è di 27.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali).</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita quadrimestrale, immediata, posticipata, della durata di 6 anni che investe in un fondo dove viene assicurato un interesse annuo composto del 6% sapendo che il valore di tale rendita alla stipula è di 27.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -785,7 +785,7 @@
       <text>33</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita di 660 Euro bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 9% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita di 660 Euro bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 9%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -809,7 +809,7 @@
       <text>34</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata costante di una rendita bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 5% che ha un valore attuale alla stipula di 95.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata costante di una rendita bimestrale, perpetua, immediata, posticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 5% che ha un valore attuale alla stipula di 95.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -833,7 +833,7 @@
       <text>35</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il tasso di interesse annuo nominale convertibile semestralmente associato ad una rendita di 450 Euro a semestre, perpetua, immediata, posticipata, che ha un valore attuale alla stipula di 12.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo nominale convertibile semestralmente associato ad una rendita di 450 Euro a semestre, perpetua, immediata, posticipata, che ha un valore attuale alla stipula di 12.000 Euro.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -857,7 +857,7 @@
       <text>36</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 750 Euro, perpetua, differita di un anno, posticipata, al tasso di interesse annuo nominale convertibile mensilmente del 12% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 750 Euro, perpetua, differita di un anno, posticipata, al tasso di interesse annuo nominale convertibile mensilmente del 12%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -881,7 +881,7 @@
       <text>37</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare la rata di una rendita bimestrale a rata costante, perpetua, differita di 8 mesi, anticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 6% sapendo che il suo valore attuale alla stipula è di 35.000 Euro (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare la rata di una rendita bimestrale a rata costante, perpetua, differita di 8 mesi, anticipata, al tasso di interesse annuo nominale convertibile bimestralmente del 6% sapendo che il suo valore attuale alla stipula è di 35.000 Euro.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -905,7 +905,7 @@
       <text>38</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.500 Euro all'anno, immediata, posticipata, della durata di 22 anni che ha un valore attuale alla stipula di 25.000 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.500 Euro all'anno, immediata, posticipata, della durata di 22 anni che ha un valore attuale alla stipula di 25.000 Euro.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -929,7 +929,7 @@
       <text>39</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.250 Euro all'anno, immediata, posticipata, della durata di 18 anni che ha un montante alla scadenza di 37.500 Euro &nbsp;(esprimere la soluzione in termini percentuali approssimando a due cifre dopo la virgola).</p>]]></text>
+      <text><![CDATA[<p>Calcolare il tasso di interesse annuo composto associato ad una rendita di 1.250 Euro all'anno, immediata, posticipata, della durata di 18 anni che ha un montante alla scadenza di 37.500 Euro.<br>(Percentuali con due decimali, arrotondate come in Excel, senza %: 3,27% → 3,27)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>
@@ -953,7 +953,7 @@
       <text>40</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 335 Euro, immediata, anticipata, della durata di 18 mesi, stipulata &nbsp;al tasso di interesse annuo nominale convertibile mensilmente del 9% (approssimare il risultato all'Euro senza utilizzare cifre decimali). &nbsp;&nbsp;</p>]]></text>
+      <text><![CDATA[<p>Calcolare il valore attuale alla stipula di una rendita mensile di 335 Euro, immediata, anticipata, della durata di 18 mesi, stipulata &nbsp;al tasso di interesse annuo nominale convertibile mensilmente del 9%.<br>(Importi arrotondati all'euro come in Excel: 1234,32 € → 1234)</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
       <text></text>

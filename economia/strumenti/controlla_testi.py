@@ -14,7 +14,7 @@ refusi = [r"\banno (nominale|composto)",
 for f in sys.argv[1:]:
     d = leggi(f)
     print('==', f.split('/')[0])
-    senza = [n for n, (t, a, q) in d.items() if not re.search(r'approssim|cifre|intero', t)]
+    senza = [n for n, (t, a, q) in d.items() if not re.search(r'approssim|cifre|intero|come in Excel', t)]
     print('  senza indicazione di arrotondamento:', ' '.join(senza) or '-')
     for r in refusi:
         hit = [n for n, (t, a, q) in d.items() if re.search(r, t)]
