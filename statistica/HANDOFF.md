@@ -1,4 +1,4 @@
-# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato il 10 dicembre 2026)
+# Handoff — matematica-finanziaria (scritto il 26 novembre 2026, aggiornato l'11 dicembre 2026)
 
 Repository git: `/Users/luca.grosset/Documents/matematica-finanziaria`, ramo `main`.
 Dal 9/12/2026 la radice contiene due sottocartelle (più `.git` e `.gitignore`):
@@ -42,7 +42,13 @@ Commit del 10/12, dal più vecchio, tutti pubblicati su `origin/main` (§6):
 - `89ec59d` slide delle leggi finanziarie (`02`);
 - `a53e8de` slide sul BTP a cedola fissa in `02`;
 - `c2c1ea3` slide delle rendite (`03`);
+- infine `62f96c6`, l'HANDOFF.
+
+Commit dell'11/12, **non ancora pubblicati** (push solo su richiesta):
+- `0cda5a4` guida a XLRisk, fogli Excel e script in `11-simulazione_montecarlo/` (§6); nello stesso commit la cartella `11-struttura_a_termine` è diventata `11-simulazione_montecarlo` (rinominata dall'autore);
 - infine questo HANDOFF.
+
+Nella radice del repository c'è `XLRisk.xlam`, scaricato dall'autore l'11/12: non è su git e non va aggiunto senza chiedere.
 
 ## 2. Presentazione `EducazioneFinanziaria.pptx` (31 slide, 4:3)
 
@@ -133,7 +139,7 @@ Si lanciano con `python3`. Vanno tenuti qui: lo scratchpad delle sessioni è tem
 
 ## 5. Prossimi passi
 
-**Alla ripresa (dopo il 10/12/2026):** il lavoro su `economia/` prosegue argomento per argomento. Le slide di `01`, `02` e `03` sono fatte; le prossime sono quelle di `04-ammortamenti`, sul quiz 03_Ammortamenti, con lo stesso preambolo (vedi «Come si fanno le slide» in §6). Resta aperta anche la revisione del quiz sulle obbligazioni (fine di §6). Chiedere all'autore da dove vuole ripartire.
+**Alla ripresa (dopo il 10/12/2026):** il lavoro su `economia/` prosegue argomento per argomento. Le slide di `01`, `02` e `03` sono fatte, e in `11-simulazione_montecarlo` c'è la guida a XLRisk (11/12, §6); le prossime slide sono quelle di `04-ammortamenti`, sul quiz 03_Ammortamenti, con lo stesso preambolo (vedi «Come si fanno le slide» in §6). Resta aperta anche la revisione del quiz sulle obbligazioni (fine di §6). Chiedere all'autore da dove vuole ripartire.
 
 **In corso (29/11):** l'autore rilegge con calma le 170 domande in `anteprima_domande.html`. Alla ripresa, chiedere le osservazioni emerse dalla lettura e correggere i file XML (fine riga CRLF negli originali, verifica esatta di ogni risposta modificata, vedi §3), poi rigenerare l'anteprima.
 
@@ -160,7 +166,7 @@ Le cartelle sono per **argomento**, non per lezione: un argomento può occupare 
 | `08-obbligazioni` | `esercizi/`: quiz 07_Obbligazioni, 55 domande cloze, **da rivedere tutte** (vedi sotto) |
 | `09-markowitz` | `esercizi/`: Markowitz nuove 06-60 (copia di `statistica/domande/`) |
 | `10-fondo_pensione` | vuota |
-| `11-struttura_a_termine` | vuota |
+| `11-simulazione_montecarlo` | `appunti/`: `GuidaXLRisk.tex` e PDF (guida a XLRisk, 10 pagine, vedi sotto); `excel/`: `Portafoglio.xlsx` e `Prelievi.xlsx`. Fino all'11/12 la cartella si chiamava `11-struttura_a_termine` |
 
 Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script di verifica e correzione (si lanciano da `economia/`, con `python3 strumenti/<script> <file.xml>`) e `logo_unipd.py`, che ricolora il logo dell'Università per le slide.
 
@@ -198,6 +204,19 @@ Accanto alle cartelle degli argomenti c'è `economia/strumenti/` con gli script 
 - **Esempi:** la definizione di rendita non ha esempi di prodotti, perché i prodotti saranno trattati più avanti. Negli esempi numerici le etichette restano, su richiesta dell'autore: pensione integrativa, PAC, borsa di studio.
 - **Rendita anticipata differita:** la slide scrive la convenzione usata nelle risposte di 03/17 e 37, cioè prima rata alla fine del differimento.
 - **Funzioni di Excel:** sono scritte in Source Sans, non in carattere a spaziatura fissa, per tenere i caratteri uniformi.
+
+**Guida a XLRisk (11/12/2026).** Richiesta dell'autore: una guida in italiano al componente aggiuntivo XLRisk per Excel (https://github.com/pyscripter/XLRisk), con un PDF come modello. Il modello è il capitolo 9 («Portfolio Models») di Charnes, *Financial Modeling with Crystal Ball and Excel*, in `~/Library/CloudStorage/OneDrive-UniversitàdegliStudidiPadova/PortfolioRisk.pdf` (fuori dal repository).
+- **Contenuto** (`appunti/GuidaXLRisk.tex`, documento `article` con Source Sans 3 come le slide; formule e comandi di Excel in rosso con `\xl`, niente spaziatura fissa): installazione su Windows e Mac, scheda e opzioni, funzioni di rischio, modello a un periodo con i dati di Charnes, soluzione analitica con il Risolutore, prelievi in pensione su 30 anni, errori frequenti, esercizi. Si compila da `appunti/` con `latexmk -lualatex GuidaXLRisk`.
+- **Cose trovate nel codice di XLRisk** (`Source/*.bas`, `*.cls`), scritte nella guida:
+  - `RiskLogNorm(m; s)` usa `LOGNORM.INV`: m e s sono media e dev. standard del logaritmo, anche se il wiki dice il contrario;
+  - `RiskCorrmat` raggruppa le funzioni per indirizzo della matrice, quindi non serve per 30 anni indipendenti: nel modello pluriennale i rendimenti si correlano con Cholesky su `RiskNormal(0;1)`;
+  - le correlazioni sono di rango (Iman-Conover); non ci sono distribuzioni troncate (si usa `MAX(0;…)`); la funzione esponenziale si chiama `RiskExpon`.
+- **Niente OptQuest:** al suo posto il Risolutore (ottimo analitico circa 17%, 16%, 0%, 67%, rendimento 8,32%; il libro dice 18/16/0/66) e una tabella dati ricalcolata durante la simulazione (opzione «Calculate data tables during simulation»).
+- **Valori di controllo** calcolati in Python puro, con lo stesso modello: allocazione uniforme media 10.986 e dev. standard 1.420 (Pearson); prelievi con quote 20/10/0/70 e 20.000 iterazioni: solvibilità 99,6% al 3%, 94,0% al 4%, 75,1% al 5%. Nella guida sono detti «indicativi».
+- **Fogli Excel:** `excel/Portafoglio.xlsx` (fogli `Portafoglio` e `Analitica`) e `excel/Prelievi.xlsx` (Cholesky calcolato da formule, tabella dati `=TABELLA(;F3)` già costruita) sono generati da `economia/strumenti/crea_excel_xlrisk.py`. Lo script richiede openpyxl, che non è installato nel Python di sistema: l'11/12 è stato usato un ambiente virtuale nello scratchpad (`python3 -m venv venv && venv/bin/pip install openpyxl`). Le celle del foglio sono quelle delle Figure 1 e 2 della guida: se cambia la guida, va cambiato lo script.
+- **Verifica:** i file sono stati aperti in Excel per Mac via AppleScript (`osascript`, chiusi senza salvare). Le formule senza XLRisk danno i valori attesi; **le celle con le funzioni di XLRisk non sono state provate**, perché XLRisk non è installato in Excel. Se all'apertura mostrano `#NOME?`, serve un ricalcolo completo (Ctrl/Cmd+Alt+F9).
+- **Aperto:** provare i due fogli con XLRisk caricato; l'orizzonte aleatorio (tavola di mortalità con `RiskDiscrete`) è solo descritto, perché servirebbe una tavola ISTAT da scaricare (chiedere prima).
+- **Strumenti:** pdftoppm non c'è, quindi per leggere un PDF si usa Ghostscript (`gs -sDEVICE=txtwrite` per il testo, `-sDEVICE=png16m` per le pagine).
 
 I quiz 01–04 e 07 vengono dal corso 2021-2022 (categoria Moodle `$course$/top/Esercizi Matematica Finanziaria/<NN_Nome>`, fine riga LF).
 
@@ -259,4 +278,4 @@ Scelte dell'autore:
 - niente calendario né date: la struttura si riusa in più anni accademici;
 - nomi delle cartelle in italiano, nella forma `NN-argomento`.
 
-Lo scheletro iniziale (`lezione-01` … `lezione-21`) è stato sostituito il 9/12/2026 da queste 11 cartelle; `lezione-12` … `lezione-21` sono nel Cestino.
+Lo scheletro iniziale (`lezione-01` … `lezione-21`) è stato sostituito il 9/12/2026 da queste 11 cartelle (l'11/12 `11-struttura_a_termine` è diventata `11-simulazione_montecarlo`); `lezione-12` … `lezione-21` sono nel Cestino.
