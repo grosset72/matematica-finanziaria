@@ -44,9 +44,10 @@ Commit del 10/12, dal più vecchio, tutti pubblicati su `origin/main` (§6):
 - `c2c1ea3` slide delle rendite (`03`);
 - infine `62f96c6`, l'HANDOFF.
 
-Commit dell'11/12, **non ancora pubblicati** (push solo su richiesta):
+Commit dell'11/12, tutti pubblicati su `origin/main`:
 - `0cda5a4` guida a XLRisk, fogli Excel e script in `11-simulazione_montecarlo/` (§6); nello stesso commit la cartella `11-struttura_a_termine` è diventata `11-simulazione_montecarlo` (rinominata dall'autore);
-- infine questo HANDOFF.
+- `07d5351` l'HANDOFF;
+- infine questa correzione dell'HANDOFF.
 
 Nella radice del repository c'è `XLRisk.xlam`, scaricato dall'autore l'11/12: non è su git e non va aggiunto senza chiedere.
 
