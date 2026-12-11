@@ -1,0 +1,702 @@
+% !TEX program = lualatex
+% Guida all'uso del componente aggiuntivo XLRisk per Excel.
+% Segue la struttura del capitolo «Portfolio Models» (cap. 9) di
+% J. Charnes, Financial Modeling with Crystal Ball and Excel, 2a ed., Wiley 2012:
+% stessi dati e stessi modelli, ma con XLRisk al posto di Crystal Ball e OptQuest.
+% Le informazioni su XLRisk vengono dal repository https://github.com/pyscripter/XLRisk,
+% dal suo wiki e dal codice sorgente (Source/RiskFunctions.bas, ClsSimulation.cls,
+% ClsSimResults.cls), letti l'11/12/2026.
+% I valori di controllo (ottimo analitico, simulazione dei prelievi) sono stati
+% calcolati a parte, in Python, con lo stesso modello descritto nel testo.
+% Si compila con LuaLaTeX: `latexmk -lualatex GuidaXLRisk`.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[italian]{babel}
+\usepackage{unicode-math}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% ---------------------------------------------------------------------------
+% Caratteri: gli stessi delle slide del corso, un solo carattere per tutto
+\setmainfont{SourceSans3}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-RegularIt,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt]
+\setsansfont{SourceSans3}[Extension=.otf, UprightFont=*-Regular, ItalicFont=*-RegularIt,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt]
+\setmathfont{Latin Modern Math}[Scale=MatchUppercase]
+\AtBeginDocument{\frenchspacing}
+\urlstyle{same}
+
+\definecolor{rossopadova}{HTML}{B3071B}
+\definecolor{grigiofoglio}{HTML}{E8E8E8}
+\definecolor{ipotesi}{HTML}{C6EFCE}   % celle con funzioni di XLRisk
+\definecolor{decisione}{HTML}{FFF2A8} % variabili decisionali
+\definecolor{output}{HTML}{BDE5F8}    % output della simulazione
+
+% Formule, funzioni e comandi di Excel e di XLRisk: stesso carattere, in rosso
+\newcommand{\xl}[1]{{\color{rossopadova}#1}}
+% Formula di Excel su una riga a sé
+\newcommand{\formula}[2]{\par\smallskip\noindent\hspace*{2em}#1\quad\xl{#2}\par\smallskip}
+% Pulsanti e menu
+\newcommand{\btn}[1]{«#1»}
+% Barra rovesciata nei percorsi, con possibile a capo
+\newcommand{\bs}{\textbackslash\allowbreak}
+\setlength{\emergencystretch}{2em}
+
+% Titoli
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.8em}{}
+\titleformat{\paragraph}[runin]{\normalsize\bfseries}{}{}{}[.]
+\titlespacing{\paragraph}{0pt}{1ex}{0.6em}
+\captionsetup{font=small, labelfont=bf, labelsep=period, justification=raggedright,
+  singlelinecheck=false}
+\captionsetup[table]{position=top}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabella}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Guida a XLRisk}
+\fancyhead[R]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlist{itemsep=2pt, topsep=4pt}
+\setlength{\parskip}{3pt}
+
+% Foglio di calcolo stilizzato: intestazioni di riga e di colonna in grigio
+\newcommand{\hc}[1]{\cellcolor{grigiofoglio}\footnotesize #1}
+\newcommand{\ci}[1]{\cellcolor{ipotesi}#1}
+\newcommand{\cd}[1]{\cellcolor{decisione}#1}
+\newcommand{\co}[1]{\cellcolor{output}#1}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+\begin{center}
+  {\color{rossopadova}\small CAPITOLO 9 — VERSIONE CON XLRISK}\par\medskip
+  {\LARGE\bfseries Modelli di portafoglio con XLRisk}\par\medskip
+  {\large Guida all'uso del componente aggiuntivo XLRisk per Excel}\par\bigskip
+  Prof.~Luca Grosset\\
+  {\small Dipartimento di Matematica «Tullio Levi-Civita» — Università degli Studi di Padova}
+\end{center}
+\bigskip
+
+XLRisk è un componente aggiuntivo di Excel, gratuito e open source, per la
+simulazione Monte Carlo. Funziona come i prodotti commerciali (@RISK, Crystal Ball):
+le grandezze incerte del modello si descrivono con funzioni di distribuzione, si
+scelgono le celle di output, si eseguono migliaia di iterazioni e si leggono
+statistiche e grafici. A differenza di questi prodotti funziona anche con Excel per
+Mac. Questa guida mostra come usarlo, riprendendo i modelli di portafoglio del
+capitolo 9 di Charnes, \emph{Financial Modeling with Crystal Ball and Excel}: un
+modello a un periodo, la sua soluzione analitica e un modello pluriennale per i
+prelievi in pensione.
+
+XLRisk non ha un ottimizzatore come OptQuest. Dove il libro usa OptQuest, la guida
+usa il Risolutore di Excel (§\ref{sec:analitica}) oppure una tabella dati
+ricalcolata durante la simulazione (§\ref{sec:pluriennale}).
+
+I due fogli descritti nella guida sono pronti nei file \xl{Portafoglio.xlsx} (con il
+foglio \xl{Analitica} per il Risolutore) e \xl{Prelievi.xlsx} (con la tabella dati
+già costruita). Apriteli dopo aver caricato XLRisk; se le celle verdi mostrano
+\xl{\#NOME?}, premete Ctrl+Alt+F9 (sul Mac Cmd+Alt+F9) per ricalcolare tutto. Restano
+da fare \btn{Setup}, \btn{Add Output} e \btn{Run}.
+
+% ---------------------------------------------------------------------------
+\section{Installare XLRisk}\label{sec:installazione}
+
+Serve Excel 2013 o successivo; è consigliato Excel 2016 o successivo (solo da
+Excel 2016 XLRisk disegna anche gli istogrammi). Il componente aggiuntivo è un
+unico file, \xl{XLRisk.xlam}, che si scarica dal repository
+\url{https://github.com/pyscripter/XLRisk} (file \xl{XLRisk.xlam}, pulsante di
+download).
+
+\paragraph{Windows}
+\begin{enumerate}
+  \item Sbloccate il file: in Esplora file, clic destro su \xl{XLRisk.xlam},
+    \btn{Proprietà}, spuntate \btn{Annulla blocco} e premete \btn{OK}.
+  \item Spostatelo in una cartella stabile. Quella consigliata è
+    \xl{C:\bs Users\bs \emph{nomeutente}\bs AppData\bs Roaming\bs Microsoft\bs AddIns}; è nascosta, quindi in Esplora
+    file attivate \btn{Visualizza} → \btn{Elementi nascosti}.
+  \item Aprite Excel e aggiungete quella cartella ai percorsi attendibili:
+    \btn{File} → \btn{Opzioni} → \btn{Centro protezione} →
+    \btn{Impostazioni Centro protezione} → \btn{Percorsi attendibili} →
+    \btn{Aggiungi nuovo percorso}.
+  \item \btn{File} → \btn{Opzioni} → \btn{Componenti aggiuntivi}; in basso, accanto
+    a \btn{Gestisci: Componenti aggiuntivi di Excel}, premete \btn{Vai}.
+  \item Se XLRisk non è nell'elenco, premete \btn{Sfoglia} e scegliete il file.
+    Spuntate XLRisk e premete \btn{OK}.
+\end{enumerate}
+
+\paragraph{Mac}
+Aprite Excel, scegliete dal menu \btn{Strumenti} → \btn{Componenti aggiuntivi di
+Excel}, premete \btn{Sfoglia} e selezionate \xl{XLRisk.xlam}.
+
+\smallskip
+Se l'installazione è andata a buon fine, nella barra multifunzione compare la
+scheda \btn{XLRisk}. Dalla stessa finestra dei componenti aggiuntivi si può
+disattivare XLRisk (togliendo la spunta) e riattivarlo quando serve.
+
+\subsection{La scheda XLRisk}
+
+La scheda ha i comandi della Tabella~\ref{tab:scheda}. I nomi dei pulsanti sono in
+inglese anche nella versione italiana di Excel.
+
+\begin{table}[ht]
+\centering\small
+\caption{I comandi della scheda XLRisk.}\label{tab:scheda}
+\begin{tabular}{@{}>{\bfseries}l p{0.72\linewidth}@{}}
+\toprule
+Comando & Che cosa fa \\
+\midrule
+Setup & Apre la finestra delle opzioni (§\ref{sec:opzioni}). \\
+Show Samples & Se è attivo, le celle con funzioni di XLRisk mostrano un valore
+  estratto a caso, che cambia a ogni ricalcolo (F9). Se è spento, mostrano la media
+  della distribuzione. \\
+Add Output & Aggiunge la cella o l'intervallo selezionato agli output della
+  simulazione; XLRisk chiede un nome per l'output. \\
+Iterations & Casella in cui si sceglie o si scrive il numero di iterazioni. \\
+Run & Esegue la simulazione. Servono almeno una funzione di XLRisk nel foglio e
+  almeno un output. L'avanzamento si legge nella barra di stato. \\
+Stop & Interrompe una simulazione in corso. \\
+Help, About & Aprono il wiki di XLRisk e le informazioni sulla versione. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{La finestra delle opzioni}\label{sec:opzioni}
+
+Il pulsante \btn{Setup} apre la finestra delle opzioni. Alla prima conferma con
+\btn{OK} XLRisk crea nella cartella di lavoro un foglio chiamato \xl{XLRisk}, in cui
+salva impostazioni, input e output. Di solito non va toccato; si può modificare
+per togliere un output aggiunto per errore.
+
+\begin{itemize}
+  \item \textbf{Seed} (seme). Con un valore diverso da zero due simulazioni dello
+    stesso modello danno risultati identici: utile per correggere un esercizio o
+    confrontare due varianti del modello. Con zero il seme è scelto a caso e i
+    risultati cambiano leggermente da una simulazione all'altra.
+  \item \textbf{Iterations}. Come la casella della scheda.
+  \item \textbf{Update Screen during Simulation}. Mostra il foglio che si aggiorna
+    durante la simulazione; è istruttivo, ma rallenta molto.
+  \item \textbf{Calculate data tables during simulation}. Ricalcola le tabelle dati
+    a ogni iterazione. È lento, ma serve quando gli output sono nelle tabelle dati,
+    come nel §\ref{sec:tabelladati}.
+  \item \textbf{Use the Latin Hypercube method}. Campionamento a ipercubo latino:
+    a parità di iterazioni dà risultati più precisi del campionamento casuale
+    semplice. È attivo per impostazione predefinita e conviene lasciarlo così.
+  \item \textbf{Display Random Samples from distributions}. Come \btn{Show Samples}.
+  \item \textbf{Run Macro before/after each iteration}. Nome di una macro da eseguire
+    prima o dopo il ricalcolo di ogni iterazione (per esempio per lanciare
+    Ricerca obiettivo o il Risolutore). In questa guida non serve.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Le funzioni di distribuzione}\label{sec:funzioni}
+
+L'incertezza si descrive scrivendo nelle celle le funzioni di XLRisk, dette
+\emph{funzioni di rischio}. Si inseriscono come le altre funzioni di Excel, a mano o
+con \btn{Inserisci funzione} (categoria XLRisk). I loro nomi non vengono tradotti;
+nella versione italiana di Excel gli argomenti si separano con il punto e virgola e
+i decimali si scrivono con la virgola, per esempio \xl{=RiskNormal(1,1163;0,2087)}.
+
+\begin{table}[ht]
+\centering\small
+\caption{Le funzioni di distribuzione di XLRisk.}\label{tab:funzioni}
+\begin{tabular}{@{}p{0.46\linewidth} p{0.5\linewidth}@{}}
+\toprule
+Funzione & Distribuzione \\
+\midrule
+\xl{RiskNormal(media; dev.st)} & normale \\
+\xl{RiskLogNorm(m; s)} & lognormale: \emph{m} e \emph{s} sono media e deviazione
+  standard del logaritmo (vedi sotto) \\
+\xl{RiskUniform(min; max)} & uniforme continua \\
+\xl{RiskTriang(min; moda; max)} & triangolare \\
+\xl{RiskPert(min; moda; max)} & PERT, una Beta più «morbida» della triangolare \\
+\xl{RiskBeta(alfa; beta; A; B)} & Beta su $[A,B]$ (per default $[0,1]$) \\
+\xl{RiskExpon(media)} & esponenziale \\
+\xl{RiskGamma(alfa; beta)}, \xl{RiskErlang(k; beta)} & Gamma, Erlang \\
+\xl{RiskWeibull(alfa; beta)} & Weibull \\
+\xl{RiskBernoulli(p)}, \xl{RiskBinomial(n; p)} & Bernoulli, binomiale \\
+\xl{RiskDiscrete(valori; probabilità)} & discreta con probabilità assegnate \\
+\xl{RiskDUniform(valori)} & discreta con valori equiprobabili \\
+\xl{RiskCumul(min; max; X; Y)} & definita dalla funzione di ripartizione nei punti
+  $(X,Y)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Attenzione alla lognormale}
+Il wiki di XLRisk parla di «media e deviazione standard», ma il codice calcola
+\xl{INV.LOGNORM(u; m; s)}: \emph{m} e \emph{s} sono la media e la deviazione
+standard di $\ln X$, non di $X$. Se conoscete la media $\mu$ e la deviazione
+standard $\sigma$ di $X$, i parametri da passare sono
+\[
+  s=\sqrt{\ln\!\Bigl(1+\frac{\sigma^2}{\mu^2}\Bigr)},\qquad
+  m=\ln\mu-\frac{s^2}{2}.
+\]
+Con \btn{Show Samples} spento la cella mostra $e^{m+s^2/2}$, cioè di nuovo $\mu$: è
+un buon controllo.
+
+\paragraph{Correlazioni}
+Due o più funzioni di rischio si correlano aggiungendo come ultimo argomento
+\xl{RiskCorrmat(matrice; posizione)}, dove \emph{matrice} è l'intervallo che contiene
+la matrice di correlazione (basta il triangolo inferiore) e \emph{posizione} è la
+riga della matrice che corrisponde a quella variabile. XLRisk usa il metodo di
+Iman e Conover: impone la correlazione \emph{di rango} (di Spearman), lasciando
+invariate le distribuzioni marginali. Altre funzioni utili:
+\begin{itemize}
+  \item \xl{RiskIsValidCorrmat(matrice)} restituisce VERO se la matrice è una
+    matrice di correlazione valida (simmetrica e semidefinita positiva);
+  \item \xl{RiskCorrectCorrmat(matrice)}, da inserire come formula matriciale,
+    restituisce la matrice valida più vicina;
+  \item \xl{RiskSCorrel(dati1; dati2)} calcola la correlazione di Spearman fra due
+    serie di dati.
+\end{itemize}
+
+\paragraph{Le cinque mosse di ogni simulazione}
+\begin{enumerate}
+  \item Sostituire i parametri incerti del modello con funzioni di rischio.
+  \item Premere \btn{Setup} e confermare con \btn{OK}: XLRisk crea il foglio
+    \xl{XLRisk}.
+  \item Scegliere il numero di iterazioni (per esempio 5000) nella casella
+    \btn{Iterations}.
+  \item Selezionare le celle dei risultati e premere \btn{Add Output}, dando un nome
+    a ciascuna.
+  \item Premere \btn{Run}. Alla fine XLRisk crea il foglio \xl{Risk Results 1}
+    (poi \xl{Risk Results 2}, e così via).
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\section{Modello di portafoglio a un periodo}\label{sec:unperiodo}
+
+Consideriamo quattro classi di attività: azioni di grandi società (LCS), azioni
+di piccole società (SCS), obbligazioni societarie (CB) e titoli di Stato (GB). La
+Tabella~\ref{tab:medie} riporta media e deviazione standard del rendimento totale
+annuo $1+r_i$ dal 1926 al 2010, le Tabelle \ref{tab:pearson} e~\ref{tab:spearman} le
+correlazioni di Pearson e di Spearman. Sono i dati del libro di Charnes.
+
+\begin{table}[ht]
+\centering\small
+\caption{Medie e deviazioni standard dei rendimenti totali annui $1+r_i$,
+1926–2010.}\label{tab:medie}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Classe di attività & Sigla & Media & Dev.\ standard \\
+\midrule
+Azioni di grandi società & LCS & 1,1163 & 0,2087 \\
+Azioni di piccole società & SCS & 1,1652 & 0,3551 \\
+Obbligazioni societarie & CB & 1,0580 & 0,0778 \\
+Titoli di Stato & GB & 1,0550 & 0,0666 \\
+\bottomrule
+\end{tabular}
+
+\bigskip
+\begin{minipage}[t]{0.47\linewidth}\centering
+\captionof{table}{Correlazioni di Pearson.}\label{tab:pearson}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & LCS & SCS & CB & GB \\
+\midrule
+LCS & 1 & & & \\
+SCS & 0,799 & 1 & & \\
+CB & 0,237 & 0,087 & 1 & \\
+GB & 0,111 & $-0{,}022$ & 0,930 & 1 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}\centering
+\captionof{table}{Correlazioni di Spearman.}\label{tab:spearman}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & LCS & SCS & CB & GB \\
+\midrule
+LCS & 1 & & & \\
+SCS & 0,814 & 1 & & \\
+CB & 0,178 & 0,094 & 1 & \\
+GB & 0,027 & $-0{,}038$ & 0,915 & 1 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table}
+
+\paragraph{Il problema}
+Avete 10\,000 euro da investire oggi nelle quattro classi e volete conoscere la
+distribuzione del valore del portafoglio fra un anno, per una data allocazione.
+Trascuriamo l'inflazione.
+
+\paragraph{Output}
+Il valore del portafoglio fra un anno, nella cella \xl{F18}.
+
+\paragraph{Ipotesi stocastiche}
+Come nel libro, i rendimenti delle azioni sono normali, quelli delle obbligazioni
+lognormali, e le quattro variabili hanno le correlazioni di Spearman della
+Tabella~\ref{tab:spearman}. XLRisk impone proprio correlazioni di rango, quindi questa
+è la matrice giusta da usare.
+
+\paragraph{Variabili decisionali}
+Le quote investite \xl{B17:D17}, fra 0\% e 100\%; la quota in GB è
+\xl{E17 =1-B17-C17-D17}. Niente vendite allo scoperto né acquisti a margine.
+
+\subsection{Costruire il foglio}
+
+La Figura~\ref{fig:unperiodo} mostra il foglio \xl{Portafoglio}. I colori seguono
+una convenzione utile anche in classe: verde per le celle con funzioni di XLRisk,
+giallo per le variabili decisionali, azzurro per l'output.
+
+\begin{figure}[ht]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|r|l|r|r|r|r|r|}
+\hline
+\hc{} & \hc{A} & \hc{B} & \hc{C} & \hc{D} & \hc{E} & \hc{F} \\ \hline
+\hc{1} & \textbf{Portafoglio.xlsx} & & & & & \\
+\hc{3} & Capitale iniziale & 10\,000 & & & & \\
+\hc{5} & & LCS & SCS & CB & GB & \\
+\hc{6} & Media $1+r$ & 1,1163 & 1,1652 & 1,0580 & 1,0550 & \\
+\hc{7} & Dev.\ standard & 0,2087 & 0,3551 & 0,0778 & 0,0666 & \\
+\hc{8} & $m$ (lognormale) & & & 0,0537 & 0,0516 & \\
+\hc{9} & $s$ (lognormale) & & & 0,0734 & 0,0631 & \\
+\hc{10} & Spearman & LCS & SCS & CB & GB & \\
+\hc{11} & LCS & 1 & & & & \\
+\hc{12} & SCS & 0,814 & 1 & & & \\
+\hc{13} & CB & 0,178 & 0,094 & 1 & & \\
+\hc{14} & GB & 0,027 & $-0{,}038$ & 0,915 & 1 & \\
+\hc{15} & Ipotesi & \ci{1,1163} & \ci{1,1652} & \ci{1,0580} & \ci{1,0550} & \\
+\hc{16} & Rendimento $1+r$ & 1,1163 & 1,1652 & 1,0580 & 1,0550 & Valore \\
+\hc{17} & Allocazione & \cd{25\%} & \cd{25\%} & \cd{25\%} & 25\% & \\
+\hc{18} & & & & & & \co{10\,986} \\ \hline
+\end{tabular}
+\caption{Il foglio del modello a un periodo, con \btn{Show Samples} spento: le celle
+verdi mostrano la media della loro distribuzione.}\label{fig:unperiodo}
+\end{figure}
+
+Le formule sono queste (le righe dei parametri contengono solo numeri).
+
+\formula{\xl{D9}}{=RADQ(LN(1+(D7/D6)\^{}2))}
+\formula{\xl{D8}}{=LN(D6)-D9\^{}2/2}
+\noindent e lo stesso in \xl{E8:E9} per GB. Nella riga 15 ci sono le funzioni di
+rischio, legate alla matrice di Spearman:
+\formula{\xl{B15}}{=RiskNormal(B6;B7;RiskCorrmat(\$B\$11:\$E\$14;1))}
+\formula{\xl{C15}}{=RiskNormal(C6;C7;RiskCorrmat(\$B\$11:\$E\$14;2))}
+\formula{\xl{D15}}{=RiskLogNorm(D8;D9;RiskCorrmat(\$B\$11:\$E\$14;3))}
+\formula{\xl{E15}}{=RiskLogNorm(E8;E9;RiskCorrmat(\$B\$11:\$E\$14;4))}
+
+Nella riga 16 i rendimenti usati dal modello. Una normale può assumere valori
+negativi, ma un'azione non può valere meno di zero (responsabilità limitata): il
+libro tronca la normale in zero. XLRisk non ha distribuzioni troncate, quindi
+tronchiamo il valore estratto:
+\formula{\xl{B16}}{=MAX(0;B15)}
+\noindent e lo stesso in \xl{C16}; in \xl{D16} ed \xl{E16} basta \xl{=D15} e \xl{=E15},
+perché la lognormale è già positiva. Con questi parametri la troncatura scatta
+raramente: la probabilità che la normale sia negativa è circa $4\cdot10^{-8}$ per
+LCS e 0,05\% per SCS. Infine
+\formula{\xl{E17}}{=1-B17-C17-D17}
+\formula{\xl{F18}}{=B3*MATR.SOMMA.PRODOTTO(B16:E16;B17:E17)}
+
+\paragraph{Controllo}
+Scrivete in una cella \xl{=RiskIsValidCorrmat(B11:E14)}: deve dare VERO. Poi
+attivate \btn{Show Samples} e premete F9 alcune volte: le celle verdi e il valore
+del portafoglio cambiano a ogni pressione. È quello che succede, migliaia di
+volte, durante la simulazione.
+
+\subsection{Eseguire la simulazione}
+
+\begin{enumerate}
+  \item Premete \btn{Setup}; nel campo \btn{Seed} scrivete, per esempio, 1234, così
+    potrete ripetere esattamente la simulazione; premete \btn{OK}.
+  \item Nella casella \btn{Iterations} scrivete 10000 e premete Invio.
+  \item Selezionate \xl{F18}, premete \btn{Add Output} e chiamate l'output
+    «Valore».
+  \item Premete \btn{Run}.
+\end{enumerate}
+
+\subsection{Leggere i risultati}\label{sec:risultati}
+
+Il foglio \xl{Risk Results 1} si apre con un indice di collegamenti
+(\xl{Navigation}) alle sue sezioni.
+
+\begin{itemize}
+  \item \textbf{Inputs}: i valori estratti per ogni cella con funzione di rischio,
+    una colonna per cella e una riga per iterazione.
+  \item \textbf{Outputs}: i valori dell'output in ogni iterazione.
+  \item \textbf{Simulation Statistics}: media (\xl{Mean}), mediana, moda,
+    deviazione standard (\xl{Std. Deviation}), varianza, curtosi, asimmetria,
+    minimo, massimo, campo di variazione, numero di iterazioni (\xl{Count}),
+    numero di iterazioni finite in errore (\xl{Error Count}), errore standard della
+    media (\xl{Std. Error}) e semiampiezza dell'intervallo di confidenza al 95\%
+    per la media (\xl{Confidence Level (95\%)}).
+  \item \textbf{Percentiles}: i percentili dell'output, dallo 0\% al 100\%.
+  \item \textbf{Percent Rank}: scrivete un valore in \xl{Enter Value:} e nella riga
+    \xl{\% rank:} leggete la frazione di iterazioni con output inferiore. Con 10\,000
+    ottenete una stima della probabilità di perdere capitale.
+  \item \textbf{Correlations}: le correlazioni fra l'output e ciascun input.
+  \item \textbf{Grafici}: la funzione di ripartizione empirica dell'output,
+    l'istogramma (da Excel 2016) e il diagramma a tornado, che ordina gli input
+    secondo il valore assoluto della correlazione con l'output: in cima ci sono i
+    fattori di rischio più importanti.
+\end{itemize}
+
+\paragraph{Che cosa aspettarsi}
+Con l'allocazione uniforme il valore atteso del portafoglio si calcola a mano:
+$10\,000\cdot\sum_i \alpha_i\,\mathrm{E}(1+r_i)=10\,986$ euro. La media simulata deve
+essere vicina a questo numero, entro l'intervallo \xl{Confidence Level (95\%)}. La
+deviazione standard calcolata con le correlazioni di Pearson è circa 1\,420 euro;
+quella simulata sarà simile, ma non identica, perché XLRisk usa le correlazioni di
+Spearman. Nel diagramma a tornado SCS sarà in cima: è la classe più volatile.
+
+\paragraph{Quante iterazioni?}
+L'errore standard della media è $\sigma/\sqrt{n}$: con $\sigma\approx1\,420$ euro e
+$n=10\,000$ vale circa 14 euro. Per dimezzarlo servono quattro volte tante
+iterazioni. Per una probabilità $p$ stimata come frequenza l'errore standard è
+$\sqrt{p(1-p)/n}$.
+
+% ---------------------------------------------------------------------------
+\section{Soluzione analitica a un periodo}\label{sec:analitica}
+
+Il libro cerca l'allocazione che massimizza il valore atteso con una deviazione
+standard non superiore al 10\%. Nel modello a un periodo il problema ha una
+soluzione analitica, che si trova con il Risolutore di Excel, senza simulazione:
+\[
+  \max_{\alpha_1,\dots,\alpha_4}\ \mathrm{E}(P)=\sum_{i=1}^{4}\alpha_i\,\mathrm{E}(1+r_i)
+  \quad\text{soggetto a}\quad
+  \sum_{i=1}^{4}\alpha_i=1,\qquad
+  \sqrt{\alpha^{\mathsf T}\Sigma\,\alpha}\le 10\%,\qquad
+  0\le\alpha_i\le1,
+\]
+dove $\Sigma$ è la matrice delle covarianze, $\Sigma_{ij}=\rho_{ij}\,\sigma_i\sigma_j$, con
+le correlazioni di Pearson della Tabella~\ref{tab:pearson}.
+
+\paragraph{In Excel}
+In un nuovo foglio mettete le quattro quote in \xl{B4:B7}, le medie in \xl{C4:C7} e
+la matrice delle covarianze in \xl{B10:E13}. Poi
+\formula{\xl{B8}}{=SOMMA(B4:B7)}
+\formula{\xl{C8}}{=MATR.SOMMA.PRODOTTO(B4:B7;C4:C7)}
+\formula{\xl{D8}}{=RADQ(MATR.SOMMA.PRODOTTO(MATR.PRODOTTO(B10:E13;B4:B7);B4:B7))}
+\noindent L'ultima formula è $\sqrt{\alpha^{\mathsf T}\Sigma\alpha}$: \xl{MATR.PRODOTTO} calcola il
+vettore $\Sigma\alpha$ e \xl{MATR.SOMMA.PRODOTTO} lo moltiplica scalarmente per $\alpha$. Aprite \btn{Dati} →
+\btn{Risolutore} (se manca, attivatelo come componente aggiuntivo) e impostate:
+obiettivo \xl{C8}, \btn{Max}; celle variabili \xl{B4:B7}; vincoli
+\xl{B8 = 1}, \xl{D8 <= 0,1}, \xl{B4:B7 <= 1}; spuntate \btn{Rendi non negative le
+variabili senza vincoli}; metodo \btn{GRG non lineare}.
+
+\paragraph{Risultato}
+L'allocazione ottima è circa (17\%, 16\%, 0\%, 67\%) per (LCS, SCS, CB, GB), con
+rendimento atteso dell'8,32\% e deviazione standard del 10\%. Il libro riporta
+(18\%, 16\%, 0\%, 66\%): la differenza viene dagli arrotondamenti dei dati.
+
+\paragraph{Verifica con XLRisk}
+Copiate le quote ottime in \xl{B17:D17} del foglio \xl{Portafoglio} e rieseguite la
+simulazione. La media deve essere vicina a 10\,832 euro e la deviazione standard a
+1\,000 euro. Con \btn{Percent Rank} e il valore 10\,000 stimate la probabilità che
+il portafoglio valga meno del capitale iniziale fra un anno, e confrontatela con
+quella dell'allocazione uniforme. La simulazione dice ciò che la soluzione
+analitica non dice: la forma della distribuzione, i percentili, le probabilità di
+perdita.
+
+% ---------------------------------------------------------------------------
+\section{Modello pluriennale: i prelievi in pensione}\label{sec:pluriennale}
+
+Una persona di 60 anni ha un milione di euro in un fondo pensione e vuole
+prelevare ogni anno 40\,000 euro di oggi, cioè il 4\% del capitale iniziale,
+rivalutati con un'inflazione del 3,12\% annuo: alla fine del primo anno preleva
+41\,248 euro, alla fine del secondo 42\,535, e così via. Il capitale è investito
+nelle quattro classi, con quote costanti (il portafoglio viene ribilanciato ogni
+anno). La domanda è: \emph{qual è la probabilità di avere ancora del capitale dopo 30
+anni?} E quale tasso di prelievo la porta al 95\%?
+
+\subsection{Perché non basta RiskCorrmat}
+
+Nel modello servono 30 anni di rendimenti, quattro per anno. I quattro rendimenti
+dello stesso anno sono correlati, ma anni diversi sono indipendenti. XLRisk però
+raggruppa in un unico blocco tutte le funzioni che si riferiscono allo stesso
+intervallo in \xl{RiskCorrmat}: per usarla servirebbero 30 copie della matrice, una
+per anno.
+
+La soluzione è un classico della simulazione: si estraggono quattro normali
+standard indipendenti $Z_1,\dots,Z_4$ per anno e si correlano a mano con la
+decomposizione di Cholesky $\Sigma_\rho=LL^{\mathsf T}$ della matrice di correlazione: il
+vettore $X=LZ$ ha componenti normali standard con correlazioni $\rho_{ij}$. Usiamo le
+correlazioni di Pearson della Tabella~\ref{tab:pearson}, per le quali
+\[
+L=\begin{pmatrix}
+1 & 0 & 0 & 0\\
+0{,}7990 & 0{,}6013 & 0 & 0\\
+0{,}2370 & -0{,}1702 & 0{,}9565 & 0\\
+0{,}1110 & -0{,}1841 & 0{,}9121 & 0{,}3492
+\end{pmatrix}.
+\]
+Poi $1+r_{\mathrm{LCS}}=\max(0,\ \mu_1+\sigma_1X_1)$, lo stesso per SCS, e per le
+obbligazioni $1+r=e^{m+sX}$. Per le obbligazioni la correlazione $\rho$ vale fra i
+logaritmi dei rendimenti; la differenza dalla correlazione fra i rendimenti è
+trascurabile.
+
+\subsection{Costruire il foglio}
+
+\begin{figure}[ht]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|r|l|r|r|r|r|r|r|r|r|r|r|r|}
+\hline
+\hc{} & \hc{A} & \hc{B} & \hc{C} & \hc{D} & \hc{E} & \hc{F} & \hc{G} & \hc{H} & \hc{I} & \hc{J} & \hc{K} & \hc{L} \\ \hline
+\hc{1} & \multicolumn{12}{l|}{\textbf{Prelievi.xlsx}} \\
+\hc{2} & & LCS & SCS & CB & GB & Prelievo & & & & & & \\
+\hc{3} & Quote & \cd{20\%} & \cd{10\%} & \cd{0\%} & 70\% & \cd{4,00\%} & & & & & & \\
+\hc{4} & Capitale & 1\,000\,000 & & & & & & & & & & \\
+\hc{5} & Inflazione & 3,12\% & & & & & & & & & & \\
+\hc{7–10} & \multicolumn{12}{l|}{media, dev.\ standard, $m$, $s$ delle quattro classi, come nel foglio \xl{Portafoglio}} \\
+\hc{12–15} & \multicolumn{12}{l|}{matrice $L$ di Cholesky in \xl{B12:E15}} \\
+\hc{17} & Anno & $Z_1$ & $Z_2$ & $Z_3$ & $Z_4$ & LCS & SCS & CB & GB & Inizio & Prelievo & Fine \\
+\hc{18} & 1 & \ci{0} & \ci{0} & \ci{0} & \ci{0} & 1,116 & 1,165 & 1,055 & 1,053 & 1\,000\,000 & 41\,248 & 1\,035\,565 \\
+\hc{$\vdots$} & $\vdots$ & & & & & & & & & & & $\vdots$ \\
+\hc{47} & 30 & \ci{0} & \ci{0} & \ci{0} & \ci{0} & & & & & & & \\
+\hc{49} & Solvibile & \co{1} & & & & & & & & & Fine & \co{\dots} \\ \hline
+\end{tabular}
+\caption{Il foglio del modello pluriennale, con \btn{Show Samples} spento. Le 120
+celle verdi $Z$ sono normali standard indipendenti; con \btn{Show Samples} spento
+valgono 0, quindi le obbligazioni mostrano $e^{m}$, un po' meno della loro media.}\label{fig:pluriennale}
+\end{figure}
+
+Le formule della riga 18, da copiare fino alla riga 47:
+\formula{\xl{B18}}{=RiskNormal(0;1)}
+\noindent(e lo stesso in \xl{C18:E18}),
+\formula{\xl{F18}}{=MAX(0;B\$7+B\$8*MATR.SOMMA.PRODOTTO(\$B\$12:\$E\$12;\$B18:\$E18))}
+\formula{\xl{G18}}{=MAX(0;C\$7+C\$8*MATR.SOMMA.PRODOTTO(\$B\$13:\$E\$13;\$B18:\$E18))}
+\formula{\xl{H18}}{=EXP(D\$9+D\$10*MATR.SOMMA.PRODOTTO(\$B\$14:\$E\$14;\$B18:\$E18))}
+\formula{\xl{I18}}{=EXP(E\$9+E\$10*MATR.SOMMA.PRODOTTO(\$B\$15:\$E\$15;\$B18:\$E18))}
+\formula{\xl{J18}}{=\$B\$4 \quad\textnormal{(in \xl{J19} e sotto: \xl{=L18})}}
+\formula{\xl{K18}}{=\$F\$3*\$B\$4*(1+\$B\$5)\^{}A18}
+\formula{\xl{L18}}{=MAX(0;J18*MATR.SOMMA.PRODOTTO(\$B\$3:\$E\$3;F18:I18)-K18)}
+\noindent con \xl{E3 =1-B3-C3-D3}. Il \xl{MAX} in colonna L fa sì che, una volta
+esaurito il capitale, la ricchezza resti zero. Infine
+\formula{\xl{L49}}{=L47}
+\formula{\xl{B49}}{=SE(L47>0;1;0)}
+
+L'indicatore \xl{B49} vale 1 se dopo 30 anni c'è ancora capitale: la sua
+\emph{media} sulle iterazioni è la stima della probabilità di restare solvibili.
+Aggiungete \xl{B49} («Solvibile») e \xl{L49} («Ricchezza finale») come output,
+scegliete 10\,000 iterazioni e premete \btn{Run}. Nelle \xl{Simulation Statistics}
+la media di «Solvibile» è la probabilità cercata; la mediana di «Ricchezza finale»
+è il capitale che si lascia agli eredi nello scenario mediano.
+
+\subsection{Una tabella dati al posto di OptQuest}\label{sec:tabelladati}
+
+Per trovare il tasso di prelievo che dà il 95\% di solvibilità non serve lanciare
+una simulazione per ogni tasso. Basta una tabella dati, ricalcolata da XLRisk a
+ogni iterazione con gli \emph{stessi} rendimenti estratti, il che rende i confronti
+fra i tassi molto più precisi.
+
+\begin{enumerate}
+  \item In \xl{N3:N7} scrivete i tassi 3\%, 3,5\%, 4\%, 4,5\%, 5\%; in \xl{O2}
+    scrivete \xl{=B49} e in \xl{P2} \xl{=L49}.
+  \item Selezionate \xl{N2:P7}, poi \btn{Dati} → \btn{Analisi di simulazione} →
+    \btn{Tabella dati}; come \btn{Cella di input colonna} indicate \xl{F3}.
+  \item In \btn{Setup} spuntate \btn{Calculate data tables during simulation}.
+  \item Selezionate \xl{O3:P7} e premete \btn{Add Output}.
+  \item Premete \btn{Run}.
+\end{enumerate}
+
+La Tabella~\ref{tab:prelievi} riporta i valori che abbiamo ottenuto con lo stesso
+modello (20\,000 iterazioni, quote 20\%, 10\%, 0\%, 70\%). I vostri saranno vicini, ma
+non identici: l'errore standard di una probabilità del 94\% con 10\,000 iterazioni è
+circa 0,24 punti percentuali.
+
+\begin{table}[ht]
+\centering\small
+\caption{Probabilità di essere ancora solvibili dopo 30 anni e ricchezza finale
+mediana, per diversi tassi di prelievo (valori indicativi).}\label{tab:prelievi}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Tasso di prelievo & Probabilità di solvibilità & Ricchezza finale mediana \\
+\midrule
+3,0\% & 99,6\% & 4,2 milioni \\
+3,5\% & 98,1\% & 3,5 milioni \\
+4,0\% & 94,0\% & 2,8 milioni \\
+4,5\% & 86,6\% & 2,0 milioni \\
+5,0\% & 75,1\% & 1,3 milioni \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Con queste quote il tasso sostenibile al 95\% è poco sotto il 4\%. Il libro, che
+con OptQuest ottimizza anche le quote, trova un tasso del 3,93\% con una
+ricchezza mediana di 2,59 milioni di dollari. Per esplorare le quote con XLRisk si
+può usare una tabella dati a due entrate (tasso di prelievo e quota azionaria),
+oppure ripetere la simulazione per alcune allocazioni.
+
+\subsection{Orizzonte aleatorio}
+
+Il libro considera anche un orizzonte pari alla vita residua della persona, estratta
+da una tavola di mortalità. Con XLRisk si fa con \xl{RiskDiscrete}: mettete in una
+colonna le età di morte possibili (61, 62, \dots) e accanto le probabilità di morire
+a quell'età, ricavate da una tavola di mortalità (per esempio quelle dell'ISTAT);
+allora
+\formula{}{=RiskDiscrete(età;probabilità)}
+\noindent estrae l'età di morte. Il foglio va esteso fino all'età massima della tavola,
+e la ricchezza lasciata agli eredi si legge con \xl{INDICE} nella riga
+corrispondente all'età estratta. Il libro trova che con l'orizzonte aleatorio il
+tasso sostenibile sale (4,53\% contro 3,93\%): è molto probabile morire prima dei
+90 anni.
+
+% ---------------------------------------------------------------------------
+\section{Errori frequenti}
+
+\begin{itemize}
+  \item \textbf{Il pulsante Run non fa nulla o dà errore.} Mancano le funzioni di
+    rischio o gli output, oppure non avete ancora premuto \btn{Setup}.
+  \item \textbf{La lognormale dà valori enormi.} Avete passato a \xl{RiskLogNorm}
+    media e deviazione standard di $X$ invece di quelle di $\ln X$
+    (§\ref{sec:funzioni}).
+  \item \textbf{Error Count diverso da zero.} Alcune iterazioni hanno prodotto un
+    errore (per esempio la radice di un numero negativo). Le statistiche escludono
+    quelle iterazioni, ma la causa va cercata.
+  \item \textbf{Due simulazioni danno risultati diversi.} È normale con
+    \btn{Seed} uguale a zero; impostate un seme per avere risultati riproducibili.
+  \item \textbf{La simulazione è lentissima.} Disattivate \btn{Update Screen during
+    Simulation} e, se gli output non dipendono da tabelle dati, \btn{Calculate data
+    tables during simulation}.
+  \item \textbf{La matrice di correlazione non è valida.} Una matrice stimata da dati
+    incompleti o modificata a mano può non essere semidefinita positiva: XLRisk
+    avvisa prima della simulazione. Controllatela con \xl{RiskIsValidCorrmat} e
+    correggetela con \xl{RiskCorrectCorrmat}.
+  \item \textbf{Il file non funziona su un altro computer.} Le funzioni di rischio
+    richiedono XLRisk installato; senza, le celle mostrano \xl{\#NOME?}.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Esercizi}
+
+\begin{enumerate}
+  \item Nel modello a un periodo sostituite le correlazioni di Spearman con quelle di
+    Pearson e confrontate la deviazione standard simulata con quella analitica
+    (1\,420 euro per l'allocazione uniforme).
+  \item Togliete le correlazioni (eliminate gli argomenti \xl{RiskCorrmat}): la
+    deviazione standard del portafoglio sale o scende? Perché?
+  \item Con l'allocazione ottima del §\ref{sec:analitica}, stimate la probabilità di
+    perdere più del 5\% del capitale in un anno.
+  \item Nel modello pluriennale, trovate con una tabella dati la quota in GB che
+    massimizza la probabilità di solvibilità con un prelievo del 4,5\%, tenendo
+    LCS e SCS nel rapporto 2:1.
+  \item Ripetete la simulazione dei prelievi con 1\,000, 5\,000 e 20\,000 iterazioni e
+    confrontate la probabilità di solvibilità con il suo errore standard
+    $\sqrt{p(1-p)/n}$.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\section*{Riferimenti}
+\begin{itemize}
+  \item XLRisk, repository e wiki: \url{https://github.com/pyscripter/XLRisk}.
+  \item J.~Charnes, \emph{Financial Modeling with Crystal Ball and Excel}, 2a
+    edizione, Wiley, 2012, capitolo 9: dati e modelli di questa guida.
+  \item R.~L.~Iman, W.~J.~Conover, «A distribution-free approach to inducing rank
+    correlation among input variables», \emph{Communications in Statistics —
+    Simulation and Computation}, 11(3), 1982: il metodo usato da XLRisk per le
+    correlazioni.
+\end{itemize}
+
+\end{document}
